@@ -7,6 +7,7 @@
 ### Sprints
 
 1º Sprint
+* Planejamento
 
 2º Sprint
 
