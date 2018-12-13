@@ -5,24 +5,24 @@ Desenvolver um Sistema de Informação para o cliente Locadora de Vídeo Imperia
 Equipe de Trabalho
 <table>
    <tr>
-      <td><b>Nome</b></td><td><b>Disciplina</b></td><td><b>Email</b></td><td><b>GitHub</b></td>
+      <td><b>Nome</b></td><td><b>Email</b></td><td><b>GitHub</b></td>
    </tr>
    <tr>
-      <td>Gabriel Cávilla</td><td>xxx@cin.ufpe.br</td><td></td><td></td>
+      <td>Gabriel Cávilla</td><td>gcs2@cin.ufpe.br</td><td>gabrielclavilasoares</td>
    </tr>
    <tr>
-      <td>Marcelo Rosas</td><td>mra3@cin.ufpe.br</td><td></td><td></td>
+      <td>Marcelo Rosas</td><td>mra3@cin.ufpe.br</td><td>marcelorosasalves</td>
    </tr>
   <tr>
-      <td>Paulo Lins</td><td>pagl@cin.ufpe.br</td><td></td><td></td>
+      <td>Paulo Lins</td><td>pagl@cin.ufpe.br</td><td>paulolins-ufpe</td>
    </tr>
   <tr>
-      <td>Raimundo Fagner</td><td>rfc2@cin.ufpe.br</td><td></td><td></td>
+      <td>Raimundo Fagner</td><td>rfc2@cin.ufpe.br</td><td>ifamfagner</td>
    </tr>
    <tr>
-      <td>Leonardo Damim</td><td>xxx@cin.ufpe.br</td><td></td><td></td>
+      <td>Leonardo Damim</td><td>xxx@cin.ufpe.br</td><td>LDamimn</td>
    </tr>
   <tr>
-      <td>Marcus</td><td>xxx@cin.ufpe.br</td><td></td><td></td>
+      <td>Marcus</td><td>xxx@cin.ufpe.br</td><td>mrogerio18</td>
    </tr>
 </table>
