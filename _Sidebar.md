@@ -1,3 +1,10 @@
+### Reuniões da Equipe
+1.  [Ata da 1ª Reunião]()
+1.  [Ata da 2ª Reunião]()
+1.  [Ata da 3ª Reunião]()
+1.  [Ata da 4ª Reunião]()
+1.  [Ata da 5ª Reunião]()
+
 ### Desenvolvimento de Software
 1.  [Documento de Requisitos](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Documento-de-Requisitos)
 1.  [Documento de Casos de uso](pagina2)
