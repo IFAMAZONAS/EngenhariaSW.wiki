@@ -5,7 +5,7 @@
 <b>Duração:</b> 1 hora
 
 <b>Objetivo:</b> 
-Após a análise do Documento de Requisitos, a equipe definiu as metodologias ágeis a serem utilizadas, os meios de comunicação do time e definições de papéis do time.
+Após a análise do Documento de Requisitos, a equipe definiu as metodologias ágeis a serem utilizadas, os meios de comunicação e definições de papéis do time.
 
 ## METODOLOGIAS AGEIS
 
