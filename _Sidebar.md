@@ -7,7 +7,7 @@
 ### Sprints
 
 1º Sprint
-* Planejamento
+* [Planejamento](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Planejamento-do-1%C2%BA-Sprint)
 
 2º Sprint
 
