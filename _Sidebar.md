@@ -10,6 +10,10 @@
 1.  [Documento de Casos de uso](pagina2)
 1.  [Diagrama de Classes](pagina3)
 1.  [Documento de Casos de Testes](pagina4)
+1.  [Diagrama do Banco de Dados](pagina5)
+1.  [Diagrama de Implementação](pagina6)
+1.  [Documento dos atributos de Qualidade](pagina7)
+
 
 ### Sprints
 
