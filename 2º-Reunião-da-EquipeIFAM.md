@@ -1,5 +1,5 @@
 ## 2º Reunião da EquipeIFAM
-<br>Data:</b> 29/11/18
+<b>Data:</b> 29/11/18
 
 <b>Duração:</b> 1 hora
 
