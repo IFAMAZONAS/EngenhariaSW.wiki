@@ -2,7 +2,7 @@
 1.  [Ata da 1ª Reunião](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/1%C2%BA-Reuni%C3%A3o-da-EquipeIFAM)
 1.  [Ata da 2ª Reunião](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/2%C2%BA-Reuni%C3%A3o-da-EquipeIFAM)
 1.  [Ata da 3ª Reunião](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/3%C2%BA-Reuni%C3%A3o-da-EquipeIFAM)
-1.  [Ata da 4ª Reunião]()
+1.  [Ata da 4ª Reunião](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/4%C2%BA-Reuni%C3%A3o-da-EquipeIFAM)
 1.  [Ata da 5ª Reunião]()
 
 ### Desenvolvimento de Software
