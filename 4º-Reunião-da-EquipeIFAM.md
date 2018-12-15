@@ -5,12 +5,16 @@
 
 <b>Objetivo:</b> 
 
-Definir os testes a serem feitos, casos de uso e ferramentas a serem integradas ao projeto.
+Definir os testes a serem adotados nos casos de uso e ferramentas a serem integradas ao projeto, a fim de garantir a qualidade das entregas dos sprints.
 
 ## Funcionalidades
 
 ## Testes Unitários
  ### Ferramentas
+   -Junit
+
+   -Selenium
 
 ## Testes de Aceitação
  ### Ferramentas
+   -Cumcumber
