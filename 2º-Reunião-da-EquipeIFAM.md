@@ -17,9 +17,7 @@ Para implementação a equipe usará Java 8 para programação, considerando as 
 
 ## Arquitetura do Sistema
 
-O framwework de desenvolvimento Spring- Boot, visa faciliar o desenvolvimento ágil de uma aplicação, utiliza a tecnologia Spring para persistência de dados com JDBC, baseado em Java, trabalha com o conteiner do Tomcat e Apache, dependendo da versão, agrega valor ao projeto devido a sua fácil cusmtomização.
-Model -View-Control
-
+O framework de desenvolvimento Spring- Boot, visa faciliar o desenvolvimento ágil de uma aplicação, utilizando tecnologia Spring para persistência de dados com JDBC, baseado em Java, trabalha com o conteiner do Tomcat e Apache, agregando valor ao projeto devido a sua fácil customização.
 
 ## Ambiente de Desenvolvimento
 
