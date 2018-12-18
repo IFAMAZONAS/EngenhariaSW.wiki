@@ -1,15 +1,21 @@
-### Introdução
+### Descrição
 
 Este documento tem como apresentar os requisitos coletados para o desenvolvimento do Sistema Locadora Imperial, dispondo das funcionalidades como, por exemplo:
-* Cadastro de Clientes e seus Dependentes
-* Filmes
-* Fornecedores
-* Registrar empréstimo
-* Devolução
-* Reservas
-* Pagamentos
-* Descontos
-* Consultas ao acervo
+
+
+<b>Cadastrar Clientes:</b> Todos os clientes serão cadastrados no sistema para que possam realizar as operações pertinentes. Nesta operação são coletados dados pessoais tais como (num_inscrição, CPF, nome, endereço, e-mail, local de trabalho, telefone residencial, telefone comercial, telefone celular, sexo, data de nascimento).
+
+<b>Cadastrar Dependentes:</b> Os dependentes dos clientes poderão locar os filmes desde de quer esteja cadastrado no sistema, contendo os seguintes dados (nome, e-mail, sexo e data de nascimento) cada cliente pode cadastrar até 3 dependentes.
+
+<b>Cadastrar Filmes:</b> No cadastro dos filmes (mídias) devem constar as seguintes informações (título original, título em português, países, ano, direção, elenco, sinopse, duração e gênero), gêneros (ação, animação, aventura, comédia, documentário, drama, ficção, guerra, musical, policial, romance, suspense e terror) tipo de mídias (DVD, VHS, Blu-Ray, HD-DVD) classificados em filmes de catálogo e lançamentos.
+
+<b>Cadastrar Fornecedores:</b> No cadastro dos fornecedores desse-se saber (razão social, CNPJ, endereço, telefone e pessoa de contato) sendo necessário a informação de um item (data aquisição, número de série (código de barras) e tipo de mídia).
+
+<b>Cadastrar Reservas:</b> As reservas realizadas pelos clientes devem constar as seguintes informações (data e hora da reserva, tipo de mídia) quando um filme é devolvido o cliente é avisado por e-mail, a reserva tem um prazo de 24 horas para serem retiradas, caso contrário expira-se o prazo.
+
+<b>Cadastrar Locação/Devolução:</b> As informações necessárias para a locação de um filme são (num_inscrição do cliente, data da locação, data da devolução, valor (DVD, VHS, HD-DVD R$ 5,00, Blu-ray R$7,50) e forma de pagamento (dinheiro, cheque, cartão) sendo que para pagamento em cheque desejar-se saber (banco, agência, conta e número do cheque), o filme entregue fora do prazo, cobra-se uma multa (multa=número de dias multiplicado pelo valor da locação, M=n*vl). Caso a locação do item não tenha sido paga no ato da locação, terá de ser paga obrigatoriamente na devolução. 
+
+<b>Visualizar Relatórios:</b> O sistema deve disponibilizar consultas ao acervo via Web, o cliente pode consultar os dados de um filme específico, pelo título (ou parte dele) original ou em português, por gênero, tipo de mídia, ator, diretor, nacionalidade e lançamentos bem como combinações dessas informações. 
 
 
 
