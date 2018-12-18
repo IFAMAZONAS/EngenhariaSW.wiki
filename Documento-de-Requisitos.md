@@ -17,5 +17,8 @@ Este documento tem como apresentar os requisitos coletados para o desenvolviment
 
 <b>Visualizar Relatórios:</b> O sistema deve disponibilizar consultas ao acervo via Web, o cliente pode consultar os dados de um filme específico, pelo título (ou parte dele) original ou em português, por gênero, tipo de mídia, ator, diretor, nacionalidade e lançamentos bem como combinações dessas informações. 
 
+## Diagrama de Casos de USO
+![Diagrama](https://github.com/IFAMAZONAS/EngenhariaSW/blob/master/Projeto%20Video%20Locadora/Imagens/Diagrama%20de%20Casos%20de%20Uso.jpg)
+
 
 
