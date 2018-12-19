@@ -26,3 +26,8 @@ Equipe de Trabalho
       <td>Marcos Rogério</td><td>mroa@cin.ufpe.br</td><td>mrogerio18</td>
    </tr>
 </table>
+
+
+
+Referências de Projetos:
+[Receita -Mais](https://github.com/fga-eps-mds/2017.2-Receita-Mais/wiki)
