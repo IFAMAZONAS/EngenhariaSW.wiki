@@ -1,1 +1,1 @@
-![Diagrama do Banco de Dados](https://github.com/IFAMAZONAS/EngenhariaSW/blob/master/Projeto%20Video%20Locadora/Documentacao/Modelagem%20Banco.jpeg)
+![Diagrama do Banco de Dados](https://github.com/IFAMAZONAS/EngenhariaSW/blob/master/Projeto%20Video%20Locadora/Imagens/Diagrama%20Banco%20de%20Dados.jpeg)
