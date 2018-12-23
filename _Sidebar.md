@@ -33,6 +33,6 @@
 
 4º Sprint
 
-* [Planejamento]()
+* [Planejamento](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Planejamento-4%C2%B0-Sprint)
 * [Resultado]()
 
