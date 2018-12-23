@@ -2,8 +2,10 @@
 
 * Corrigir Bug no campo de telefone e CPF no cadastro do cliente - [ifamfagner]
 * Aplicar regra de no máximo 3 dependentes no cadastro de dependentes - [ifamfagner]
-* CRUD Filmes –[ifamfagner]
+* CRUD Filmes – [ifamfagner]
 * CRUD Fornecedor – [gabrielclavilasoares]
+* CRUD Usuários - [ifamfagner]
+* CRUD Locação e Devolução - [gabrielclavilasoares]
 * CRUD Reserva Filmes –[ ifamfagner ]
 * CRUD Forma de Pagamento - [gabrielclavilasoares]
 * Testes Funcionais – Junit e Selenium [paulolins-ufpe e marcelorosasalves]
