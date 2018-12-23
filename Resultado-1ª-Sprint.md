@@ -6,15 +6,15 @@ Todas as tarefas planejadas para a Sprint foram concluídas. As tarefas planejad
 
 #### Pontos negativos
 
-**Dificuldades para nos reunir devido localização geográfica**
-**Atividades do trabalho**  
-**Projetos de outras disciplinas**
+* Dificuldades para nos reunir devido localização geográfica
+* Atividades do trabalho  
+* Projetos de outras disciplinas
 
 
 #### Pontos positivos
 
-**Apesar das dificuldades, conseguimos nos reunir**
-**Fizemos o planejado**
+* Apesar das dificuldades, conseguimos nos reunir
+* Fizemos o planejado
 
 
 
