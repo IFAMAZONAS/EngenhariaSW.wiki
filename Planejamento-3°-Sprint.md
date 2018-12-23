@@ -12,4 +12,4 @@
 * Implantação da release do 3° Sprint no servidor Heroku - [ ifamfagner ]
 * Postmortem - [paulolins-ufpe , marcelorosasalves e mrogerio18]
 
-Obs: Em virtude das festas de final de ano e feriados(25/12(feriado) e 01/01/19(feriado))está Sprint terá início no dia 26 e término dia 05/01/19.
+#Obs: Em virtude das festas de final de ano e feriados(25/12(feriado) e 01/01/19(feriado))está Sprint terá início no dia 26 e término dia 05/01/19.
