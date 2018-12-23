@@ -1,7 +1,7 @@
 ## Duração do Sprint: 12 à 22/12/18
 
 * Cadastro Clientes –[ifamfagner]
-* Dependentes – [gabrielclavilasoares]
+* Dependentes – [ifamfagner]
 * Filmes - [ ifamfagner ]
 * Fornecedor - [gabrielclavilasoares]
 * Testes Funcionais – Junit e Selenium [paulolins-ufpe]
