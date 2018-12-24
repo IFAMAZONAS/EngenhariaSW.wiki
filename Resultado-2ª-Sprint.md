@@ -1,0 +1,12 @@
+Nesta Sprint não foram concluídas todas as atividades planejadas. Encontramos dificuldades no uso das ferramentas e tecnologias necessárias para a realização das mesmas.
+
+**Atividades que não estavam planejas e foram realizadas**:
+* Correção Bug - ([Issues#34](https://github.com/IFAMAZONAS/EngenhariaSW/issues/34));
+* Mudança do Banco de dados MySQL para PostgreSQL - Esta foi mudança necessária devido as restrições da plataforma Heroku em relação ao MySQL. 
+ 
+**Atividades que estavam planejadas e não foram concluídas**:
+* CRUD Filmes[(Issues#16)](https://github.com/IFAMAZONAS/EngenhariaSW/issues/16); 
+* CRUD Fornecedor[(Issues#17)](https://github.com/IFAMAZONAS/EngenhariaSW/issues/17); 
+* Testes Unitários[(Issues#18)](https://github.com/IFAMAZONAS/EngenhariaSW/issues/18).  
+Obs:Estas atividades foram inseridas na 3ª Sprint.
+
