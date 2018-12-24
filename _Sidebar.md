@@ -12,7 +12,7 @@
 1.  [Documento de Casos de Testes](pagina4)
 1.  [Diagrama do Banco de Dados](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Diagrama-do-Banco-de-Dados)
 1.  [Diagrama de Implementação](pagina6)
-1.  [Documento dos atributos de Qualidade](pagina7)
+1.  [Documento dos atributos de Qualidade](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Atributos-de-Qualidade)
 
 
 ### Sprints
