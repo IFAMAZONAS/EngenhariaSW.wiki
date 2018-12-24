@@ -1,6 +1,6 @@
 ## Fechamento da Sprint
 
-Todas as tarefas planejadas para a Sprint foram concluídas. As tarefas planejadas para a sprint foram feitas principalmente pela dependência entre elas. Realizamos as descrições dos casos de uso, definimos as classes e por fim modelamos o banco de dados com seus scripts, finalizando com a configuração do ambiente.
+Todas as tarefas planejadas para a Sprint foram concluídas principalmente pela dependência entre elas. Realizamos as descrições dos casos de uso, definimos das classes e por fim modelamos o banco de dados com seus scripts, finalizando com a configuração do ambiente.
 
 ### Retrospectiva
 
