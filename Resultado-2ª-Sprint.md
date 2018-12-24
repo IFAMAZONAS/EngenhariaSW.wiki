@@ -10,3 +10,21 @@ Nesta Sprint não foram concluídas todas as atividades planejadas. Encontramos 
 * Testes Unitários[(Issues#18)](https://github.com/IFAMAZONAS/EngenhariaSW/issues/18).  
 Obs:Estas atividades foram inseridas na 3ª Sprint.
 
+### Retrospectiva
+
+#### Pontos negativos
+
+* Dificuldades no uso das ferramentas
+* Dificuldades no uso de tecnologias
+
+
+
+#### Pontos positivos
+
+* Amadurecimento do uso do GitHub
+
+
+
+
+
+
