@@ -8,7 +8,7 @@
 ### Desenvolvimento de Software
 1.  [Documento de Requisitos](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Documento-de-Requisitos)
 1.  [Documento de Casos de uso](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Casos-de-Uso)
-1.  [Diagrama de Classes](pagina3)
+1.  [Diagrama de Classes](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Diagrama-de-Classes)
 1.  [Documento de Casos de Testes](pagina4)
 1.  [Diagrama do Banco de Dados](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Diagrama-do-Banco-de-Dados)
 1.  [Diagrama de Implementação](pagina6)
