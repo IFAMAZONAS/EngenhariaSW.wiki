@@ -11,7 +11,7 @@
 1.  [Diagrama de Classes](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Diagrama-de-Classes)
 1.  [Documento de Casos de Testes](pagina4)
 1.  [Diagrama do Banco de Dados](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Diagrama-do-Banco-de-Dados)
-1.  [Diagrama de Implementação](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Diagrama-de-Implementa%C3%A7%C3%A3o)
+1.  [Diagrama de Implantação](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Diagrama-de-Implementa%C3%A7%C3%A3o)
 1.  [Documento dos atributos de Qualidade](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Atributos-de-Qualidade)
 
 
