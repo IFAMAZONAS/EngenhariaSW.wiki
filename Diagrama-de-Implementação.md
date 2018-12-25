@@ -5,4 +5,4 @@ O diagrama de implementação descreve a implementação física de informaçõe
 
 * Propiciar uma visão da topologia do sistema do hardware.
 
-![](https://github.com/IFAMAZONAS/EngenhariaSW/blob/master/Projeto%20Video%20Locadora/Imagens/Diagrama%20de%20Implementa%C3%A7%C3%A3o.png)
+![](https://github.com/IFAMAZONAS/EngenhariaSW/blob/master/Projeto%20Video%20Locadora/Imagens/Diagrama%20de%20Implanta%C3%A7%C3%A3o.JPG)
