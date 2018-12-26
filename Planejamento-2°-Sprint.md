@@ -237,7 +237,7 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
    </tr>
 <tr>
       <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/17" target="_blank">#-CT Testes Aceitação</a></td>
-     <td>Como desenvolvedor, eu quero testar as funcionalidades implementadas nestes sprint com as histórias de usuários, a fim de garanttir ao meu Cliente as funcionalidades dos métodos da 1ª release.</td>
+     <td>Como desenvolvedor, eu quero testar as funcionalidades implementadas nestes sprint com as histórias de usuários, a fim de garantir ao meu Cliente as funcionalidades dos métodos da 1ª release.</td>
      <td>
     <ul>  
            <li> Leonardo Damim <br> </li>           
