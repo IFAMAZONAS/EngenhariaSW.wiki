@@ -1,4 +1,4 @@
-O diagrama de implementação descreve a implementação física de informações geradas pelo programa de software da Vídeo Locadora Imperial em componentes de hardware.
+O diagrama de implantação descreve a implementação física de informações geradas pelo programa de software da Vídeo Locadora Imperial com os componentes de hardware.
 
 * Mostrar quais elementos de software são implementados por quais elementos de hardware.
 
