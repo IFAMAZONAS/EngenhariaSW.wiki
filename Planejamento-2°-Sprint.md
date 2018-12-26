@@ -116,124 +116,136 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
    </tr>
    <tr>
       <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/" target="_blank"># -CT Testes Funcionais</a></td>
-     <td>Como desenvolver, eu quero testar a funcionalidades de inserir clientes garantindo a funcionalidade do método.</td>
+     <td>Como desenvolvedor, eu quero testar a funcionalidades de inserir clientes garantindo a funcionalidade do método.</td>
      <td>
       <ul> 
            <li> Marcelo Rosas <br> </li>
            <li> Paulo Lins <br> </li> 
+         <li> Marcos Rogério <br> </li> 
       </ul> 
      </td>
     </tr>
    <tr>
       <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/" target="_blank">#-CT Testes Funcionais</a></td>
-     <td>Como desenvolver, eu quero testar a funcionalidades de consultar clientes garantindo a funcionalidade do método.</td>
+     <td>Como desenvolvedor, eu quero testar a funcionalidades de consultar clientes garantindo a funcionalidade do método.</td>
      <td>
     <ul>  
            <li> Marcelo Rosas <br> </li>
            <li> Paulo Lins <br> </li> 
+         <li> Marcos Rogério <br> </li>
       </ul> </td>
    </tr> 
    <tr>
       <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/" target="_blank">#-CT Testes Funcionais</a></td>
-     <td>Como desenvolver, eu quero testar a funcionalidades de remover clientes garantindo a funcionalidade do método.</td>
+     <td>Como desenvolvedor, eu quero testar a funcionalidades de remover clientes garantindo a funcionalidade do método.</td>
      <td>
     <ul>  
            <li> Marcelo Rosas <br> </li>
            <li> Paulo Lins <br> </li> 
+         <li> Marcos Rogério <br> </li> 
       </ul> </td>
    </tr> 
   <tr>
       <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/17" target="_blank">#-CT Testes Funcionais</a></td>
-     <td>Como desenvolver, eu quero testar a funcionalidades de adicionar Dependentes garantindo a funcionalidade do método.</td>
+     <td>Como desenvolvedor, eu quero testar a funcionalidades de adicionar Dependentes garantindo a funcionalidade do método.</td>
      <td>
     <ul>  
-           <li> Marcelo Rosas <br> </li>
+          <li> Marcelo Rosas <br> </li>
            <li> Paulo Lins <br> </li> 
+         <li> Marcos Rogério <br> </li>
       </ul> </td>
    </tr>
 <tr>
       <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/17" target="_blank">#-CT Testes Funcionais</a></td>
-     <td>Como desenvolver, eu quero testar a funcionalidades de consultar Dependentes garantindo a funcionalidade do método.</td>
+     <td>Como desenvolvedor, eu quero testar a funcionalidades de consultar Dependentes garantindo a funcionalidade do método.</td>
      <td>
     <ul>  
            <li> Marcelo Rosas <br> </li>
            <li> Paulo Lins <br> </li> 
+         <li> Marcos Rogério <br> </li> 
       </ul> </td>
    </tr>
 <tr>
       <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/17" target="_blank">#-CT Testes Funcionais</a></td>
-     <td>Como desenvolver, eu quero testar a funcionalidades de remover Dependentes garantindo a funcionalidade do método.</td>
+     <td>Como desenvolvedor, eu quero testar a funcionalidades de remover Dependentes garantindo a funcionalidade do método.</td>
      <td>
     <ul>  
            <li> Marcelo Rosas <br> </li>
            <li> Paulo Lins <br> </li> 
+         <li> Marcos Rogério <br> </li> 
       </ul> </td>
    </tr>
 <tr>
       <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/17" target="_blank">#-CT Testes Funcionais</a></td>
-     <td>Como desenvolver, eu quero testar a funcionalidades de adicionar Filmes garantindo a funcionalidade do método.</td>
+     <td>Como desenvolvedor, eu quero testar a funcionalidades de adicionar Filmes garantindo a funcionalidade do método.</td>
      <td>
     <ul>  
            <li> Marcelo Rosas <br> </li>
            <li> Paulo Lins <br> </li> 
+         <li> Marcos Rogério <br> </li>
       </ul> </td>
    </tr>
 <tr>
       <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/17" target="_blank">#-CT Testes Funcionais</a></td>
-     <td>Como desenvolver, eu quero testar a funcionalidades de consultar Filmes garantindo a funcionalidade do método.</td>
+     <td>Como desenvolvedor, eu quero testar a funcionalidades de consultar Filmes garantindo a funcionalidade do método.</td>
      <td>
     <ul>  
            <li> Marcelo Rosas <br> </li>
            <li> Paulo Lins <br> </li> 
+         <li> Marcos Rogério <br> </li> 
       </ul> </td>
    </tr>
 <tr>
       <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/17" target="_blank">#-CT Testes Funcionais</a></td>
-     <td>Como desenvolver, eu quero testar a funcionalidades de excluir Filmes garantindo a funcionalidade do método.</td>
+     <td>Como desenvolvedor, eu quero testar a funcionalidades de excluir Filmes garantindo a funcionalidade do método.</td>
      <td>
     <ul>  
            <li> Marcelo Rosas <br> </li>
            <li> Paulo Lins <br> </li> 
+         <li> Marcos Rogério <br> </li>
       </ul> </td>
    </tr>
 <tr>
       <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/17" target="_blank">#-CT Testes Funcionais</a></td>
-     <td>Como desenvolver, eu quero testar a funcionalidades de adicionar Forncedor garantindo a funcionalidade do método.</td>
+     <td>Como desenvolvedor, eu quero testar a funcionalidades de adicionar Forncedor garantindo a funcionalidade do método.</td>
      <td>
     <ul>  
            <li> Marcelo Rosas <br> </li>
            <li> Paulo Lins <br> </li> 
+         <li> Marcos Rogério <br> </li>
       </ul> </td>
    </tr>
 <tr>
       <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/17" target="_blank">#-CT Testes Funcionais</a></td>
-     <td>Como desenvolver, eu quero testar a funcionalidades de consutar Fornecedor garantindo a funcionalidade do método.</td>
+     <td>Como desenvolvedor, eu quero testar a funcionalidades de consutar Fornecedor garantindo a funcionalidade do método.</td>
      <td>
     <ul>  
            <li> Marcelo Rosas <br> </li>
            <li> Paulo Lins <br> </li> 
+         <li> Marcos Rogério <br> </li>
       </ul> </td>
    </tr>
 <tr>
       <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/17" target="_blank">#-CT Testes Funcionais</a></td>
-     <td>Como desenvolver, eu quero testar a funcionalidades de remover Fornecedor garantindo a funcionalidade do método.</td>
+     <td>Como desenvolvedor, eu quero testar a funcionalidades de remover Fornecedor garantindo a funcionalidade do método.</td>
      <td>
     <ul>  
            <li> Marcelo Rosas <br> </li>
            <li> Paulo Lins <br> </li> 
+         <li> Marcos Rogério <br> </li>
       </ul> </td>
    </tr>
 <tr>
       <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/17" target="_blank">#-CT Testes Aceitação</a></td>
-     <td>Como desenvolver, eu quero testar as funcionalidades implementadas nestes sprint com as histórias de usuários, a fim de garanttir ao meu Cliente as funcionalidades dos métodos da 1ª release.</td>
+     <td>Como desenvolvedor, eu quero testar as funcionalidades implementadas nestes sprint com as histórias de usuários, a fim de garanttir ao meu Cliente as funcionalidades dos métodos da 1ª release.</td>
      <td>
     <ul>  
            <li> Leonardo Damim <br> </li>           
       </ul> </td>
 </tr>
 <tr>
-      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/17" target="_blank">#-CT Testes Aceitação</a></td>
-     <td>Como desenvolver, eu quero implantar o serviço da Locadora Imperial na plataforma de serviços Heroku da 1ª release.</td>
+      <td><a href="http://sistema-locadora.herokuapp.com/login" target="_blank">1ª Release do Sistema Locadora Imperial</a></td>
+     <td>Como desenvolvedor, eu quero implantar o serviço da Locadora Imperial na plataforma de serviços Heroku da 1ª release.</td>
      <td>
     <ul>  
            <li> Raimundo Fagner <br> </li>           
