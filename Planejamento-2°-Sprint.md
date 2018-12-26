@@ -53,7 +53,7 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
       </ul> </td>
    </tr> 
    <tr>
-      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/15" target="_blank"># CRUD Filmes</a></td>
+      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/16" target="_blank">#16 CRUD Filmes</a></td>
      <td>Como usuário, eu quero cadastrar, excluir e alterar os filmes da locadora Imperial.</td>
      <td>
     <ul>  
@@ -62,7 +62,7 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
       </ul> </td>
    </tr> 
   <tr>
-      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/15" target="_blank"># CRUD Fornecedor</a></td>
+      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/17" target="_blank">#17 CRUD Fornecedor</a></td>
      <td>Como usuário, eu quero cadastrar, excluir e alterar os filmes da locadora Imperial.</td>
      <td>
     <ul>  
