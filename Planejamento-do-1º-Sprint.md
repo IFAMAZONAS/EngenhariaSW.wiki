@@ -1,6 +1,6 @@
 ## Duração do Sprint: 03 à 11/12/18
 ## 1. Planejamento
-O foco destes sprint é priorizar a documnetação (diagramas, banco de dados, funcionalidades) a priorização dos itens está no documento de requisitos descrito e autorizado pelo cliente Vinícus.
+O foco destes sprint é priorizar a documentação (diagramas, banco de dados, funcionalidades) a priorização dos itens está no documento de requisitos descrito e autorizado pelo cliente Vinícus.
 
 ### 1.1. Papéis
 <table>
