@@ -13,10 +13,8 @@ O presente documento apresenta as histórias de usuários a serem realizadas dur
      <td>8
      <td>
       <ul> 
-           <li> Marcelo Rosas <br> </li>
-           <li> Paulo Lins <br> </li> 
-      </ul> 
-     </td>
+           <li> Raimundo Fagner  <br> </li>
+       </ul> </td>
     </tr>
    <tr>
       <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/15" target="_blank">#15. CRUD Dependentes</a></td>
@@ -24,8 +22,8 @@ O presente documento apresenta as histórias de usuários a serem realizadas dur
      <td>13
      <td>
     <ul>  
-           <li> Marcelo Rosas <br> </li>
-           <li> Paulo Lins <br> </li> 
+           <li> Gabriel Clavila  <br> </li>
+            
       </ul> </td>
    </tr> 
    <tr>
