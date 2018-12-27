@@ -90,7 +90,7 @@ O presente documento apresenta as histórias de usuários a serem realizadas dur
       </ul> </td>
 </tr>
 <tr>
-     <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/27" target="_blank">#27. CRUD Usuários</a></td>
+     <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/27" target="_blank">#27. CRUD Consultas ao Acervo </a></td>
      <td>Como usuário, eu quero consultar ao acervo via Web, o mesmo pode consultar os dados de um filme específico, pelo título (ou parte dele) original ou em português, por gênero, tipo de mídia, ator, diretor, nacionalidade e lançamentos bem como combinações dessas informações.</td>
      <td>8
      <td>
