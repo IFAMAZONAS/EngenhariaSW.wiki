@@ -45,8 +45,8 @@ O presente documento apresenta as histórias de usuários a serem realizadas dur
       </ul> </td>
    </tr>
 <tr>
-     <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/19" target="_blank">#19. Revisão dos Casos de Uso</a></td>
-     <td>Como usuário, eu quero revisar os casos de uso para melhorar o atendimento das funcionalidades exigidas pelo Cliente.</td>
+     <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/16" target="_blank">#16. CRUD Filme</a></td>
+     <td>Como usuário, eu quero cadastrar, excluir e alterar os filmes da locadora .</td>
      <td>
     <ul>  
            <li> Marcelo Rosas <br> </li>
