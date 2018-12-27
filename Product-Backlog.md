@@ -31,9 +31,8 @@ O presente documento apresenta as histórias de usuários a serem realizadas dur
      <td>5
      <td>
     <ul>  
-           <li> Marcelo Rosas <br> </li>
-           <li> Paulo Lins <br> </li> 
-      </ul> </td>
+           <li> Raimundo Fagner <br> </li>
+       </ul> </td>
    </tr> 
   <tr>
       <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/17" target="_blank">#17. CRUD Fornecedor</a></td>
@@ -41,9 +40,8 @@ O presente documento apresenta as histórias de usuários a serem realizadas dur
      <td>8
      <td>
     <ul>  
-           <li> Marcelo Rosas <br> </li>
-           <li> Paulo Lins <br> </li> 
-      </ul> </td>
+           <li> Gabriel Clavila <br> </li>
+        </ul> </td>
    </tr>
 <tr>
      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/23" target="_blank">#23. CRUD Forma de Pagamento</a></td>
@@ -51,9 +49,8 @@ O presente documento apresenta as histórias de usuários a serem realizadas dur
      <td>3
      <td>
     <ul>  
-           <li> Marcelo Rosas <br> </li>
-           <li> Paulo Lins <br> </li> 
-      </ul> </td>
+           <li> Gabriel Clavila <br> </li>
+        </ul> </td>
 </tr>
 <tr>
      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/24" target="_blank">#24. CRUD Reserva de Filmes</a></td>
@@ -61,9 +58,8 @@ O presente documento apresenta as histórias de usuários a serem realizadas dur
      <td>8
      <td>
     <ul>  
-           <li> Marcelo Rosas <br> </li>
-           <li> Paulo Lins <br> </li> 
-      </ul> </td>
+           <li> Raimundo Fagner <br> </li>
+       </ul> </td>
 </tr>
 <tr>
      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/25" target="_blank">#25. CRUD Locação/Devolução</a></td>
@@ -71,9 +67,8 @@ O presente documento apresenta as histórias de usuários a serem realizadas dur
      <td>2
      <td>
     <ul>  
-           <li> Marcelo Rosas <br> </li>
-           <li> Paulo Lins <br> </li> 
-      </ul> </td>
+           <li> Gabriel Clavila <br> </li>
+        </ul> </td>
 </tr>
 <tr>
      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/26" target="_blank">#26. CRUD Usuários</a></td>
@@ -81,10 +76,8 @@ O presente documento apresenta as histórias de usuários a serem realizadas dur
      <td>13
      <td>
     <ul>  
-           <li> Marcelo Rosas <br> </li>
-           <li> Paulo Lins <br> </li> 
-           <li> Marcos Rogério<br> </li>
-      </ul> </td>
+           <li> Raimundo Fagner <br> </li>
+       </ul> </td>
 </tr>
 <tr>
      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/27" target="_blank">#27. CRUD Consultas ao Acervo </a></td>
@@ -92,8 +85,7 @@ O presente documento apresenta as histórias de usuários a serem realizadas dur
      <td>8
      <td>
     <ul>  
-           <li> Marcelo Rosas <br> </li>
-           <li> Paulo Lins <br> </li> 
-           <li> Marcos Rogério<br> </li>
-      </ul> </td>
+           <li> Raimundo Fagner <br> </li>
+           <li> Gabriel Clavila <br> </li> 
+        </ul> </td>
 </tr>
