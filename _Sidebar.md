@@ -10,7 +10,7 @@
 1.  [Documento de Requisitos](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Documento-de-Requisitos)
 1.  [Documento de Casos de uso](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Casos-de-Uso)
 1.  [Diagrama de Classes](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Diagrama-de-Classes)
-1.  [Documento de Casos de Testes](pagina4)
+1.  [Documento de Casos de Testes](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Documento-de-Casos-de-Testes)
 1.  [Diagrama do Banco de Dados](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Diagrama-do-Banco-de-Dados)
 1.  [Diagrama de Implantação](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Diagrama-de-Implanta%C3%A7%C3%A3o)
 1.  [Documento dos atributos de Qualidade](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Atributos-de-Qualidade)
