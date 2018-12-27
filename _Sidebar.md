@@ -6,7 +6,7 @@
 1.  [Ata da 5ª Reunião](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/5%C2%BA-Reuni%C3%A3o-da-EquipeIFAM)
 
 ### Desenvolvimento de Software
-1.  [Product Backlog]()
+1.  [Product Backlog](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Product-Backlog)
 1.  [Documento de Requisitos](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Documento-de-Requisitos)
 1.  [Documento de Casos de uso](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Casos-de-Uso)
 1.  [Diagrama de Classes](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Diagrama-de-Classes)
