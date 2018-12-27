@@ -8,7 +8,7 @@ Equipe de Trabalho
       <td><b>Nome</b></td><td><b>Email</b></td><td><b>GitHub</b></td>
    </tr>
    <tr>
-      <td>Gabriel Cávilla</td><td>gcs2@cin.ufpe.br</td><td>gabrielclavilasoares</td>
+      <td>Gabriel Clavila</td><td>gcs2@cin.ufpe.br</td><td>gabrielclavilasoares</td>
    </tr>
    <tr>
       <td>Marcelo Rosas</td><td>mra3@cin.ufpe.br</td><td>marcelorosasalves</td>
