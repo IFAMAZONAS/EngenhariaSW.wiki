@@ -23,7 +23,6 @@ O presente documento apresenta as histórias de usuários a serem realizadas dur
      <td>
     <ul>  
            <li> Gabriel Clavila  <br> </li>
-            
       </ul> </td>
    </tr> 
    <tr>
