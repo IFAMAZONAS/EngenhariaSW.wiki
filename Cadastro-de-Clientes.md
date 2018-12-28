@@ -80,3 +80,16 @@ Descrição: Este caso de teste tem como objetivo não cadastrar o cliente caso 
 Pré-condições: O cliente não está cadastrado, o campo 'Endereço Residencial' esteja Nulo e botão salvar foi acionado.<br>
 Pós-condições: Mensagem de "Cadastrado não realizado, campo 'Endereço Residencial' Nulo", permanece na Tela de Cadastro de Cliente destacando o  Campo Nulo.<br>
 Dados necessários: Não há.
+
+<h4>TC 11- Campo 'Endereço do Trabalho' Vazio </h4>
+Descrição: Este caso de teste tem como objetivo não cadastrar o cliente caso o campo 'Endereço do Trabalho' esteja vazio.<br>
+Pré-condições: O cliente não está cadastrado, o campo 'Endereço do Trabalho' esteja vazio e botão salvar foi acionado.<br>
+Pós-condições: Mensagem de "Cadastrado não realizado, campo 'Endereço do Trabalho' vazio", permanece na Tela de Cadastro de Cliente destacando o  Campo vazio.<br>
+Dados necessários: Não há.
+
+<h4>TC 12- Campo 'Endereço do Trabalho' Nulo </h4>
+Descrição: Este caso de teste tem como objetivo não cadastrar o cliente caso o campo 'Endereço do Trabalho' esteja Nulo.<br>
+Pré-condições: O cliente não está cadastrado, o campo 'Endereço do Trabalho' esteja Nulo e botão salvar foi acionado.<br>
+Pós-condições: Mensagem de "Cadastrado não realizado, campo 'Endereço do Trabalho' Nulo", permanece na Tela de Cadastro de Cliente destacando o  Campo Nulo.<br>
+Dados necessários: Não há.
+
