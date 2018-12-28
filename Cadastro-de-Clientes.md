@@ -93,3 +93,31 @@ Pré-condições: O cliente não está cadastrado, o campo 'Endereço do Trabalh
 Pós-condições: Mensagem de "Cadastrado não realizado, campo 'Endereço do Trabalho' Nulo", permanece na Tela de Cadastro de Cliente destacando o  Campo Nulo.<br>
 Dados necessários: Não há.
 
+<h4>TC 13- Campo 'Telefone Residencial' Vazio </h4>
+Descrição: Este caso de teste tem como objetivo não cadastrar o cliente caso o campo 'Telefone Residencial' esteja Vazio.<br>
+Pré-condições: O cliente não está cadastrado, o campo 'Telefone Residencial' esteja Vazio e botão salvar foi acionado.<br>
+Pós-condições: Mensagem de "Cadastrado não realizado, campo 'Telefone Residencial' Vazio", permanece na Tela de Cadastro de Cliente destacando o  Campo Vazio.<br>
+Dados necessários: Não há.
+
+<h4>TC 14- Campo 'Telefone Residencial' Nulo </h4>
+Descrição: Este caso de teste tem como objetivo não cadastrar o cliente caso o campo 'Telefone Residencial' esteja Nulo.<br>
+Pré-condições: O cliente não está cadastrado, o campo 'Telefone Residencial' esteja Nulo e botão salvar foi acionado.<br>
+Pós-condições: Mensagem de "Cadastrado não realizado, campo 'Telefone Residencial' Nulo", permanece na Tela de Cadastro de Cliente destacando o  Campo Nulo.<br>
+Dados necessários: Não há.
+
+<h4>TC 15- Campo 'Telefone Residencial' Inválido </h4>
+Descrição: Este caso de teste tem como objetivo não cadastrar o cliente caso o campo 'Telefone Residencial' esteja Inválido, aceitando somente números.<br>
+Pré-condições: O cliente não está cadastrado, o campo 'Telefone Residencial' esteja Inválido e botão salvar foi acionado.<br>
+Pós-condições: Mensagem de "Cadastrado não realizado, campo 'Telefone Residencial' Inválido", permanece na Tela de Cadastro de Cliente destacando o  Campo Inválido.<br>
+Dados necessários: Telefone Residencial.
+
+<h4>TC 16- Campo 'Telefone Residencial' Tamanho Inválido, abaixo de 8 números </h4>
+Descrição: Este caso de teste tem como objetivo não cadastrar o cliente caso o campo 'Telefone Residencial' esteja com Tamanho Inválido, abaixo de 8 números.<br>
+Pré-condições: O cliente não está cadastrado, o campo 'Telefone Residencial' esteja co tamanho Inválido e botão salvar foi acionado.<br>
+Pós-condições: Mensagem de "Cadastrado não realizado, campo 'Telefone Residencial'Tamanho Inválido', permanece na Tela de Cadastro de Cliente destacando o  Campo Inválido.<br>
+Dados necessários: Telefone Residencial.
+
+
+
+
+
