@@ -9,6 +9,7 @@
 1.  [Product Backlog](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Product-Backlog)
 1.  [Documento de Requisitos](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Documento-de-Requisitos)
 1.  [Documento de Casos de uso](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Casos-de-Uso)
+1.  [Diagrama de Casos de uso]()
 1.  [Diagrama de Classes](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Diagrama-de-Classes)
 1.  [Documento de Casos de Testes](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Documento-de-Casos-de-Testes)
 1.  [Diagrama do Banco de Dados](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Diagrama-do-Banco-de-Dados)
