@@ -1,1 +1,0 @@
-O sistema de informação para a vídeo locadora Imperial tem como objetivo a gerencia das atividades de atendimento aos seus clientes, e deve dispor das seguintes funcionalidades: cadastro de clientes e dependentes, filmes, fornecedores, registrar empréstimo, devolução, reservas, pagamentos, descontos e consultas.
