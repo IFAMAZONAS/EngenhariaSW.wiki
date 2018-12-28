@@ -31,5 +31,52 @@ Dados necessários: nome, e-mail,endereço residencial, trabalho, telefone resid
 Descrição: Este caso de teste tem como objetivo não cadastrar o cliente caso o campo 'Nome' esteja vazio.<br>
 Pré-condições: o cliente não está cadastrado, o campo 'Nome' está vazio e botão salvar foi acionado.<br>
 Pós-condições: mensagem de "Cadastrado não realizado, campo Nome vazio", permanece na Tela de Cadastro de Cliente destacando o campos 'Nome'.<br>
-Dados necessários: nome, e-mail,endereço residencial, trabalho, telefone residencia, celular, comercial,sexo e data de nascimento.
+Dados necessários: Não há.
 
+<h4>TC 05- Campos 'Nome' nulo</h4>
+Descrição: Este caso de teste tem como objetivo não cadastrar o cliente caso o campo 'Nome' esteja nulo.<br>
+Pré-condições: o cliente não está cadastrado, o campo 'Nome' está nulo e botão salvar foi acionado.<br>
+Pós-condições: mensagem de "Cadastrado não realizado, campo Nome nulo", permanece na Tela de Cadastro de Cliente destacando o campo 'Nome'.<br>
+Dados necessários: Não há.
+
+<h4>TC 06- Campos 'Nome' inválido</h4>
+Descrição: Este caso de teste tem como objetivo não cadastrar o cliente caso o campo 'Nome' esteja inválido.<br>
+Pré-condições: o cliente não está cadastrado, o campo 'Nome' possuir caracteres inválidos (alfanuméricos) e botão salvar foi acionado.<br>
+Pós-condições: mensagem de "Cadastrado não realizado, campo Nome inválido", permanece na Tela de Cadastro de Cliente destacando o campo 'Nome'.<br>
+Dados necessários: Nome.
+
+<h4>TC 07- Campo 'Email' Vazio </h4>
+Descrição: Este caso de teste tem como objetivo não cadastrar o cliente caso o campo Email esteja vazio.<br>
+Pré-condições: o cliente não está cadastrado, o campo Email esteja vazio e botão salvar foi acionado.<br>
+Pós-condições: mensagem de "Cadastrado não realizado, campo Email vazio", permanece na Tela de Cadastro de Cliente destacando o  Campo vazio.<br>
+Dados necessários: Não há.
+
+<h4>TC 08- Campo 'Email' Nulo</h4>
+Descrição: Este caso de teste tem como objetivo não cadastrar o cliente caso o campo Email esteja nulo.<br>
+Pré-condições: o cliente não está cadastrado, o campo Email esteja nulo e botão salvar foi acionado.<br>
+Pós-condições: mensagem de "Cadastrado não realizado, campo Email nulo", permanece na Tela de Cadastro de Cliente destacando o  Campo nulo.<br>
+Dados necessários: Não há.
+
+<h4>TC 09- Campo 'Email' inválido</h4>
+Descrição: Este caso de teste tem como objetivo não cadastrar o cliente caso o campo Email esteja inválido.<br>
+Pré-condições: o cliente não está cadastrado, o campo Email esteja inválido e botão salvar foi acionado.<br>
+Pós-condições: mensagem de "Cadastrado não realizado, campo Email inválido", permanece na Tela de Cadastro de Cliente destacando o  Campo inválido.<br>
+Dados necessários: E-mail.
+
+<h4>TC 10- Campo 'Email' já cadastrado </h4>
+Descrição: Este caso de teste tem como objetivo não cadastrar o cliente caso o campo Email esteja cadastrado na base de dados do sistema.<br>
+Pré-condições: o cliente não está cadastrado,informou um Email já cadastrado e botão salvar foi acionado.<br>
+Pós-condições: mensagem de "Cadastrado não realizado, campo Email já cadastrado", permanece na Tela de Cadastro de Cliente destacando o  Campo 'Email'.<br>
+Dados necessários: E-mail.
+
+<h4>TC 11- Campo 'Endereço Residencial' Vazio </h4>
+Descrição: Este caso de teste tem como objetivo não cadastrar o cliente caso o campo 'Endereço Residencial' esteja vazio.<br>
+Pré-condições: O cliente não está cadastrado, o campo 'Endereço Residencial' esteja vazio e botão salvar foi acionado.<br>
+Pós-condições: Mensagem de "Cadastrado não realizado, campo 'Endereço Residencial' vazio", permanece na Tela de Cadastro de Cliente destacando o  Campo vazio.<br>
+Dados necessários: Não há.
+
+<h4>TC 12- Campo 'Endereço Residencial' Nulo </h4>
+Descrição: Este caso de teste tem como objetivo não cadastrar o cliente caso o campo 'Endereço Residencial' esteja Nulo.<br>
+Pré-condições: O cliente não está cadastrado, o campo 'Endereço Residencial' esteja Nulo e botão salvar foi acionado.<br>
+Pós-condições: Mensagem de "Cadastrado não realizado, campo 'Endereço Residencial' Nulo", permanece na Tela de Cadastro de Cliente destacando o  Campo Nulo.<br>
+Dados necessários: Não há.
