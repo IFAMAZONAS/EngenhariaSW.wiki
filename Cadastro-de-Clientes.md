@@ -117,29 +117,29 @@ Pré-condições: O cliente não está cadastrado, o campo 'Telefone Residencial
 Pós-condições: Mensagem de "Cadastrado não realizado, campo 'Telefone Residencial'Tamanho Inválido', permanece na Tela de Cadastro de Cliente destacando o  Campo Inválido.<br>
 Dados necessários: Telefone Residencial.
 
-<h4>TC 17- Campo 'Telefone de Trabalho' Vazio </h4>
-Descrição: Este caso de teste tem como objetivo não cadastrar o cliente caso o campo 'Telefone de Trabalho' esteja Vazio.<br>
-Pré-condições: O cliente não está cadastrado, o campo 'Telefone de Trabalho' esteja Vazio e botão salvar foi acionado.<br>
-Pós-condições: Mensagem de "Cadastrado não realizado, campo 'Telefone de Trabalho' Vazio", permanece na Tela de Cadastro de Cliente destacando o  Campo Vazio.<br>
+<h4>TC 17- Campo 'Telefone Comercial' Vazio </h4>
+Descrição: Este caso de teste tem como objetivo não cadastrar o cliente caso o campo 'Telefone Comercial' esteja Vazio.<br>
+Pré-condições: O cliente não está cadastrado, o campo 'Telefone Comercial' esteja Vazio e botão salvar foi acionado.<br>
+Pós-condições: Mensagem de "Cadastrado não realizado, campo 'Telefone Comercial' Vazio", permanece na Tela de Cadastro de Cliente destacando o  Campo Vazio.<br>
 Dados necessários: Não há.
 
-<h4>TC 18- Campo 'Telefone de Trabalho' Nulo </h4>
-Descrição: Este caso de teste tem como objetivo não cadastrar o cliente caso o campo 'Telefone de Trabalho' esteja Nulo.<br>
-Pré-condições: O cliente não está cadastrado, o campo 'Telefone de Trabalho' esteja Nulo e botão salvar foi acionado.<br>
-Pós-condições: Mensagem de "Cadastrado não realizado, campo 'Telefone de Trabalho' Nulo", permanece na Tela de Cadastro de Cliente destacando o  Campo Nulo.<br>
+<h4>TC 18- Campo 'Telefone Comercial' Nulo </h4>
+Descrição: Este caso de teste tem como objetivo não cadastrar o cliente caso o campo 'Telefone Comercial' esteja Nulo.<br>
+Pré-condições: O cliente não está cadastrado, o campo 'Telefone Comercial' esteja Nulo e botão salvar foi acionado.<br>
+Pós-condições: Mensagem de "Cadastrado não realizado, campo 'Telefone Comercial' Nulo", permanece na Tela de Cadastro de Cliente destacando o  Campo Nulo.<br>
 Dados necessários: Não há.
 
-<h4>TC 19- Campo 'Telefone de Trabalho' Inválido </h4>
-Descrição: Este caso de teste tem como objetivo não cadastrar o cliente caso o campo 'Telefone de Trabalho' esteja Inválido, aceitando somente números.<br>
-Pré-condições: O cliente não está cadastrado, o campo 'Telefone de Trabalho' esteja Inválido e botão salvar foi acionado.<br>
-Pós-condições: Mensagem de "Cadastrado não realizado, campo 'Telefone de Trabalho' Inválido", permanece na Tela de Cadastro de Cliente destacando o  Campo Inválido.<br>
-Dados necessários: Telefone de Trabalho.
+<h4>TC 19- Campo 'Telefone Comercial' Inválido </h4>
+Descrição: Este caso de teste tem como objetivo não cadastrar o cliente caso o campo 'Telefone Comercial' esteja Inválido, aceitando somente números.<br>
+Pré-condições: O cliente não está cadastrado, o campo 'Telefone Comercial' esteja Inválido e botão salvar foi acionado.<br>
+Pós-condições: Mensagem de "Cadastrado não realizado, campo 'Telefone Comercial' Inválido", permanece na Tela de Cadastro de Cliente destacando o  Campo Inválido.<br>
+Dados necessários: Telefone Comercial.
 
-<h4>TC 20- Campo 'Telefone de Trabalho' Tamanho Inválido, abaixo de 8 números </h4>
-Descrição: Este caso de teste tem como objetivo não cadastrar o cliente caso o campo 'Telefone de Trabalho' esteja com Tamanho Inválido, abaixo de 8 números.<br>
-Pré-condições: O cliente não está cadastrado, o campo 'Telefone de Trabalho' esteja com tamanho Inválido e botão salvar foi acionado.<br>
-Pós-condições: Mensagem de "Cadastrado não realizado, campo 'Telefone de Trabalho'Tamanho Inválido', permanece na Tela de Cadastro de Cliente destacando o  Campo Inválido.<br>
-Dados necessários: Telefone de Trabalho.
+<h4>TC 20- Campo 'Telefone Comercial' Tamanho Inválido, abaixo de 8 números </h4>
+Descrição: Este caso de teste tem como objetivo não cadastrar o cliente caso o campo 'Telefone Comercial' esteja com Tamanho Inválido, abaixo de 8 números.<br>
+Pré-condições: O cliente não está cadastrado, o campo 'Telefone Comercial' esteja com tamanho Inválido e botão salvar foi acionado.<br>
+Pós-condições: Mensagem de "Cadastrado não realizado, campo 'Telefone Comercial'Tamanho Inválido', permanece na Tela de Cadastro de Cliente destacando o  Campo Inválido.<br>
+Dados necessários: Telefone Comercial.
 
 <h4>TC 21- Campo 'Telefone Celular' Vazio </h4>
 Descrição: Este caso de teste tem como objetivo não cadastrar o cliente caso o campo 'Telefone Celular' esteja Vazio.<br>
