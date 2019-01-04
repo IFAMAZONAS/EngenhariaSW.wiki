@@ -1,5 +1,5 @@
 <ol>
-<a  href="#"> <li>  Cadastro de Clientes </li> </a>
+<a  href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Cadastro-de-Clientes"> <li>  Cadastro de Clientes </li> </a>
 <a  href="CRUDCLIENTES"> <li>  Alterar Clientes </li> </a>
 <a  href="#"> <li>  Excluir Clientes </li> </a>
 <a  href="#"> <li>  Pesquisar Clientes </li> </a>
