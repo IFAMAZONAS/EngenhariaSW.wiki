@@ -130,9 +130,31 @@ Pós-condições: O sistema deve mostrar uma mensagem "Alteração não realizad
 Dados necessários: Não há.
 
 <h4>TC 50- Alterar Campo Telefone Residencial Inválido </h4>
-Descrição: Este caso de teste tem como objetivo garantir que o usuário não possua um Telefone Residencial inválido.<br>
-Pré-condições: O usuário deve estar logado no sistema e tentar atualizar o cadastro com o campo Telefone Residencial nulo.<br>
-Pós-condições: O sistema deve mostrar uma mensagem "Alteração não realizada, o campo 'Telefone Residencial' deve ser preenchido", e não permitir a alteração.<br>
+Descrição: Este caso de teste tem como objetivo garantir que o usuário não possua um Telefone Residencial inválido,aceitar somente números e com tamanho de 10 dígitos.<br>
+Pré-condições: O usuário deve estar logado no sistema e tentar atualizar o cadastro com o campo Telefone Residencial inválido.<br>
+Pós-condições: O sistema deve mostrar uma mensagem "Alteração não realizada, o campo 'Telefone Residencial' inválido", e não permitir a alteração.<br>
 Dados necessários: Não há.
 
+<h4>TC 51- Alterar Campo Celular </h4>
+Descrição: Este caso de teste tem como objetivo alterar o Celular do cliente cadastrado no sistema.<br>
+Pré-condições: O usuário deve estar logado no sistema, cliente está cadastrado e o botão salvar acionado.<br>
+Pós-condições: mensagem de "Alteração realizada com sucesso".<br>
+Dados necessários: Celular.
 
+<h4>TC 52- Alterar Campo Celular vazio </h4>
+Descrição: Este caso de teste tem como objetivo garantir que o usuário não possua um Celular vazio ao alterar.<br>
+Pré-condições: O usuário deve estar logado no sistema e tentar atualizar o cadastro com o campo Celular em branco.<br>
+Pós-condições: O sistema deve mostrar uma mensagem "Alteração não realizada, o campo 'Celular' deve ser preenchido", e não permitir a alteração.<br>
+Dados necessários: Não há.
+
+<h4>TC 53- Alterar Campo Celular Nulo </h4>
+Descrição: Este caso de teste tem como objetivo garantir que o usuário não possua um Celular nulo.<br>
+Pré-condições: O usuário deve estar logado no sistema e tentar atualizar o cadastro com o campo Celular nulo.<br>
+Pós-condições: O sistema deve mostrar uma mensagem "Alteração não realizada, o campo 'Celular' deve ser preenchido", e não permitir a alteração.<br>
+Dados necessários: Não há.
+
+<h4>TC 54- Alterar Campo Celular Inválido </h4>
+Descrição: Este caso de teste tem como objetivo garantir que o usuário não possua um Celular inválido, aceitar somente números e que o tamanho seja de 10 digítos.<br>
+Pré-condições: O usuário deve estar logado no sistema e tentar atualizar o cadastro com o campo Celular Inválido.<br>
+Pós-condições: O sistema deve mostrar uma mensagem "Alteração não realizada, o campo 'Celular' é inválido", e não permitir a alteração.<br>
+Dados necessários: Não há.
