@@ -111,3 +111,28 @@ Pré-condições: O usuário deve estar logado no sistema e tentar atualizar o c
 Pós-condições: O sistema deve mostrar uma mensagem "Alteração não realizada, o campo 'Endereço do Trabalho' deve ser preenchido", e não permitir a alteração.<br>
 Dados necessários: Não há.
 
+<h4>TC 47- Alterar Campo Telefone Residencial </h4>
+Descrição: Este caso de teste tem como objetivo alterar o Telefone Residencial do cliente cadastrado no sistema.<br>
+Pré-condições: O usuário deve estar logado no sistema, cliente está cadastrado e o botão salvar acionado.<br>
+Pós-condições: mensagem de "Alteração realizada com sucesso".<br>
+Dados necessários: Telefone Residencial.
+
+<h4>TC 48- Alterar Campo Telefone Residencial vazio </h4>
+Descrição: Este caso de teste tem como objetivo garantir que o usuário não possua um Telefone Residencial vazio ao alterar.<br>
+Pré-condições: O usuário deve estar logado no sistema e tentar atualizar o cadastro com o campo Telefone Residencial em branco.<br>
+Pós-condições: O sistema deve mostrar uma mensagem "Alteração não realizada, o campo 'Telefone Residencial' deve ser preenchido", e não permitir a alteração.<br>
+Dados necessários: Não há.
+
+<h4>TC 49- Alterar Campo Telefone Residencial Nulo </h4>
+Descrição: Este caso de teste tem como objetivo garantir que o usuário não possua um Telefone Residencial nulo.<br>
+Pré-condições: O usuário deve estar logado no sistema e tentar atualizar o cadastro com o campo Telefone Residencial nulo.<br>
+Pós-condições: O sistema deve mostrar uma mensagem "Alteração não realizada, o campo 'Telefone Residencial' deve ser preenchido", e não permitir a alteração.<br>
+Dados necessários: Não há.
+
+<h4>TC 50- Alterar Campo Telefone Residencial Inválido </h4>
+Descrição: Este caso de teste tem como objetivo garantir que o usuário não possua um Telefone Residencial inválido.<br>
+Pré-condições: O usuário deve estar logado no sistema e tentar atualizar o cadastro com o campo Telefone Residencial nulo.<br>
+Pós-condições: O sistema deve mostrar uma mensagem "Alteração não realizada, o campo 'Telefone Residencial' deve ser preenchido", e não permitir a alteração.<br>
+Dados necessários: Não há.
+
+
