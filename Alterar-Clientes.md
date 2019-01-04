@@ -45,8 +45,57 @@ Pré-condições: O usuário deve estar logado no sistema e tentar atualizar o c
 Pós-condições: O sistema deve mostrar uma mensagem "Alteração não realizada, o campo 'Nome' deve ser preenchido", e não permitir a alteração.<br>
 Dados necessários: Não há.
 
-<h4>TC 35- Campo Nome inválido </h4>
+<h4>TC 36- Campo Nome inválido </h4>
 Descrição: Este caso de teste tem como objetivo garantir que o usuário não possua um nome com caracteres especiais e/ou números.<br>
 Pré-condições: O usuário deve estar logado no sistema e tentar atualizar o cadastro com o campo Nome preenchido com caracteres especiais e/ou números.<br>
 Pós-condições: O sistema deve mostrar uma mensagem "Alteração não realizada, o campo 'Nome' não deve ser preenchido com caracteres especiais e/ou números.<br>
 Dados necessários: Nome.
+
+<h4>TC 37- Alterar Campo E-mail </h4>
+Descrição: Este caso de teste tem como objetivo alterar o E-mail do cliente cadastrado no sistema.<br>
+Pré-condições: O usuário deve estar logado no sistema, cliente está cadastrado e o botão salvar acionado.<br>
+Pós-condições: mensagem de "Alteração realizada com sucesso".<br>
+Dados necessários: E-mail.
+
+<h4>TC 38- Alterar Campo E-mail vazio </h4>
+Descrição: Este caso de teste tem como objetivo garantir que o usuário não possua um E-mail vazio ao alterar.<br>
+Pré-condições: O usuário deve estar logado no sistema e tentar atualizar o cadastro com o campo E-mail em branco.<br>
+Pós-condições: O sistema deve mostrar uma mensagem "Alteração não realizada, o campo 'E-mail' deve ser preenchido", e não permitir a alteração.<br>
+Dados necessários: Não há.
+
+<h4>TC 39- Alterar E-mail Nulo </h4>
+Descrição: Este caso de teste tem como objetivo garantir que o usuário não possua um E-mail nulo.<br>
+Pré-condições: O usuário deve estar logado no sistema e tentar atualizar o cadastro com o campo E-mail nulo.<br>
+Pós-condições: O sistema deve mostrar uma mensagem "Alteração não realizada, o campo 'E-mail' deve ser preenchido", e não permitir a alteração.<br>
+Dados necessários: Não há.
+
+<h4>TC 40- Campo E-mail inválido </h4>
+Descrição: Este caso de teste tem como objetivo garantir que o usuário não possua um E-mail inválido.<br>
+Pré-condições: O usuário deve estar logado no sistema e tentar atualizar o cadastro com o campo E-mail preenchido com informações inválidas.<br>
+Pós-condições: O sistema deve mostrar uma mensagem "Alteração não realizada, o campo 'E-mail' inválido.<br>
+Dados necessários: E-mail.
+
+<h4>TC 41- Alterar Campo Endereço Residencial </h4>
+Descrição: Este caso de teste tem como objetivo alterar o Endereço Residencial do cliente cadastrado no sistema.<br>
+Pré-condições: O usuário deve estar logado no sistema, cliente está cadastrado e o botão salvar acionado.<br>
+Pós-condições: mensagem de "Alteração realizada com sucesso".<br>
+Dados necessários: Endereço Residencial.
+
+<h4>TC 42- Alterar Campo Endereço Residencial vazio </h4>
+Descrição: Este caso de teste tem como objetivo garantir que o usuário não possua um Endereço Residencial vazio ao alterar.<br>
+Pré-condições: O usuário deve estar logado no sistema e tentar atualizar o cadastro com o campo Endereço Residencial em branco.<br>
+Pós-condições: O sistema deve mostrar uma mensagem "Alteração não realizada, o campo 'Endereço Residencial' deve ser preenchido", e não permitir a alteração.<br>
+Dados necessários: Não há.
+
+<h4>TC 39- Alterar Endereço Residencial Nulo </h4>
+Descrição: Este caso de teste tem como objetivo garantir que o usuário não possua um Endereço Residencial nulo.<br>
+Pré-condições: O usuário deve estar logado no sistema e tentar atualizar o cadastro com o campo Endereço Residencial nulo.<br>
+Pós-condições: O sistema deve mostrar uma mensagem "Alteração não realizada, o campo 'Endereço Residencial' deve ser preenchido", e não permitir a alteração.<br>
+Dados necessários: Não há.
+
+<h4>TC 40- Campo Endereço Residencial inválido </h4>
+Descrição: Este caso de teste tem como objetivo garantir que o usuário não possua um Endereço Residencial inválido.<br>
+Pré-condições: O usuário deve estar logado no sistema e tentar atualizar o cadastro com o campo E-mail preenchido com informações inválidas.<br>
+Pós-condições: O sistema deve mostrar uma mensagem "Alteração não realizada, o campo 'E-mail' inválido.<br>
+Dados necessários: E-mail.
+
