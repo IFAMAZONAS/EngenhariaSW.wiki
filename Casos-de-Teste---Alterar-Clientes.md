@@ -158,3 +158,27 @@ Descrição: Este caso de teste tem como objetivo garantir que o usuário não p
 Pré-condições: O usuário deve estar logado no sistema e tentar atualizar o cadastro com o campo Celular Inválido.<br>
 Pós-condições: O sistema deve mostrar uma mensagem "Alteração não realizada, o campo 'Celular' é inválido", e não permitir a alteração.<br>
 Dados necessários: Não há.
+
+<h4>TC 55- Alterar Campo Telefone Comercial </h4>
+Descrição: Este caso de teste tem como objetivo alterar o Telefone Comercial do cliente cadastrado no sistema.<br>
+Pré-condições: O usuário deve estar logado no sistema, cliente está cadastrado e o botão salvar acionado.<br>
+Pós-condições: mensagem de "Alteração realizada com sucesso".<br>
+Dados necessários: Telefone Comercial.
+
+<h4>TC 56- Alterar Campo Telefone Comercial vazio </h4>
+Descrição: Este caso de teste tem como objetivo garantir que o usuário não possua um Campo 'Telefone Comercial' vazio ao alterar.<br>
+Pré-condições: O usuário deve estar logado no sistema e tentar atualizar o cadastro com o campo 'Telefone Comercial' em branco.<br>
+Pós-condições: O sistema deve mostrar uma mensagem "Alteração não realizada, o campo 'Telefone Comercial' deve ser preenchido", e não permitir a alteração.<br>
+Dados necessários: Não há.
+
+<h4>TC 57- Alterar Campo Telefone Comercial Nulo </h4>
+Descrição: Este caso de teste tem como objetivo garantir que o usuário não possua um 'Telefone Comercial' nulo.<br>
+Pré-condições: O usuário deve estar logado no sistema e tentar atualizar o cadastro com o campo 'Telefone Comercial' nulo.<br>
+Pós-condições: O sistema deve mostrar uma mensagem "Alteração não realizada, o campo 'Telefone Comercial' deve ser preenchido", e não permitir a alteração.<br>
+Dados necessários: Não há.
+
+<h4>TC 58- Alterar Campo Telefone Comercial Inválido </h4>
+Descrição: Este caso de teste tem como objetivo garantir que o usuário não possua um 'Telefone Comercial' inválido,aceitar somente números e com tamanho de 10 dígitos.<br>
+Pré-condições: O usuário deve estar logado no sistema e tentar atualizar o cadastro com o campo 'Telefone Comercial' inválido.<br>
+Pós-condições: O sistema deve mostrar uma mensagem "Alteração não realizada, o campo 'Telefone Comercial' inválido", e não permitir a alteração.<br>
+Dados necessários: Não há.
