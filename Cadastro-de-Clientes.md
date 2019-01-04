@@ -165,8 +165,32 @@ Pré-condições: O cliente não está cadastrado, o campo 'Telefone Celular' es
 Pós-condições: Mensagem de "Cadastrado não realizado, campo 'Telefone Celular'Tamanho Inválido', permanece na Tela de Cadastro de Cliente destacando o  Campo Inválido.<br>
 Dados necessários: Telefone Celular.
 
+<h4>TC 25- Campo 'Sexo' Nenhuma opção selecionada </h4>
+Descrição: Este caso de teste tem como objetivo não cadastrar o cliente caso o campo 'Sexo' não tenha nenhuma opção escolhida.<br>
+Pré-condições: O cliente não está cadastrado, o campo 'Sexo' não tenha nenhuma opção escolhida e botão salvar foi acionado.<br>
+Pós-condições: Mensagem de "Cadastrado não realizado, escolha uma opção no campo 'Sexo', permanece na Tela de Cadastro de Cliente destacando o  Campo Inválido.<br>
+Dados necessários:Não há.
 
+<h4>TC 26- Campo 'Data de Nascimento' Vazio</h4>
+Descrição: Este caso de teste tem como objetivo não cadastrar o cliente caso o campo 'Data de Nascimento' esteja em vazio.<br>
+Pré-condições: O cliente não está cadastrado, o campo 'Data de Nascimento' esteja Vazio e botão salvar foi acionado.<br>
+Pós-condições: Mensagem de "Cadastrado não realizado, o campo 'Data de Nascimento' vazio", permanece na Tela de Cadastro de Cliente destacando o  Campo Vazio.<br>
+Dados necessários:Não há.
 
+<h4>TC 27- Campo 'Data de Nascimento' Nulo</h4>
+Descrição: Este caso de teste tem como objetivo não cadastrar o cliente caso o campo 'Data de Nascimento' esteja Nulo.<br>
+Pré-condições: O cliente não está cadastrado, o campo 'Data de Nascimento' esteja Nulo e botão salvar foi acionado.<br>
+Pós-condições: Mensagem de "Cadastrado não realizado, o campo 'Data de Nascimento' Nulo", permanece na Tela de Cadastro de Cliente destacando o  Campo Nulo.<br>
+Dados necessários: Data de Nascimento.
 
+<h4>TC 28- Campo 'Data de Nascimento' Inválido</h4>
+Descrição: Este caso de teste tem como objetivo não cadastrar o cliente caso o campo 'Data de Nascimento' esteja Inválido, deve aceitar somente números.<br>
+Pré-condições: O cliente não está cadastrado, o campo 'Data de Nascimento' esteja Inválido e botão salvar foi acionado.<br>
+Pós-condições: Mensagem de "Cadastrado não realizado, o campo 'Data de Nascimento' é Inválido", permanece na Tela de Cadastro de Cliente destacando o  Campo Inválido.<br>
+Dados necessários: Data de Nascimento.
 
-
+<h4>TC 29- Campo 'Data de Nascimento' Tamanho Inválido, esteja com menos 8 números</h4>
+Descrição: Este caso de teste tem como objetivo não cadastrar o cliente caso o campo 'Data de Nascimento' esteja com tamanho Inválido, abaixo de 8 números.<br>
+Pré-condições: O cliente não está cadastrado, o campo 'Data de Nascimento' esteja Tamanho Inválido e botão salvar foi acionado.<br>
+Pós-condições: Mensagem de "Cadastrado não realizado, o campo 'Data de Nascimento' tem tamanho Inválido", permanece na Tela de Cadastro de Cliente destacando o  Campo Inválido, informando o tamanho necessário.<br>
+Dados necessários: Data de Nascimento.
