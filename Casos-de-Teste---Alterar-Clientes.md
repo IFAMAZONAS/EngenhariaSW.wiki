@@ -182,3 +182,45 @@ Descrição: Este caso de teste tem como objetivo garantir que o usuário não p
 Pré-condições: O usuário deve estar logado no sistema e tentar atualizar o cadastro com o campo 'Telefone Comercial' inválido.<br>
 Pós-condições: O sistema deve mostrar uma mensagem "Alteração não realizada, o campo 'Telefone Comercial' inválido", e não permitir a alteração.<br>
 Dados necessários: Não há.
+
+<h4>TC 59- Alterar Campo Sexo </h4>
+Descrição: Este caso de teste tem como objetivo garantir que o usuário altere o 'Sexo' do cliente.<br>
+Pré-condições: O usuário deve estar logado no sistema e tentar atualizar o cadastro com o campo 'Sexo'.<br>
+Pós-condições: O sistema deve mostrar uma mensagem "Alteração realizada com sucesso", e não permitir a alteração.<br>
+Dados necessários: Campo Sexo.
+
+<h4>TC 60- Alterar Campo Sexo vazio </h4>
+Descrição: Este caso de teste tem como objetivo garantir que o usuário não altere o 'Sexo' do cliente, caso não seja escolhido uma opção.<br>
+Pré-condições: O usuário deve estar logado no sistema e tentar atualizar o cadastro com o campo 'Sexo'.<br>
+Pós-condições: O sistema deve mostrar uma mensagem "Alteração não realizada, escolha uma opção para o campo 'Sexo'", e não permitir a alteração.<br>
+Dados necessários: Não há.
+
+<h4>TC 61- Alterar Campo Data de Nascimento </h4>
+Descrição: Este caso de teste tem como objetivo garantir que o usuário altere o campo 'Data de Nascimento' do cliente cadastrado.<br>
+Pré-condições: O usuário deve estar logado no sistema e tentar atualizar o cadastro com o campo 'Data de Nascimento'.<br>
+Pós-condições: O sistema deve mostrar uma mensagem "Alteração realizada com sucesso".<br>
+Dados necessários: Data de Nascimento
+
+<h4>TC 62- Alterar Campo Data de Nascimento Vazio </h4>
+Descrição: Este caso de teste tem como objetivo de não alterar o cliente caso o campo 'Data de Nascimento' esteja em vazio.
+Pré-condições: O cliente está cadastrado, o campo 'Data de Nascimento' esteja Vazio e botão salvar foi acionado.
+Pós-condições: Mensagem de "Alteração não realizada, o campo 'Data de Nascimento' vazio", permanece na Tela de Alteração do Cliente destacando o Campo Vazio.
+Dados necessários:Não há.
+
+<h4>TC 63- Campo 'Data de Nascimento' Nulo </h4>
+Descrição: Este caso de teste tem como objetivo não alterar o cliente caso o campo 'Data de Nascimento' esteja Nulo.
+Pré-condições: O cliente está cadastrado, o campo 'Data de Nascimento' esteja Nulo e botão salvar foi acionado.
+Pós-condições: Mensagem de "Alteração não realizada, o campo 'Data de Nascimento' Nulo", permanece na Tela de Alteração do Cliente destacando o Campo Nulo.
+Dados necessários: Não há.
+
+<h4>TC 64- Campo 'Data de Nascimento' Inválido</h4>
+Descrição: Este caso de teste tem como objetivo não alterar o cliente caso o campo 'Data de Nascimento' esteja Inválido, deve aceitar somente números.
+Pré-condições: O cliente está cadastrado, o campo 'Data de Nascimento' esteja Inválido e botão salvar foi acionado.
+Pós-condições: Mensagem de "Cadastrado não realizado, o campo 'Data de Nascimento' é Inválido", permanece na Tela de Alteração do Cliente destacando o Campo Inválido.
+Dados necessários: Data de Nascimento.
+
+<h4>TC 65- Campo 'Data de Nascimento' Tamanho Inválido</h4>
+Descrição: Este caso de teste tem como objetivo não alterar o cliente caso o campo 'Data de Nascimento' esteja com tamanho Inválido, abaixo de 10 números.
+Pré-condições: O cliente está cadastrado, o campo 'Data de Nascimento' esteja Tamanho Inválido e botão salvar foi acionado.
+Pós-condições: Mensagem de "Cadastrado não realizado, o campo 'Data de Nascimento' tem tamanho Inválido", permanece na Tela de Alteração do Cliente destacando o Campo Inválido, informando o tamanho necessário.
+Dados necessários: Data de Nascimento.
