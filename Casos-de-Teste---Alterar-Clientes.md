@@ -5,7 +5,7 @@
 <a  href="#"> <li>  Pesquisar Clientes </li> </a>
 </ol>
 
-<h2><a name ="CRUDCLIENTES"> 1 . Teste Referentes a Alteração dos Dados dos Clientes</a></h2>
+<h2><a name ="CRUDCLIENTES"> 2 . Teste Referentes a Alteração dos Dados dos Clientes</a></h2>
 <h4>TC 30- Campos em Brancos </h4>
 Descrição: Este caso de teste tem como objetivo não alterar o cliente caso os campos informados estejam vazios.
 <br>
