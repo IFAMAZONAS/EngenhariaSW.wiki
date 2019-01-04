@@ -34,19 +34,19 @@ Pós-condições: mensagem de "Alteração realizada com sucesso".<br>
 Dados necessários: Nome.
 
 <h4>TC 34- Alterar Campo Nome vazio </h4>
-Descrição: Este caso de teste tem como objetivo garantir que o usuário não possua um nome vazio ao alterar.
-Pré-condições: O usuário deve estar logado no sistema e tentar atualizar o cadastro com o campo Nome em branco.
-Pós-condições: O sistema deve mostrar uma mensagem "Alteração não realizada, o campo 'Nome' deve ser preenchido", e não permitir a alteração.
+Descrição: Este caso de teste tem como objetivo garantir que o usuário não possua um nome vazio ao alterar.<br>
+Pré-condições: O usuário deve estar logado no sistema e tentar atualizar o cadastro com o campo Nome em branco.<br>
+Pós-condições: O sistema deve mostrar uma mensagem "Alteração não realizada, o campo 'Nome' deve ser preenchido", e não permitir a alteração.<br>
 Dados necessários: Não há.
 
 <h4>TC 35- Campo Nome Nulo </h4>
-Descrição: Este caso de teste tem como objetivo garantir que o usuário não possua um nome nulo.
-Pré-condições: O usuário deve estar logado no sistema e tentar atualizar o cadastro com o campo Nome nulo.
-Pós-condições: O sistema deve mostrar uma mensagem "Alteração não realizada, o campo 'Nome' deve ser preenchido", e não permitir a alteração.
+Descrição: Este caso de teste tem como objetivo garantir que o usuário não possua um nome nulo.<br>
+Pré-condições: O usuário deve estar logado no sistema e tentar atualizar o cadastro com o campo Nome nulo.<br>
+Pós-condições: O sistema deve mostrar uma mensagem "Alteração não realizada, o campo 'Nome' deve ser preenchido", e não permitir a alteração.<br>
 Dados necessários: Não há.
 
 <h4>TC 35- Campo Nome inválido </h4>
-Descrição: Este caso de teste tem como objetivo garantir que o usuário não possua um nome com caracteres especiais e/ou números.
-Pré-condições: O usuário deve estar logado no sistema e tentar atualizar o cadastro com o campo Nome preenchido com caracteres especiais e/ou números.
-Pós-condições: O sistema deve mostrar uma mensagem "Alteração não realizada, o campo 'Nome' não deve ser preenchido com caracteres especiais e/ou números.
+Descrição: Este caso de teste tem como objetivo garantir que o usuário não possua um nome com caracteres especiais e/ou números.<br>
+Pré-condições: O usuário deve estar logado no sistema e tentar atualizar o cadastro com o campo Nome preenchido com caracteres especiais e/ou números.<br>
+Pós-condições: O sistema deve mostrar uma mensagem "Alteração não realizada, o campo 'Nome' não deve ser preenchido com caracteres especiais e/ou números.<br>
 Dados necessários: Nome.
