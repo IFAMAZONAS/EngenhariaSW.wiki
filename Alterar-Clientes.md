@@ -87,15 +87,27 @@ Pré-condições: O usuário deve estar logado no sistema e tentar atualizar o c
 Pós-condições: O sistema deve mostrar uma mensagem "Alteração não realizada, o campo 'Endereço Residencial' deve ser preenchido", e não permitir a alteração.<br>
 Dados necessários: Não há.
 
-<h4>TC 39- Alterar Endereço Residencial Nulo </h4>
+<h4>TC 43- Alterar Endereço Residencial Nulo </h4>
 Descrição: Este caso de teste tem como objetivo garantir que o usuário não possua um Endereço Residencial nulo.<br>
 Pré-condições: O usuário deve estar logado no sistema e tentar atualizar o cadastro com o campo Endereço Residencial nulo.<br>
 Pós-condições: O sistema deve mostrar uma mensagem "Alteração não realizada, o campo 'Endereço Residencial' deve ser preenchido", e não permitir a alteração.<br>
 Dados necessários: Não há.
 
-<h4>TC 40- Campo Endereço Residencial inválido </h4>
-Descrição: Este caso de teste tem como objetivo garantir que o usuário não possua um Endereço Residencial inválido.<br>
-Pré-condições: O usuário deve estar logado no sistema e tentar atualizar o cadastro com o campo E-mail preenchido com informações inválidas.<br>
-Pós-condições: O sistema deve mostrar uma mensagem "Alteração não realizada, o campo 'E-mail' inválido.<br>
-Dados necessários: E-mail.
+<h4>TC 44- Alterar Campo Endereço do Trabalho </h4>
+Descrição: Este caso de teste tem como objetivo alterar o Endereço do Trabalho do cliente cadastrado no sistema.<br>
+Pré-condições: O usuário deve estar logado no sistema, cliente está cadastrado e o botão salvar acionado.<br>
+Pós-condições: mensagem de "Alteração realizada com sucesso".<br>
+Dados necessários: Endereço do Trabalho.
+
+<h4>TC 45- Alterar Campo Endereço do Trabalho vazio </h4>
+Descrição: Este caso de teste tem como objetivo garantir que o usuário não possua um Endereço do Trabalho vazio ao alterar.<br>
+Pré-condições: O usuário deve estar logado no sistema e tentar atualizar o cadastro com o campo Endereço do Trabalho em branco.<br>
+Pós-condições: O sistema deve mostrar uma mensagem "Alteração não realizada, o campo 'Endereço do Trabalho' deve ser preenchido", e não permitir a alteração.<br>
+Dados necessários: Não há.
+
+<h4>TC 46- Alterar Endereço do Trabalho Nulo </h4>
+Descrição: Este caso de teste tem como objetivo garantir que o usuário não possua um Endereço do Trabalho nulo.<br>
+Pré-condições: O usuário deve estar logado no sistema e tentar atualizar o cadastro com o campo Endereço do Trabalho nulo.<br>
+Pós-condições: O sistema deve mostrar uma mensagem "Alteração não realizada, o campo 'Endereço do Trabalho' deve ser preenchido", e não permitir a alteração.<br>
+Dados necessários: Não há.
 
