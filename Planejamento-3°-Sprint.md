@@ -147,7 +147,7 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
            </ul> </td>
 </tr>
 <tr>
-     <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Resultado-1%C2%AA-Sprint" target="_blank">Postmortem</a></td>
+     <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Resultado-3%C2%AA-Sprint" target="_blank">Postmortem</a></td>
      <td>Como desenvolvedor, eu quero descrever os pontos fortes e fracos do sprint, para melhorar para os próximos.</td>
      <td>8
      <td>
