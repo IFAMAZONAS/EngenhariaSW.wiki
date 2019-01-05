@@ -123,7 +123,7 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
       <td><b>TS(Technical Story)</b></td><td><b>História</b></td><td><b>Pontuação</b></td><td><b>Responsável</b></td>
    </tr>
    <tr>
-      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/" target="_blank"># -CT Testes Funcionais</a></td>
+      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/18" target="_blank">#18-CT Testes Funcionais</a></td>
      <td>Como desenvolvedor, eu quero testar a funcionalidades de inserir clientes garantindo a funcionalidade do método.</td>
      <td>13
      <td>
@@ -135,7 +135,7 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
      </td>
     </tr>
    <tr>
-      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/" target="_blank">#-CT Testes Funcionais</a></td>
+      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/18" target="_blank">#18-CT Testes Funcionais</a></td>
      <td>Como desenvolvedor, eu quero testar a funcionalidades de consultar clientes garantindo a funcionalidade do método.</td>
      <td>13
      <td>
@@ -146,7 +146,7 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
       </ul> </td>
    </tr> 
    <tr>
-      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/" target="_blank">#-CT Testes Funcionais</a></td>
+      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/18" target="_blank">#18-CT Testes Funcionais</a></td>
      <td>Como desenvolvedor, eu quero testar a funcionalidades de remover clientes garantindo a funcionalidade do método.</td>
      <td>13
      <td>
@@ -157,7 +157,7 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
       </ul> </td>
    </tr> 
   <tr>
-      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/17" target="_blank">#-CT Testes Funcionais</a></td>
+      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/18" target="_blank">#18-CT Testes Funcionais</a></td>
      <td>Como desenvolvedor, eu quero testar a funcionalidades de adicionar Dependentes garantindo a funcionalidade do método.</td>
      <td>13
      <td>
@@ -168,7 +168,7 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
       </ul> </td>
    </tr>
 <tr>
-      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/17" target="_blank">#-CT Testes Funcionais</a></td>
+      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/18" target="_blank">#18-CT Testes Funcionais</a></td>
      <td>Como desenvolvedor, eu quero testar a funcionalidades de consultar Dependentes garantindo a funcionalidade do método.</td>
      <td>13
      <td>
@@ -179,7 +179,7 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
       </ul> </td>
    </tr>
 <tr>
-      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/17" target="_blank">#-CT Testes Funcionais</a></td>
+      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/18" target="_blank">#18-CT Testes Funcionais</a></td>
      <td>Como desenvolvedor, eu quero testar a funcionalidades de remover Dependentes garantindo a funcionalidade do método.</td>
      <td>13
      <td>
@@ -224,7 +224,7 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
    </tr>
 <tr>
       <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/17" target="_blank">#-CT Testes Funcionais</a></td>
-     <td>Como desenvolvedor, eu quero testar a funcionalidades de adicionar Forncedor garantindo a funcionalidade do método.</td>
+     <td>Como desenvolvedor, eu quero testar a funcionalidades de adicionar Fornecedor garantindo a funcionalidade do método.</td>
      <td>13
      <td>
     <ul>  
@@ -235,7 +235,7 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
    </tr>
 <tr>
       <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/17" target="_blank">#-CT Testes Funcionais</a></td>
-     <td>Como desenvolvedor, eu quero testar a funcionalidades de consutar Fornecedor garantindo a funcionalidade do método.</td>
+     <td>Como desenvolvedor, eu quero testar a funcionalidades de consultar Fornecedor garantindo a funcionalidade do método.</td>
      <td>13
      <td>
     <ul>  
@@ -256,7 +256,7 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
       </ul> </td>
    </tr>
 <tr>
-      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/17" target="_blank">#-CT Testes Aceitação</a></td>
+      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/18" target="_blank">#18-CT Testes Aceitação</a></td>
      <td>Como desenvolvedor, eu quero testar as funcionalidades implementadas nestes sprint com as histórias de usuários, a fim de garantir ao meu Cliente as funcionalidades dos métodos da 1ª release.</td>
      <td>13
      <td>
