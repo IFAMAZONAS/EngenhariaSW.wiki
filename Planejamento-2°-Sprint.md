@@ -9,7 +9,7 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
       <td><b>Scrum master</b></td><td><b>Product Owner</b></td><td><b>Development Teams</b></td>
    </tr>
    <tr>
-      <td>Marcelo Rosas</td><td>Raimundo Fagner</td><td>Gabriel Cávilla</td>
+      <td>Marcelo Rosas</td><td>Raimundo Fagner</td><td>Gabriel Clavila</td>
    </tr>
    <tr>
       <td></td><td></td><td>Marcelo Rosas</td>
@@ -40,8 +40,7 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
      <td>8
      <td>
       <ul> 
-           <li> Marcelo Rosas <br> </li>
-           <li> Paulo Lins <br> </li> 
+           <li> Raimundo Fagner <br> </li>
       </ul> 
      </td>
     </tr>
@@ -51,9 +50,8 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
      <td>8
      <td>
     <ul>  
-           <li> Marcelo Rosas <br> </li>
-           <li> Paulo Lins <br> </li> 
-      </ul> </td>
+           <li> Gabriel Clavila <br> </li>
+    </ul> </td>
    </tr> 
    <tr>
       <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/16" target="_blank">#16. CRUD Filmes</a></td>
@@ -61,9 +59,8 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
      <td>8
      <td>
     <ul>  
-           <li> Marcelo Rosas <br> </li>
-           <li> Paulo Lins <br> </li> 
-      </ul> </td>
+           <li> Raimundo Fagner <br> </li>
+    </ul> </td>
    </tr> 
   <tr>
       <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/17" target="_blank">#17. CRUD Fornecedor</a></td>
@@ -71,9 +68,8 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
      <td>5
      <td>
     <ul>  
-           <li> Marcelo Rosas <br> </li>
-           <li> Paulo Lins <br> </li> 
-      </ul> </td>
+           <li> Gabriel Clavila <br> </li>
+    </ul> </td>
    </tr>
 <tr>
      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/19" target="_blank">#19. Revisão dos Casos de Uso</a></td>
@@ -103,6 +99,7 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
     <ul>  
            <li> Marcelo Rosas <br> </li>
            <li> Paulo Lins <br> </li> 
+           <li> Marcos Rogério <br> </li>
       </ul> </td>
 </tr>
 <tr>
