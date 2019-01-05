@@ -265,7 +265,7 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
       </ul> </td>
 </tr>
 <tr>
-      <td><a href="http://sistema-locadora.herokuapp.com/login" target="_blank">#20.1ª Release do Sistema Locadora Imperial</a></td>
+      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/20" target="_blank">#20.1ª Release do Sistema Locadora Imperial</a></td>
      <td>Como desenvolvedor, eu quero implantar o serviço da Locadora Imperial na plataforma de serviços Heroku da 1ª release.</td>
      <td>5
      <td>
