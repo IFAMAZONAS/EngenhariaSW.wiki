@@ -32,7 +32,7 @@
 3º Sprint
 
 * [Planejamento](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Planejamento-3%C2%B0-Sprint)
-* [Resultado]()
+* [Resultado](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Resultado-3%C2%AA-Sprint)
 
 4º Sprint
 
