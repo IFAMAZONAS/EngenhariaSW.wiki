@@ -1,6 +1,6 @@
 ## Duração do Sprint: 03 à 11/12/18
 ## 1. Planejamento
-O foco destes sprint é priorizar a documentação (diagramas, banco de dados, funcionalidades) a priorização dos itens está no documento de requisitos descrito e autorizado pelo cliente Vinícus.
+O foco destes sprint é priorizar a documentação (diagramas, banco de dados, funcionalidades) a priorização dos itens está no documento de requisitos descrito e autorizado pelo cliente Vinícius.
 
 ### 1.1. Papéis
 <table>
@@ -28,7 +28,7 @@ O foco destes sprint é priorizar a documentação (diagramas, banco de dados, f
    </tr>
    <tr>
       <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/8" target="_blank">#8</a></td>
-     <td>Como desenvolvedor, eu quero criar o digrama de casos de uso para descrever os casos deu uso.</td>
+     <td>Como desenvolvedor, eu quero criar o diagrama de casos de uso para descrever os casos deu uso.</td>
      <td>5
      <td>
       <ul> <li> Marcelo Rosas <br> </li> 
@@ -38,7 +38,7 @@ O foco destes sprint é priorizar a documentação (diagramas, banco de dados, f
     </tr>
    <tr>
       <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/9" target="_blank">#9</a></td>
-     <td>Como desenvolvedor, eu quero criar o digrama de classes para interação entre elas e estimar o tempo de 
+     <td>Como desenvolvedor, eu quero criar o diagrama de classes para interação entre elas e estimar o tempo de 
       implementação.</td>
      <td>5 
      <td>
