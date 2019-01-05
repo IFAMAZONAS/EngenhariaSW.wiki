@@ -138,7 +138,7 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
            </ul> </td>
 </tr>
 <tr>
-     <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/40"_blank">#40. Diagrama de implantação.</a></td>
+     <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/40"_blank">#40. Diagrama de Implantação.</a></td>
      <td>Como desenvolver é necessário  elaborar o diagrama de Implantação para termos um visão da arquitetura fisica sobre qual o sistema irá ser implantado.</td>
      <td>5
      <td>
