@@ -109,6 +109,15 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
            <li> Raimundo Fagner <br> </li>
       </ul> 
    </tr>
+<tr>
+     <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/36" target="_blank">#36. Correção no cadastro de Clientes.</a></td>
+     <td>Correção no cadastro de Clientes, no campo celular ao clicar no botão salvar aparece o erro de formato invalido. cliente.</td>
+     <td>5
+     <td>
+    <ul>  
+           <li> Raimundo Fagner <br> </li>
+           </ul> </td>
+</tr>
     <tr>
      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/37" target="_blank">#37. Aplicar regra de no máximo 3 dependentes no cadastro de dependentes</a></td>
      <td>Como requisito de negócio, o sistema deve permitir o cadastro de no máximo 3 dependentes por cliente.</td>
