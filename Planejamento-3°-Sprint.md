@@ -110,15 +110,6 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
       </ul> 
    </tr>
     <tr>
-      <td><a href=https://github.com/IFAMAZONAS/EngenhariaSW/issues/34" target="_blank">#34. Corrigir Bug no campo de telefone e CPF no cadastro do cliente</a></td>
-     <td>Como usuário, eu quero cadastrar telefone e CPF conforme padrão da máscara..</td>
-     <td>5
-     <td>
-    <ul>  
-           <li> Raimundo Fagner <br> </li>
-    </ul> </td>
-   </tr> 
-<tr>
      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/37" target="_blank">#37. Aplicar regra de no máximo 3 dependentes no cadastro de dependentes</a></td>
      <td>Como requisito de negócio, o sistema deve permitir o cadastro de no máximo 3 dependentes por cliente.</td>
      <td>5
