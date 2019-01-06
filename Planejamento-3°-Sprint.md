@@ -64,7 +64,7 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
    </tr>
 <tr>
      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/22" target="_blank">#22. Testes Unitários da 3ª Sprint</a></td>
-     <td>Como administrador, eu quero cadastrar, excluir e alterar as formas de pagamento.</td>
+     <td>Como desenvolvedor, eu quero testar a funcionalidades do sistema.</td>
      <td>13
      <td>
     <ul>  
@@ -139,7 +139,7 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
 </tr>
 <tr>
      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/40"_blank">#40. Diagrama de Implantação.</a></td>
-     <td>Como desenvolver é necessário  elaborar o diagrama de Implantação para termos um visão da arquitetura fisica sobre qual o sistema irá ser implantado.</td>
+     <td>Como desenvolver é necessário  elaborar o diagrama de Implantação para termos um visão da arquitetura física sobre qual o sistema irá ser implantado.</td>
      <td>5
      <td>
     <ul>  
