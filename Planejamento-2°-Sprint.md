@@ -92,6 +92,15 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
       </ul> </td>
 </tr>
 <tr>
+      <td><a href=https://github.com/IFAMAZONAS/EngenhariaSW/issues/34" target="_blank">#34. Corrigir Bug no campo de telefone e CPF no cadastro do cliente</a></td>
+     <td>Como usuário, eu quero cadastrar telefone e CPF conforme padrão da máscara.</td>
+     <td>5
+     <td>
+    <ul>  
+           <li> Raimundo Fagner <br> </li>
+    </ul> </td>
+   </tr>
+<tr>
      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/38" target="_blank">#38. Documentação dos atributos de qualidade do Projeto</a></td>
      <td>Como usuário, eu quero definir requisitos de qualidade para o Software construído.</td>
      <td>8
