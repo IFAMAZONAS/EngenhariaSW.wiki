@@ -104,7 +104,7 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
    </tr>
 <tr>
      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/41" target="_blank">#41. Testes Aceitação 3ª Release – Cucumber.</a></td>
-     <td>Como desenvolvedor, eu quero testar as funcionalidades implementadas nestes sprint com as histórias de usuários, a fim de garantir ao meu Cliente as funcionalidades dos métodos da 3ª release..</td>
+     <td>Como desenvolvedor, eu quero testar as funcionalidades implementadas nestes sprint com as histórias de usuários, a fim de garantir ao meu Cliente as funcionalidades dos métodos da 3ª release.</td>
      <td>13
      <td>
     <ul>  
