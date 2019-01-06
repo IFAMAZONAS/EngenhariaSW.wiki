@@ -2,10 +2,12 @@
 Descrição: Este caso de teste tem como objetivo não salvar ou alterar os dados do formulário caso os campos informados estejam vazios.
 Pré-condições: Existe(m) campo(s) que estão/estão em branco e botão salvar foi acionado.
 Pós-condições: mensagem de "(Cadastro ou Alteração) não realizado, campo(s) em branco", permanece na Tela destacando os campos vazios.
+
 **TC 02- Campo(s) Válido(s)**
 Descrição: Este caso de teste tem como objetivo salvar dados do formulário em tela.
 Pré-condições: Os campos são válidos e botão salvar foi acionado.
 Pós-condições: mensagem de "(Cadastro ou alteração) efetuado com sucesso", permanece na Tela.
+
 **TC 03- Campos(s) Inválido(s)**
 Descrição: Este caso de teste tem como objetivo não salvar os dados caso os campos informados sejam inválidos.
 Pré-condições: Existe(m) campo(s) inválido(s) e botão salvar foi acionado.
