@@ -1,4 +1,4 @@
-## Duração do Sprint: 05/01/18 à 15/01/19
+## Duração do Sprint: 06/01/18 à 16/01/19
 
 ## 1. Planejamento
 O foco deste sprint é priorizar a implementação das funcionalidades priorizadas no documento de requisitos, pelo cliente Vinícius e com o conhecimento da equipe de desenvolvimento.
