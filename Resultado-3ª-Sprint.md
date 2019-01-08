@@ -20,6 +20,10 @@ Obs:Estas atividades foram inseridas na 4ª Sprint.
 
 #### Pontos negativos
 
+* Indisponibilidade de horário da equipe para as reuniões.
+* Dificuldade no conhecimento das tecnologias e ferramentas para a realização dos testes funcionais e de aceitação.
+* Por estarmos geograficamente distantes, dificuldades na comunicação.
+
 
 
 
