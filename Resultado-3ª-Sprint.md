@@ -17,7 +17,7 @@ Obs:Estas atividades foram inseridas na 4ª Sprint.
 
 #### Pontos negativos
 
-* Conflito de horário da equipe para as reuniões.
+* Conflito de horário o que impossibilita que algumas atividades do SCRUM sejam realizadas de forma correta, como a atividade do daily.
 * Dificuldade no conhecimento das tecnologias e ferramentas para a realização dos testes funcionais e de aceitação.
 * Dificuldades na comunicação por estarmos geograficamente distantes.
 
