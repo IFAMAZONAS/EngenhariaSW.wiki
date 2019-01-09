@@ -1,8 +1,5 @@
+Nesta sprint não foram concluídas todas as atividades planejadas, devido a falta de experiência do time em programação e os problemas encontrados nos CRUD usuários, para a definição dos perfis e acesso as funcionalidades assim também para aplicar a regra de negócio de o número máximo de 3 dependentes por cliente. Nesta Sprint também conseguimos tratar os preenchimento dos campos e suas respectivas mensagens de retorno. 
 
-
-**Atividades que não estavam planejas e foram realizadas**:
-
- 
 **Atividades que estavam planejadas e não foram concluídas**:
 
 * CRUD Filmes -  ([Issues#16](https://github.com/IFAMAZONAS/EngenhariaSW/issues/16))
