@@ -1,3 +1,10 @@
+<ol>
+<a  href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Casos-de-Teste--Cadastro-de-Clientes"> <li>  Cadastro de Clientes </li> </a>
+<a  href="#CRUDCLIENTES"> <li>  Alterar Clientes </li> </a>
+<a  href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Casos-de-Teste--Excluir-Clientes"> <li>  Excluir Clientes </li> </a>
+<a  href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Casos-de-Teste---Pesquisar-Clientes"> <li>  Pesquisar Clientes </li> </a>
+</ol>
+
 <h2><a name ="CRUDCLIENTES"> 2 . Teste Referentes a Cadastro dos Dados dos Clientes</a></h2>
 
 <h4>TC 01- Campo(s) em Branco(s) </h4>
