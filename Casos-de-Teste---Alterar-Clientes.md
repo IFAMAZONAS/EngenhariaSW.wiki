@@ -7,7 +7,7 @@
 </ol>
 
 
-<h2><a name ="CRUDCLIENTES"> 2 . Teste Referentes a Alteração dos Dados dos Clientes</a></h2>
+<h2><a name ="CRUDCLIENTES"> 3 . Teste Referentes a Alteração dos Dados dos Clientes</a></h2>
 
 <h4>TC 01- Campo(s) em Branco(s) </h4>
 <h4>TC 02- Campo(s) Válido(s)</h4> 
