@@ -7,7 +7,7 @@
 </ol>
 
 
-<h2><a name ="CRUDCLIENTES"> 3 . Teste Referentes Exclusão dos Dados dos Clientes</a></h2>
+<h2><a name ="CRUDCLIENTES"> 4 . Teste Referentes Exclusão dos Dados dos Clientes</a></h2>
 <h4>TC 09- Excluir Registro </h4>
 Pós-condições: Mensagem de sucesso de exclusão e usuário fica desativado no banco de dados(não excluído).
 <h4>TC 10 - Não confirmar a exclusão do Cadastro</h4> 
