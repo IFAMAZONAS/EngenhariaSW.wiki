@@ -92,49 +92,47 @@ seguintes requisitos de usuário:
       <td>O sistema deve efetuar o controle do acervo da locadora.</td>
       <td>ALTA</td>
       <td>[RNF03]</td>
+   </tr>
+   <tr>
+   <td>[RF07]</td>
+   <td>O sistema deve efetuar o controle de distribuidoras de filmes.</td>
+   <td>BAIXA</td>
+   <td>[RF06]</td>
    </tr> 
+   <tr>
+     <td>[RF08]</td>
+     <td>O sistema deve permitir consultas ao acervo. As consultas poderão ser feitas informando uma (ou uma combinação) de informações dos filmes, dentre elas: título (ou parte dele), gênero, tipo de mídia disponível, ator.
+</td>
+     <td>MÉDIA</td>
+     <td>[RF06],[RNF02].</td>
+   </tr>
+   <tr>
+     <td>[RF09]</td>
+     <td>O sistema deve permitir o gerenciamento do conjunto de clientes da locadora, abrangendo tanto clientes titulares quanto seus dependentes.
+</td>
+     <td>ALTA</td>
+     <td>[RN04],[RN06],[RN07],[RNF04].</td>
+   </tr>
+<tr>
+     <td>[RF10]</td>
+     <td>O sistema deve permitir desativar clientes.</td>
+     <td>MÉDIA</td>
+     <td>[RF09],[RN05].</td>
+</tr>
+<tr>
+     <td>[RF11]</td>
+     <td>O sistema deve permitir reativar clientes.</td>
+     <td>BAIXA</td>
+     <td>[RF09]</td>
+</tr>
+<tr>
+     <td>[RF12]</td>
+     <td>O sistema deve notificar clientes quando um item reservado estiver disponível.
+</td>
+     <td>BAIXA</td>
+     <td>[RF04], [RF02], [RN10], [RNF06].</td>
+</tr>
 </table>
-[RF07]
-O sistema deve efetuar o controle de distribuidoras de filmes.
-BAIXA
-[RF06]
-[RF08]
-O sistema deve permitir consultas ao acervo. As consultas poderão ser feitas informando uma (ou uma combinação) de informações dos filmes, dentre elas: título (ou parte dele), gênero, tipo de mídia disponível, ator.
-MÉDIA
-[RF06],[RNF02]
-[RF09]
-O sistema deve permitir o gerenciamento do conjunto de clientes da locadora, abrangendo tanto clientes titulares quanto seus dependentes.
-ALTA
-[RN04],[RN06],[RN07],[RNF04]
-[RF10]
-O sistema deve permitir desativar clientes.
-MÉDIA
-[RF09],[RN05]
-[RF11]
-O sistema deve permitir reativar clientes.
-BAIXA
-[RF09]
-[RF12]
-O sistema deve notificar clientes quando um item reservado estiver disponível.
-BAIXA
-[RF04], [RF02], [RN10], [RNF06]
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 Regras de Negócio
 
