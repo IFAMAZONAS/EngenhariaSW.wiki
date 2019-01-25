@@ -248,76 +248,86 @@ Regras de Negócio
 
 Requisitos Não - Funcionais
 
-
-Identificador
-Descrição
-Categoria
-Escopo
-Prioridade
-Requisitos Relacionados
-[RNF01]
-O sistema deve controlar o acesso às funcionalidades. Funcionalidades para controlar o acervo da locadora devem ser restritas a administradores. Funcionalidades de atendimento a clientes devem estar restritas a atendentes. Funcionalidades de consulta ao acervo devem estar disponíveis na Internet.
-Segurança de Acesso
-Sistema
-ALTA
-
-
-[RNF02]
-A consulta ao acervo deve estar disponível pela Internet, a partir dos principais navegadores disponíveis no mercado.
-Portabilidade
-Funcionalidade
-Média
-
-
-[RNF03]
-Os itens devem ser identificados por um código de barras, sendo possível a leitura dos mesmos usando dispositivos de leitores de código de barras.
-Facilidade de Operação
-Funcionalidade
-Alta
-
-
-[RNF04]
-O tempo para a realização das funções de atendimento ao cliente deve ser inferior a cinco segundos, a partir da correta entrada de dados.
-Eficiência em relação ao tempo
-Funcionalidade
-Média
-
-
-[RNF05]
-O sistema deve estar integrado ao Sistema de Operadoras de Cartão de Crédito para enviar e receber informações para pagamento com cartão de crédito.
-Interoperabilidade
-Funcionalidade
-ALTA
-
-
-[RNF06]
-A comunicação de disponibilidade de uma reserva deverá ser feita automaticamente por e-­‐mail
-Interoperabilidade 
-Funcionalidade
-BAIXA
-
-
-[RNF07]
-A persistência das informações deve ser implementada, em um primeiro momento, em um Sistema Gerenciador de Bancos de Dados Relacionais (SGBDR) livre (Postgres ou MySQL). Contudo, no futuro deve ser possível utilizar outros SGBDRs ou até mesmo outra tecnologia de bancos de dados.
-Manutenibilidade
-Sistema 
-ALTA
-
-
-[RNF08]
-O sistema deve ser fácil de usar, devendo-­‐se evitar a digitação desnecessária de informações, de modo a dar agilidade ao processo
-Facilidade de Operação
-Sistema
-ALTA
-
-
-[RNF09]
-O sistema deve ser fácil de manter, de modo a acomodar novas funcionalidades ou até mesmo adaptação para outras vídeo locadoras.
-Manutenibilidade
-Sistema
-ALTA
-
-
-
-
+<table>
+  <tr>
+    <th>Identificador</th>
+    <th>Descrição</th>
+    <th>Categoria</th>
+    <th>Escopo</th>
+    <th>Prioridade</th>
+    <th>Requisitos Relacionados</th>
+  </tr>
+  <tr>
+    <td>[RNF01]</td>
+    <td>O sistema deve controlar o acesso às funcionalidades. Funcionalidades para controlar o acervo da locadora devem ser restritas a administradores. Funcionalidades de atendimento a clientes devem estar restritas a atendentes. Funcionalidades de consulta ao acervo devem estar disponíveis na Internet.</td>
+    <td>Segurança de Acesso</td>
+    <td>Sistema</td>
+    <td>ALTA</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>[RNF02]</td>
+    <td>A consulta ao acervo deve estar disponível pela Internet, a partir dos principais navegadores disponíveis no mercado.</td>
+    <td>Portabilidade</td>
+    <td>Funcionalidade</td>
+    <td>Média</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>[RNF03]</td>
+    <td>Os itens devem ser identificados por um código de barras, sendo possível a leitura dos mesmos usando dispositivos de leitores de código de barras.</td>
+    <td>Facilidade de Operação</td>
+    <td>Funcionalidade</td>
+    <td>Alta</td>
+    <td></td>
+  </tr>
+    <tr>
+    <td>[RNF04]</td>
+    <td>O tempo para a realização das funções de atendimento ao cliente deve ser inferior a cinco segundos, a partir da correta entrada de dados.</td>
+    <td>Eficiência em relação ao tempo</td>
+    <td>Funcionalidade</td>
+    <td>Média</td>
+    <td></td>
+  </tr>
+    <tr>
+    <td>[RNF05]</td>
+    <td>O sistema deve estar integrado ao Sistema de Operadoras de Cartão de Crédito para enviar e receber informações para pagamento com cartão de crédito.</td>
+    <td>Interoperabilidade</td>
+    <td>Funcionalidade</td>
+    <td>ALTA</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>[RNF06]</td>
+    <td>A comunicação de disponibilidade de uma reserva deverá ser feita automaticamente por e-­‐mail.</td>
+    <td>Interoperabilidade</td>
+    <td>Funcionalidade</td>
+    <td>BAIXA</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>[RNF07]</td>
+    <td>A persistência das informações deve ser implementada, em um primeiro momento, em um Sistema Gerenciador de Bancos de Dados Relacionais (SGBDR) livre (Postgres ou MySQL). Contudo, no futuro deve ser possível utilizar outros SGBDRs ou até mesmo outra tecnologia de bancos de dados.</td>
+    <td>Manutenibilidade</td>
+    <td>Sistema</td>
+    <td>ALTA</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>[RNF08]</td>
+    <td>O sistema deve ser fácil de usar, devendo-­‐se evitar a digitação desnecessária de informações, de modo a dar agilidade ao processo</td>
+    <td>Facilidade de Operação</td>
+    <td>Sistema</td>
+    <td>ALTA</td>
+    <td></td>
+  </tr>
+    <tr>
+      <td>[RNF09]</td>
+      <td>O sistema deve ser fácil de manter, de modo a acomodar novas funcionalidades ou até mesmo adaptação para outras vídeo locadoras.</td>
+      <td>Manutenibilidade</td>
+      <td>Sistema</td>
+      <td>ALTA</td>
+      <td></td>
+  </tr>
+</table>
 [<<Sumário](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Relat%C3%B3rio-Final)
