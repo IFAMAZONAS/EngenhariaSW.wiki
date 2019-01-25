@@ -143,95 +143,108 @@ Regras de Negócio
     <th>REQUISITOS</th>
   </tr>
   <tr>
-    <td>January</td>
-    <td>$100</td>
+    <td>[RN01]</td>
+    <td>O sistema deve permitir que sejam dados descontos nas locações, bem como que sejam ampliados os prazos de devolução de itens, em função da política da empresa.</td>
+    <td>MÉDIA</td>
+    <td>[RN14]</td>
+  </tr>
+  <tr>
+    <td>[RN02]</td>
+    <td>O sistema deve cobrar multa para itens devolvidos com atraso, segundo a seguinte fórmula: M = n * VL, onde M é o valor da multa, n é o número de dias de atraso e VL é o valor de locação do item.</td>
+    <td>ALTA</td>
+    <td> </td>
+  </tr>
+  <tr>
+    <td>[RN03]</td>
+    <td>Reservas canceladas pelo sistema não deverão ser efetivamente excluídas pelo sistema, mas sim marcadas como expiradas.</td>
+    <td>MÉDIA</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>[RN04]</td>
+    <td>O sistema deve manter o histórico de locações e, portanto, clientes que tenham feito locações não poderão ser excluídos.</td>
+    <td>ALTA</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>[RN05]</td>
+    <td>Quando um cliente titular for desativado, todos os seus dependentes também devem ser desativados.</td>
+    <td>MÉDIA</td>
+    <td></td>
+  </tr>
+    <tr>
+    <td>[RN06]</td>
+    <td>O sistema deve gerar um número de inscrição único para cada cliente.</td>
+    <td>ALTA</td>
+    <td></td>
+  </tr>
+    <tr>
+    <td>[RN07]</td>
+    <td>Um titular pode ter de zero a três dependentes em um ponto no tempo.</td>
+    <td>ALTA</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>[RN08]</td>
+    <td>Pagamentos podem ser feitos no ato da locação ou da devolução de um item. Caso uma locação de um item não tenha sido paga no ato da locação, terá́ de ser paga obrigatoriamente na devolução.</td>
+    <td>ALTA</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>[RN09]</td>
+    <td>Pagamentos podem ser feitos em dinheiro, cheque ou cartão.</td>
+    <td>ALTA</td>
+    <td>[RNF05]</td>
+  </tr>
+  <tr>
+    <td>[RN10]</td>
+    <td>O atendimento às reservas deve se dar pela ordem temporal em que as reservas são feitas, considerando os tipos de mídia solicitados nas reservas.</td>
+    <td>MÉDIA</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>[RN11]</td>
+    <td>O valor da locação de um item é dado pelo tipo de mídia do item. Cada tipo de mídia tem um valor de locação associado. Um acréscimo de 50% do valor da locação do tipo de mídia deve ser aplicado no caso do filme do item ser um lançamento.</td>
+    <td>ALTA</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>[RN12]</td>
+    <td>A data de devolução prevista é definida em função do filme do item ser lançamento ou não. Lançamentos têm prazo de um dia; filmes do catálogo têm três dias de prazo.</td>
+    <td>ALTA</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>[RN13]</td>
+    <td>Locações pagas não podem ser canceladas.</td>
+    <td>ALTA</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>[RN14]</td>
+    <td>A data de devolução prevista de um item locado deve ser superior à data da locação.</td>
+    <td>ALTA</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>[RN15]</td>
+    <td>Uma reserva expira quando passadas mais do que 24h de sua comunicação para o cliente.</td>
+    <td>ALTA</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>[RN16]</td>
+    <td>Clientes em atraso não podem efetuar nem locações nem reservas.</td>
+    <td>ALTA</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>[RN17]</td>
+    <td>Não se devem aceitar reservas quando houver item disponíveis na locadora que atender à reserva.</td>
+    <td>ALTA</td>
+    <td></td>
   </tr>
 </table>
-
-
-[RN01]
-O sistema deve permitir que sejam dados descontos nas locações, bem como que sejam ampliados os prazos de devolução de itens, em função da política da empresa.
-MÉDIA
-[RN14]
-[RN02]
-O sistema deve cobrar multa para itens devolvidos com atraso, segundo a seguinte fórmula: M = n * VL, onde M é o valor da multa, n é o número de dias de atraso e VL é o valor de locação do item.
-ALTA
-
-
-[RN03]
-Reservas canceladas pelo sistema não deverão ser efetivamente excluídas pelo sistema, mas sim marcadas como expiradas.
-MÉDIA
-
-
-[RN04]
-O sistema deve manter o histórico de locações e, portanto, clientes que tenham feito locações não poderão ser excluídos.
-ALTA
-
-
-[RN05]
-Quando um cliente titular for desativado, todos os seus dependentes também devem ser desativados.
-MÉDIA
-
-
-[RN06]
-O sistema deve gerar um número de inscrição único para cada cliente.
-ALTA
-
-
-[RN07]
-Um titular pode ter de zero a três dependentes em um ponto no tempo.
-ALTA
-
-
-[RN08]
-Pagamentos podem ser feitos no ato da locação ou da devolução de um item. Caso uma locação de um item não tenha sido paga no ato da locação, terá́ de ser paga obrigatoriamente na devolução.
-ALTA
-
-
-[RN09]
-Pagamentos podem ser feitos em dinheiro, cheque ou cartão.
-ALTA
-[RNF05]
-[RN10]
-O atendimento às reservas deve se dar pela ordem temporal em que as reservas são feitas, considerando os tipos de mídia solicitados nas reservas
-MÉDIA
-
-
-[RN11]
-O valor da locação de um item é dado pelo tipo de mídia do item. Cada tipo de mídia tem um valor de locação associado. Um acréscimo de 50% do valor da locação do tipo de mídia deve ser aplicado no caso do filme do item ser um lançamento.
-ALTA
-
-
-[RN12]
-A data de devolução prevista é definida em função do filme do item ser lançamento ou não. Lançamentos têm prazo de um dia; filmes do catálogo têm três dias de prazo.
-ALTA
-
-
-[RN13]
-Locações pagas não podem ser canceladas.
-ALTA
-
-
-[RN14]
-A data de devolução prevista de um item locado deve ser superior à data da locação.
-ALTA
-
-
-[RN15]
-Uma reserva expira quando passadas mais do que 24h de sua comunicação para o cliente.
-ALTA
-
-
-[RN16]
-Clientes em atraso não podem efetuar nem locações nem reservas.
-ALTA
-
-
-[RN17]
-Não se devem aceitar reservas quando houver item disponíveis na locadora que atender à reserva.
-ALTA
-
-
 
 Requisitos Não - Funcionais
 
