@@ -70,7 +70,7 @@ seguintes requisitos de usuário:
     <td>[RF01], [RF02], [RN01], [RN08], [RN09], [RNF04], [RNF05]</td>
   </tr> 
   <tr>
-     <td>RF03</tr>
+     <td>RF03</td>
      <td>O sistema deve registrar os pagamentos de locações.</td>
      <td>ALTA</td>
      <td>
