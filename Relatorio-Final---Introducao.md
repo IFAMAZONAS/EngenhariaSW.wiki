@@ -10,26 +10,28 @@ A Vídeo Locadora Imperial deseja um sistema de informação para gerenciar o at
 
 Os valores padrão das locações são dados pelo tipo de mídia do item sendo locado. Atualmente, são cobrados os seguintes valores: 
 
-
-VALOR R$
-DESCRIÇÃO
-PRAZO
-5,00
-DVD, VHS e HD-DVD
-3 DIAS
-7,50
-BLU-RAY
-3 DIAS
-+50%
-LANÇAMENTOS
-1 DIA
-
-
-
-
-
-
-
+<table>
+  <tr>
+    <th>VALOR R$</th>
+    <th>DESCRIÇÃO</th>
+    <th>PRAZO</th>
+  </tr>
+  <tr>
+    <td>5,00</td>
+    <td>DVD, VHS e HD-DVD</td>
+    <td>3 DIAS</td>
+  </tr>
+  <tr>
+    <td>7,50</td>
+    <td>BLU-RAY</td>
+    <td>3 DIAS</td>
+  </tr>
+<tr>
+    <td>+50%</td>
+    <td>LANÇAMENTOS</td>
+    <td>1 DIA</td>
+  </tr>
+</table>
 Obs.: O atendente da locadora poderá aplicar descontos individualizados ou ampliar prazos de devolução, alterando assim o valor a ser pago efetivamente.
 
 Sobre um filme, deseja-­se saber: título original, título em português,países, ano, direção, elenco, sinopse, duração e gênero. Os filmes são fornecidos por distribuidores. De uma distribuidora deseja­‐se saber a razão social, CNPJ, endereço, telefone e pessoa de contato. De um item, deseja­‐se saber a data de aquisição, número de série (código de barras) e tipo de mídia.
@@ -42,10 +44,250 @@ Quando a devolução de um item é feita com atraso, cobra-­se multa. A multa �
 
 Consultas ao acervo da locadora devem poder ser feitas pela Internet. Um cliente pode consultar os dados de um filme específico, informando o título (ou parte dele), original ou em português. Também devem ser possíveis consultas por gênero, tipo de mídia disponível, ator, diretor, nacionalidade e lançamentos, bem como combinações dessas informações.
 
-Requisitos de usuário
+## **Requisitos de usuário**
 
 Tomando por base o contexto do sistema, foram identificados os
 seguintes requisitos de usuário:
+
+### **Requisitos Funcionais**
+<table>
+  <tr>
+    <th>Identificador</th>
+    <th>Descrição</th>
+    <th>Prioridade</th>
+    <th>Requisitos Relacionados</th>
+  </tr>
+  <tr>
+    <td>[RF01]</td>
+    <td>O sistema deve registrar locações, indicando o cliente e os itens locados, bem como a data e o valor da locação e a data de devolução prevista de cada item.</td>
+    <td>ALTA</td>
+    <td>[RF06], [RF09], [RN01], [RN08], [RN11], [RN12], [RN13], [RN14], [RN16], [RNF03], [RNF04], [RF02]</td>
+  </tr>
+</table>
+
+O sistema deve registrar devoluções, indicando os itens devolvidos e a data de devolução
+ALTA
+[RF01], [RF02], [RN01], [RN08], [RN09], [RNF04], [RNF05]
+[RF03]
+O sistema deve registrar os pagamentos de locações.
+ALTA
+RF01], [RF02], [RN01], [RN08], [RN09], [RNF04], [RNF05]
+[RF04]
+O sistema deve registrar a reserva de filmes a clientes, permitindo indicar, ainda, o tipo de mídia desejado.
+MÉDIA
+[RF06], [RF09], [RF01], [RF02], [RN10], [RN16], [RN17], [RNF04]
+[RF05]
+O sistema deve permitir o cancelamento de uma reserva, tanto pelo usuário, quanto automaticamente pelo sistema, quando expirado o prazo para retirada do item, de acordo com política da empresa.
+MÉDIA
+[RF05], [RN03], [RN15], [RNF04]
+[RF06]
+O sistema deve efetuar o controle do acervo da locadora.
+ALTA
+[RNF03]
+[RF07]
+O sistema deve efetuar o controle de distribuidoras de filmes.
+BAIXA
+[RF06]
+[RF08]
+O sistema deve permitir consultas ao acervo. As consultas poderão ser feitas informando uma (ou uma combinação) de informações dos filmes, dentre elas: título (ou parte dele), gênero, tipo de mídia disponível, ator.
+MÉDIA
+[RF06],[RNF02]
+[RF09]
+O sistema deve permitir o gerenciamento do conjunto de clientes da locadora, abrangendo tanto clientes titulares quanto seus dependentes.
+ALTA
+[RN04],[RN06],[RN07],[RNF04]
+[RF10]
+O sistema deve permitir desativar clientes.
+MÉDIA
+[RF09],[RN05]
+[RF11]
+O sistema deve permitir reativar clientes.
+BAIXA
+[RF09]
+[RF12]
+O sistema deve notificar clientes quando um item reservado estiver disponível.
+BAIXA
+[RF04], [RF02], [RN10], [RNF06]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Regras de Negócio
+
+IDENTIFICADOR
+DESCRIÇÃO
+PRIORIDADE
+REQUISITOS
+[RN01]
+O sistema deve permitir que sejam dados descontos nas locações, bem como que sejam ampliados os prazos de devolução de itens, em função da política da empresa.
+MÉDIA
+[RN14]
+[RN02]
+O sistema deve cobrar multa para itens devolvidos com atraso, segundo a seguinte fórmula: M = n * VL, onde M é o valor da multa, n é o número de dias de atraso e VL é o valor de locação do item.
+ALTA
+
+
+[RN03]
+Reservas canceladas pelo sistema não deverão ser efetivamente excluídas pelo sistema, mas sim marcadas como expiradas.
+MÉDIA
+
+
+[RN04]
+O sistema deve manter o histórico de locações e, portanto, clientes que tenham feito locações não poderão ser excluídos.
+ALTA
+
+
+[RN05]
+Quando um cliente titular for desativado, todos os seus dependentes também devem ser desativados.
+MÉDIA
+
+
+[RN06]
+O sistema deve gerar um número de inscrição único para cada cliente.
+ALTA
+
+
+[RN07]
+Um titular pode ter de zero a três dependentes em um ponto no tempo.
+ALTA
+
+
+[RN08]
+Pagamentos podem ser feitos no ato da locação ou da devolução de um item. Caso uma locação de um item não tenha sido paga no ato da locação, terá́ de ser paga obrigatoriamente na devolução.
+ALTA
+
+
+[RN09]
+Pagamentos podem ser feitos em dinheiro, cheque ou cartão.
+ALTA
+[RNF05]
+[RN10]
+O atendimento às reservas deve se dar pela ordem temporal em que as reservas são feitas, considerando os tipos de mídia solicitados nas reservas
+MÉDIA
+
+
+[RN11]
+O valor da locação de um item é dado pelo tipo de mídia do item. Cada tipo de mídia tem um valor de locação associado. Um acréscimo de 50% do valor da locação do tipo de mídia deve ser aplicado no caso do filme do item ser um lançamento.
+ALTA
+
+
+[RN12]
+A data de devolução prevista é definida em função do filme do item ser lançamento ou não. Lançamentos têm prazo de um dia; filmes do catálogo têm três dias de prazo.
+ALTA
+
+
+[RN13]
+Locações pagas não podem ser canceladas.
+ALTA
+
+
+[RN14]
+A data de devolução prevista de um item locado deve ser superior à data da locação.
+ALTA
+
+
+[RN15]
+Uma reserva expira quando passadas mais do que 24h de sua comunicação para o cliente.
+ALTA
+
+
+[RN16]
+Clientes em atraso não podem efetuar nem locações nem reservas.
+ALTA
+
+
+[RN17]
+Não se devem aceitar reservas quando houver item disponíveis na locadora que atender à reserva.
+ALTA
+
+
+
+Requisitos Não - Funcionais
+
+
+Identificador
+Descrição
+Categoria
+Escopo
+Prioridade
+Requisitos Relacionados
+[RNF01]
+O sistema deve controlar o acesso às funcionalidades. Funcionalidades para controlar o acervo da locadora devem ser restritas a administradores. Funcionalidades de atendimento a clientes devem estar restritas a atendentes. Funcionalidades de consulta ao acervo devem estar disponíveis na Internet.
+Segurança de Acesso
+Sistema
+ALTA
+
+
+[RNF02]
+A consulta ao acervo deve estar disponível pela Internet, a partir dos principais navegadores disponíveis no mercado.
+Portabilidade
+Funcionalidade
+Média
+
+
+[RNF03]
+Os itens devem ser identificados por um código de barras, sendo possível a leitura dos mesmos usando dispositivos de leitores de código de barras.
+Facilidade de Operação
+Funcionalidade
+Alta
+
+
+[RNF04]
+O tempo para a realização das funções de atendimento ao cliente deve ser inferior a cinco segundos, a partir da correta entrada de dados.
+Eficiência em relação ao tempo
+Funcionalidade
+Média
+
+
+[RNF05]
+O sistema deve estar integrado ao Sistema de Operadoras de Cartão de Crédito para enviar e receber informações para pagamento com cartão de crédito.
+Interoperabilidade
+Funcionalidade
+ALTA
+
+
+[RNF06]
+A comunicação de disponibilidade de uma reserva deverá ser feita automaticamente por e-­‐mail
+Interoperabilidade 
+Funcionalidade
+BAIXA
+
+
+[RNF07]
+A persistência das informações deve ser implementada, em um primeiro momento, em um Sistema Gerenciador de Bancos de Dados Relacionais (SGBDR) livre (Postgres ou MySQL). Contudo, no futuro deve ser possível utilizar outros SGBDRs ou até mesmo outra tecnologia de bancos de dados.
+Manutenibilidade
+Sistema 
+ALTA
+
+
+[RNF08]
+O sistema deve ser fácil de usar, devendo-­‐se evitar a digitação desnecessária de informações, de modo a dar agilidade ao processo
+Facilidade de Operação
+Sistema
+ALTA
+
+
+[RNF09]
+O sistema deve ser fácil de manter, de modo a acomodar novas funcionalidades ou até mesmo adaptação para outras vídeo locadoras.
+Manutenibilidade
+Sistema
+ALTA
+
+
 
 
 [<<Sumário](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Relat%C3%B3rio-Final)
