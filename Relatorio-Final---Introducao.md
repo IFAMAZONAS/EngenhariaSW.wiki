@@ -61,14 +61,15 @@ seguintes requisitos de usuário:
     <td>[RF01]</td>
     <td>O sistema deve registrar locações, indicando o cliente e os itens locados, bem como a data e o valor da locação e a data de devolução prevista de cada item.</td>
     <td>ALTA</td>
-    <td>[RF06], [RF09], [RN01], [RN08], [RN11], [RN12], [RN13], [RN14], [RN16], [RNF03], [RNF04], [RF02]</td>
+    <td>[RF06], [RF09], [RN01], [RN08], [RN11], [RN12], [RN13], [RN14], [RN16], [RNF03], [RNF04]</td>
   </tr>
+  <tr>
+    <td>[RF02]</td>
+    <td>O sistema deve registrar devoluções, indicando os itens devolvidos e a data de devolução.</td>
+    <td>ALTA</td>
+    <td>[RF01], [RF02], [RN01], [RN08], [RN09], [RNF04], [RNF05]</td>
+  </tr>  
 </table>
-
-O sistema deve registrar devoluções, indicando os itens devolvidos e a data de devolução
-ALTA
-[RF01], [RF02], [RN01], [RN08], [RN09], [RNF04], [RNF05]
-[RF03]
 O sistema deve registrar os pagamentos de locações.
 ALTA
 RF01], [RF02], [RN01], [RN08], [RN09], [RNF04], [RNF05]
