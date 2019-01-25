@@ -1,4 +1,4 @@
-## 1.Introdução (https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Relatorio-Final---Introdu%C3%A7%C3%A3o)
+## 1.Introdução (https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Relatorio-Final---Introducao)
 
 ## 2.Gerência de Configuração e Ambiente
 
