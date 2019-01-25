@@ -68,15 +68,20 @@ seguintes requisitos de usuário:
     <td>O sistema deve registrar devoluções, indicando os itens devolvidos e a data de devolução.</td>
     <td>ALTA</td>
     <td>[RF01], [RF02], [RN01], [RN08], [RN09], [RNF04], [RNF05]</td>
-  </tr>  
+  </tr> 
+  <tr>
+     <td>RF03</tr>
+     <td>O sistema deve registrar os pagamentos de locações.</td>
+     <td>ALTA</td>
+     <td>
+  </tr> RF01], [RF02], [RN01], [RN08], [RN09], [RNF04], [RNF05].</td>
+   <tr>
+      <td>[RF04]</td>
+      <td>O sistema deve registrar a reserva de filmes a clientes, permitindo indicar, ainda, o tipo de mídia desejado.</td>
+      <td>MÉDIA</td>
+      <td>[RF06], [RF09], [RF01], [RF02], [RN10], [RN16], [RN17], [RNF04].</td>
+   </tr>
 </table>
-O sistema deve registrar os pagamentos de locações.
-ALTA
-RF01], [RF02], [RN01], [RN08], [RN09], [RNF04], [RNF05]
-[RF04]
-O sistema deve registrar a reserva de filmes a clientes, permitindo indicar, ainda, o tipo de mídia desejado.
-MÉDIA
-[RF06], [RF09], [RF01], [RF02], [RN10], [RN16], [RN17], [RNF04]
 [RF05]
 O sistema deve permitir o cancelamento de uma reserva, tanto pelo usuário, quanto automaticamente pelo sistema, quando expirado o prazo para retirada do item, de acordo com política da empresa.
 MÉDIA
