@@ -135,11 +135,20 @@ seguintes requisitos de usuário:
 </table>
 
 Regras de Negócio
+<table>
+  <tr>
+    <th>IDENTIFICADOR</th>
+    <th>DESCRIÇÃO</th>
+    <th>PRIORIDADE</th>
+    <th>REQUISITOS</th>
+  </tr>
+  <tr>
+    <td>January</td>
+    <td>$100</td>
+  </tr>
+</table>
 
-IDENTIFICADOR
-DESCRIÇÃO
-PRIORIDADE
-REQUISITOS
+
 [RN01]
 O sistema deve permitir que sejam dados descontos nas locações, bem como que sejam ampliados os prazos de devolução de itens, em função da política da empresa.
 MÉDIA
