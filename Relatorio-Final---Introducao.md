@@ -61,13 +61,13 @@ seguintes requisitos de usuário:
     <td>[RF01]</td>
     <td>O sistema deve registrar locações, indicando o cliente e os itens locados, bem como a data e o valor da locação e a data de devolução prevista de cada item.</td>
     <td>ALTA</td>
-    <td>[RF06], [RF09], [RN01], [RN08], [RN11], [RN12], [RN13], [RN14], [RN16], [RNF03], [RNF04]</td>
+    <td>[RF06], [RF09], [RN01], [RN08], [RN11], [RN12], [RN13], [RN14], [RN16], [RNF03], [RNF04].</td>
   </tr>
   <tr>
     <td>[RF02]</td>
     <td>O sistema deve registrar devoluções, indicando os itens devolvidos e a data de devolução.</td>
     <td>ALTA</td>
-    <td>[RF01], [RF02], [RN01], [RN08], [RN09], [RNF04], [RNF05]</td>
+    <td>[RF01], [RF02], [RN01], [RN08], [RN09], [RNF04], [RNF05].</td>
   </tr> 
   <tr>
      <td>RF03</td>
@@ -81,15 +81,19 @@ seguintes requisitos de usuário:
       <td>MÉDIA</td>
       <td>[RF06], [RF09], [RF01], [RF02], [RN10], [RN16], [RN17], [RNF04].</td>
    </tr>
+   <tr>
+      <td>[RF05]</td>
+      <td>O sistema deve permitir o cancelamento de uma reserva, tanto pelo usuário, quanto automaticamente pelo sistema, quando expirado o prazo para retirada do item, de acordo com política da empresa.</td>
+      <td>MÉDIA</td>
+      <td>[RF05], [RN03], [RN15], [RNF04].</td>
+   </tr>
+   <tr>
+      <td>[RF06]</td>
+      <td>O sistema deve efetuar o controle do acervo da locadora.</td>
+      <td>ALTA</td>
+      <td>[RNF03]</td>
+   </tr> 
 </table>
-[RF05]
-O sistema deve permitir o cancelamento de uma reserva, tanto pelo usuário, quanto automaticamente pelo sistema, quando expirado o prazo para retirada do item, de acordo com política da empresa.
-MÉDIA
-[RF05], [RN03], [RN15], [RNF04]
-[RF06]
-O sistema deve efetuar o controle do acervo da locadora.
-ALTA
-[RNF03]
 [RF07]
 O sistema deve efetuar o controle de distribuidoras de filmes.
 BAIXA
