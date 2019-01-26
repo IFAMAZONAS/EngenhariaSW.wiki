@@ -15,6 +15,7 @@
 <h4>TC 05- Campo(s) Nulo(s) </h4>
 <h4>TC 06- Campo(s) E-mail já cadastrado(s) </h4>
 <h4>TC 07- Campo(s) Tamanho Inválido </h4>
+
 Dados necessários: nome, e-mail,endereço residencial, trabalho, telefone residencia, celular, comercial,sexo e data de nascimento.
 
 
