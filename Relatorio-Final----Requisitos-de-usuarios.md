@@ -88,7 +88,7 @@ seguintes requisitos de usuário:
 </tr>
 </table>
 
-Regras de Negócio
+### Regras de Negócio
 <table>
   <tr>
     <th>IDENTIFICADOR</th>
