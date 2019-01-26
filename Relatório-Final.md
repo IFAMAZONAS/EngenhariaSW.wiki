@@ -1,5 +1,7 @@
 ## [1.Introdução](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Relatorio-Final---Introducao)
 
+## [2. Requisitos de Usuários](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Relatorio-Final----Requisitos-de-usuarios)
+
 ## 2.Gerência de Configuração e Ambiente
 
 ## 3. Características da aplicação
