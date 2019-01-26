@@ -44,4 +44,6 @@ Quando a devolução de um item é feita com atraso, cobra-­se multa. A multa �
 
 Consultas ao acervo da locadora devem poder ser feitas pela Internet. Um cliente pode consultar os dados de um filme específico, informando o título (ou parte dele), original ou em português. Também devem ser possíveis consultas por gênero, tipo de mídia disponível, ator, diretor, nacionalidade e lançamentos, bem como combinações dessas informações.
 
+<a href="https://www.w3schools.com">Visit W3Schools.com!</a>
+
 <p align=center> [ << Sumário](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Relat%C3%B3rio-Final) | [Requisitos de Usuários >> ](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Relatorio-Final----Requisitos-de-usuarios) </center>
