@@ -1,6 +1,6 @@
 <ol>
 <a  href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Casos-de-Teste--Cadastro-de-Clientes#CRUDCLIENTES"> <li>  Casos de Testes </li> </a>
-<a  href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Usuarios"> <li>  Cadastro de Usuários </li> </a>
+<a  href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Usuarios"> <li>  Cadastro de Fornecedores#CRUDFORNECEDORES </li> </a>
 </ol>
 
 <h2><a name ="CRUDFORNECEDORES"> 2 . Teste Referentes a Cadastro de Fornecedores</a></h2>
