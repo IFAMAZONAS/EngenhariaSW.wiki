@@ -46,4 +46,4 @@ Consultas ao acervo da locadora devem poder ser feitas pela Internet. Um cliente
 
 <a href="https://www.w3schools.com">Visit W3Schools.com!</a>
 
-<p align=center> [ << Sumário](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Relat%C3%B3rio-Final) | [Requisitos de Usuários >> ](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Relatorio-Final----Requisitos-de-usuarios) </center>
+<p align=center> [<< Sumário](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Relat%C3%B3rio-Final) | [Requisitos de Usuários >>](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Relatorio-Final----Requisitos-de-usuarios) </center>
