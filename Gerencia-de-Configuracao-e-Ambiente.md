@@ -59,7 +59,7 @@ Para o projeto inicialmente escolhemos a versão do Mysql Server 8.0 e Mysql Wor
 
 ## Linguagem de Programação
 
-Para implementação a equipe usará Java 8 para programação, considerando as diversas funcionalidades adaptativas incorporadas, bem como a facilidade de realização de testes integrados, de aceitação, framework MVC (Model View Controler) e outros.
+Para implementação a equipe usará Java 8 para programação, considerando as diversas funcionalidades adaptativas incorporadas, bem como a facilidade de realização de testes integrados, de aceitação e outros.
 
 ## Arquitetura do Sistema
 
@@ -68,6 +68,15 @@ O framework de desenvolvimento Spring- Boot, visa faciliar o desenvolvimento ág
 ## Ambiente de Desenvolvimento
 
 A IDE escolhida é o Eclipse por ser um ambiente leve, free que permite a incorporação de diversas bibliotecas criadas para a linguagem Java fornecendo um ambiente de desenvolvimento integrado com o repositório do Git Hub.
+
+O Heroku é uma plataforma de cloud que disponibiliza "Platform as a Service", ele permite que hospede as aplicações em ambiente facilmente escalável e com suporte a várias tecnologias. Utilizamos o plano free oferecido pela plataforma.
+Link: [http://sistema-locadora.herokuapp.com](http://sistema-locadora.herokuapp.com)
+
+Para gerenciarmos projeto utilizamos o Git que controla as versões distribuídas e demais registros de atividades e organização pertinente ao projeto.
+Link: https://github.com/IFAMAZONAS/EngenhariaSW
+
+Para realizar as reuniões on-line utilizamos tanto um grupo que foi criado no Whatzapp quanto o Hangouts.
+
 
 
 
