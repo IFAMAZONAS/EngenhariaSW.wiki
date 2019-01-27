@@ -1,10 +1,12 @@
 ## Relatório Final 
 ### Introdução
 A Vídeo locadora imperial faz locação de filmes e vídeos em geral, para os mais variados perfis de clientes, seja estudante, admirador de um bom filme, infantil, adulto, documentários entre outros. Está precisando informatizar sua rotina de atividades diárias, e para entender melhor o que deseja que se desenvolva, foram realizadas entrevistas com o cliente e usuários para maiores esclarecimentos sobre o que se deseja que seja implementado.
-Propósito do Sistema
-A locadora precisa automatizar a rotina de empréstimos e devoluções de itens e reservas de filmes, logo é necessário ter um controle de clientes, filmes e outros. O sistema deve facilitar através de consultas ao acervo, diversas informações relacionadas aos filmes.
 
-Descrição do Domínio
+#### Propósito do Sistema
+
+A locadora precisa automatizar a rotina de empréstimos, devoluções de itens e reservas de filmes, logo é necessário ter um controle de clientes, filmes e outros. O sistema deve facilitar através de consultas ao acervo, diversas informações relacionadas aos filmes.
+
+#### Descrição do Domínio
 
 A Vídeo Locadora Imperial deseja um sistema de informação para gerenciar o atendimento aos seus clientes. O negócio principal da locadora é a locação de vídeos ou filmes. De um dado filme, a locadora pode possuir vários itens, em diferentes mídias, tais como DVD, VHS, Blu-Ray, HD-DVD. Os filmes são classificados nos seguintes gêneros: ação, animação, aventura, comédia, documentário, drama, ficção, guerra, musical, policial, romance, suspense e terror. Além disso, a locadora faz distinção entre filmes de catálogo e lançamentos.
 
