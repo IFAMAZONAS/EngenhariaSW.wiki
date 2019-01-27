@@ -2,7 +2,7 @@
 
 ## [2. Requisitos de Usuários](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Relatorio-Final----Requisitos-de-usuarios)
 
-## 3. Gerência de Configuração e Ambiente
+## [3. Gerência de Configuração e Ambiente](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Gerencia-de-Configuracao-e-Ambiente)
 
 ## 4. Características da aplicação
 
