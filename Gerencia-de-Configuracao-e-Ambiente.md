@@ -1,5 +1,5 @@
 
-Na primeira reunião, após a análise do Documento de Requisitos, a equipe definiu as metodologias ágeis a serem utilizadas, os meios de comunicação e definições de papéis do time.
+Na primeira reunião, após a análise do Documento de Requisitos, a equipe definiu que seria utilizado as metodologias ágeis Scrum e XP, assim como os meios de comunicação e definições de papéis do time.
 
 ## METODOLOGIAS AGEIS
 
