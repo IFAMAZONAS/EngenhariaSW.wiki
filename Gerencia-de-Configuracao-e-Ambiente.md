@@ -79,6 +79,6 @@ Para realizar as reuniões on-line utilizamos tanto um grupo que foi criado no W
 
 
 
-
+<p align=center><a href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Gerencia-de-Configuracao-e-Ambiente"> <<== Gerência de Configuração e Ambiente | <a href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Relatorio-Final---Introducao">  Introdução |</center>
 
 
