@@ -1,0 +1,3 @@
+...
+
+<iframe src="pag_interna.html" name="Página" width="450" height="200" marginwidth="5" marginheight="5" align="center"></iframe">
