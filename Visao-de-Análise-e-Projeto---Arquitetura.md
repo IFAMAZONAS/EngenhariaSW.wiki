@@ -17,3 +17,12 @@
   </tr>
 </table>
 <iframe src="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Documentos-de-Casos-de-Uso"></iframe>
+
+</table></Td><!-- tabela central-->
+<TD valign="top">
+
+<table border="1"><tr>
+<td><img src="images.jpg" align="center" width="300" height="150"<br>
+<a href="http://www.astral-on-line.com"></td>
+</tr>
+<tr><td></td></tr></table>
