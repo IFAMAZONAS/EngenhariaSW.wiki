@@ -1,3 +1,3 @@
 ...
 
-<iframe src="pag_interna.html" name="Página" width="450" height="200" marginwidth="5" marginheight="5" align="center"></iframe">
+<iframe src="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Documentos-de-Casos-de-Uso" name="Visão de Anãlise e Projeto Arquitetura" width="450" height="200" marginwidth="5" marginheight="5" align="center"></iframe">
