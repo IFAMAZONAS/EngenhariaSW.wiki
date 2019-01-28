@@ -286,4 +286,6 @@ seguintes requisitos de usuário:
 </table>
 
 
-<p align=center> <a href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Relatorio-Final---Introducao">   <<-- Introdução | <a href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Gerencia-de-Configuracao-e-Ambiente"> Gerência de Configuração e Ambiente -->></center>
+<p align=center> 
+<a href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Relatorio-Final---Introducao"> <<-- Introdução | 
+<a href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Gerencia-de-Configuracao-e-Ambiente"> Gerência de Configuração e Ambiente -->></center>
