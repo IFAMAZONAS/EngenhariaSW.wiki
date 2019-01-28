@@ -5,7 +5,7 @@
 ## [3. Gerência de Configuração e Ambiente](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Gerencia-de-Configuracao-e-Ambiente)
 ## [4. Características da aplicação](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Caracter%C3%ADsticas-da-aplicacao)
 
-## 5. Visão de Análise e Projeto(Arquitetura)
+## [5. Visão de Análise e Projeto](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Documentos-de-Casos-de-Uso)
 
 ## 6. Visão de Implantação
 
