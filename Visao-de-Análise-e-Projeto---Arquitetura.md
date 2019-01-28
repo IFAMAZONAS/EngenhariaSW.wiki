@@ -23,6 +23,6 @@
 
 <table border="1"><tr>
 <td><img src="images.jpg" align="center" width="300" height="150"<br>
-<a href="http://www.astral-on-line.com"></td>
+<a href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Documentos-de-Casos-de-Uso"></td>
 </tr>
 <tr><td></td></tr></table>
