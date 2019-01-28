@@ -1,28 +1,15 @@
 
-<table style="width:100%">
-  <tr>
-    <th>Firstname</th>
-    <th>Lastname</th> 
-    <th>Age</th>
-  </tr>
-  <tr>
-    <td><iframe src="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Documentos-de-Casos-de-Uso" name="Visão de Anãlise e Projeto Arquitetura" width="450" height="200" marginwidth="5" marginheight="5" align="center"></iframe"></td>
-    <td>Smith</td> 
-    <td>50</td>
-  </tr>
-  <tr>
-    <td>Eve</td>
-    <td>Jackson</td> 
-    <td>94</td>
-  </tr>
+<table border="2">
+    <tr>
+        <td></td><td bgcolor="#3300FF">mamiferos</td><td bgcolor="#3300FF">carnivoros</td><td bgcolor="#3300FF">plantas</td>
+    </tr>
+    <tr>
+        <td bgcolor="#FF0000">grandes</td><td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Documentos-de-Casos-de-Uso">cachorro</a></td><td><a href="sua pagina">tubarao</a></td>
+    </tr>
+    <tr>
+        <td bgcolor="#FF0000">medios</td><td><a href="sua pagina">cachorro</a></td><td><a href="sua pagina">tubarao</a></td>
+    </tr>
+    <tr>
+        <td bgcolor="#FF0000">pequenos</td><td><a href="sua pagina">cachorro</a></td><td><a href="sua pagina">tubarao</a></td>
+    </tr>
 </table>
-<iframe src="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Documentos-de-Casos-de-Uso"></iframe>
-
-</table></Td><!-- tabela central-->
-<TD valign="top">
-
-<table border="1"><tr>
-<td><img src="images.jpg" align="center" width="300" height="150"<br>
-<a href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Documentos-de-Casos-de-Uso"></td>
-</tr>
-<tr><td></td></tr></table>
