@@ -4,7 +4,9 @@ A aplicação tem um alto nível de disponibilidade, pois foi desenvolvida para 
 
 É elástica, pois usamos a elasticidade típica do ambiente de computação em nuvem, assim os usuários não tem a necessidade de passarem por upgrades de software ou hardware, que normalmente causa indisponibilidade da aplicação.
 
-É uma plataforma ou API-oriented, assim o cliente pode acrescentar funcionalidades desenvolvidas por eles ou por terceiros, tornando possível aumentar as funcionalidades e amplitude da aplicação posteriormente, atendendo assim ao requisito não funcional [RNF09]. Solicitado pelo cliente.
+É uma plataforma ou API-oriented, assim o cliente pode acrescentar funções desenvolvidas por eles ou por terceiros, tornando possível aumentar as funcionalidades e amplitude da aplicação posteriormente, atendendo assim ao requisito não funcional [RNF09]. Solicitado pelo cliente.
 
 É uma aplicação orgânica, ou seja, é possível evoluir de forma gradual e constante, é altamente componetizada, cada componente pode ser atualizado de forma contínua, sem afetar os demais componentes.
 
+
+<p align=center><a href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Caracter%C3%ADsticas-da-aplicacao"> <<== Características da Aplicação | <a href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Gerencia-de-Configuracao-e-Ambiente"> <<== Ger  </center>
