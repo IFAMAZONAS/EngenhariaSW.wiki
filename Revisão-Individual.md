@@ -6,6 +6,15 @@
 
 **Marcelo Rosas**
 
+Esta está sendo minha 1ª experiência de trabalho em um projeto de desenvolvimento de um sistema, tratando dos diversos aspectos que envolvem  o ciclo de vida de um software, onde estou tendo a oportunidade de aprender e conhecer as fases que compreendem o ciclo.
+
+As dificuldades encontradas nas tecnologias e ferramentas foram sendo superadas gradativamente com o estudo e a ajuda dos integrantes do time de tinham uma maior expertise, através deste projeto conheci o a plataforma GitHub que nos permite versionar e compartilhar o projeto, plataforma PaaS Heroku que nos permite implantar a solução na nuvem, já tinha uma pequena experiência com o Java, eclipse, SGBD. Aprofundei o conhecimento nas metodologias ágeis SCRUM e XP que nortearam nosso projeto.
+
+Na minha opinião um das maiores dificuldades é a distância geográfica do time, e um horário que atendesse a todos,  mesmo dispondo de tecnologia que nos permitem uma reunião via internet, essa impossibilidade de não estarmos no mesmo local fisicamente atrapalha bastante o desenvolvimento do time, principalmente na metodologia que ágeis que escolhemos, que foi a SCRUM, especificamente nas Daily Scrum.
+
+O aprendizado sobre o ciclo de vida do software foi muito rica, mesmo não conseguindo dominar todas as tecnologias e ferramentas tive a oportunidade de ter uma visão geral e desenvolver na prática  os aspectos da Engenharia de Software, documentação, implantação, planejamento, etc, necessários no desenvolvimento. Assim também a troca de conhecimentos e experiências com os membros do time, respeitando as limitações de cada um.   
+    
+
 **Marcos Rogério** </p>
 Foi a primeira vez que participei de um projeto de desenvolvimento de sistema em equipe, e geograficamente distribuída, onde todos tem seus tempos, afazeres diários, dificuldades, limitações e etc.
 
@@ -28,7 +37,7 @@ Pois, no trabalho não atuo diretamente com programação mais com infraestrutur
 
 Na minha opinião o projeto despertou minha curiosidade a respeito de spring boot, metodologias ágeis de desenvolvimento de software, testes e do git hub (o qual não tinha ouvido falar e muito menos acesso a essa plataforma de desenvolvimento colaborativo).
 
-Para o trabalho em grupo pude respeitar a limitação dos colegas e trabalhar para avançar em cima das minhas pessoais, acho que a distância geografica entre a equipe, atrapalhou um pouco, mas que pode ser contornado através do Hangout com as nossas reuniões semanais, permitindo expor a dificuldades de cada membro e divisão das tarefas, para que o projeto se tornasse rápido e eficiente conforme a evolução de cada membro.
+Para o trabalho em grupo pude respeitar a limitação dos colegas e trabalhar para avançar em cima das minhas pessoais, acho que a distância geográfica entre a equipe, atrapalhou um pouco, mas que pode ser contornado através do Hangout com as nossas reuniões semanais, permitindo expor a dificuldades de cada membro e divisão das tarefas, para que o projeto se tornasse rápido e eficiente conforme a evolução de cada membro.
 
 
 **Raimundo Fagner**
