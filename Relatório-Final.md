@@ -11,6 +11,6 @@
 
 ## [7. Visão de Uso](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Documentos-de-Casos-de-Uso)
 
-## 8. Revisão do Projeto
+## [8. Revisão do Projeto](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Revisao-do-Projeto)
 
 ## 9. Revisão Individual
