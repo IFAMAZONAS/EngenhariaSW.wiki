@@ -11,5 +11,6 @@
 <h4>TC 04- Campo(s) Vazio(s) </h4>
 <h4>TC 05- Campo(s) Nulo(s) </h4>
 <h4>TC 07- Campo(s) Tamanho Inválido </h4>
+<h4>TC 08 - Alterar Registro </h4> 
 
 Dados necessários: Número de serie, Titulo Nacional, Titulo Original, Elenco, País, Ano, Direção, Duração, Data aquisição, Gênero, Fornecedor, Tipo Mídia e Sinopse.
