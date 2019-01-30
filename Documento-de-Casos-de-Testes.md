@@ -3,4 +3,4 @@
 ## [3. Dependente](Cadastrar Dependente)
 ## [4. Fornecedores](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Fornecedores)
 ## [5. Usuários](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Usuarios)
-## [6. Filmes](Cadastrar Filmes)
+## [6. Filmes](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Filmes)
