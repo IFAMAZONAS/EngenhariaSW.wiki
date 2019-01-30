@@ -11,8 +11,5 @@
 <h4>TC 04- Campo(s) Vazio(s) </h4>
 <h4>TC 05- Campo(s) Nulo(s) </h4>
 <h4>TC 07- Campo(s) Tamanho Inválido </h4>
-<h4>TC 11- Pesquisar um nome que possui no banco de dados </h4>
-<h4>TC 12- Campo de pesquisa inválido </h4>
-<h4>TC 13- Nome pesquisado não consta no banco de dados </h4>
 
-Dados necessários: nome, login, senha e função.
+Dados necessários: Número de serie, Titulo Nacional, Titulo Original, Elenco, País, Ano, Direção, Duração, Data aquisição, Gênero, Fornecedor, Tipo Mídia e Sinopse.
