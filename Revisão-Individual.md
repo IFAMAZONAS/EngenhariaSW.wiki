@@ -6,7 +6,7 @@
 
 **Marcelo Rosas**
 
-**Marcos Rogério** 
+**Marcos Rogério** </p>
 Foi a primeira vez que participei de um projeto de desenvolvimento de sistema em equipe, e geograficamente distribuída, onde todos tem seus tempos, afazeres diários, dificuldades, limitações e etc.
 
 Aprendi que por maior que seja o nível de capacitação que temos, um novo projeto, (novo desafio), novas demandas de capacitações, temos que aprender e conhecer os recursos disponíveis, se organizar e utiliza-los dentro do espaço de tempo que temos, buscar o necessário para que seja aplicado e explorar ao máximo os recursos disponíveis, dentro das condições.
