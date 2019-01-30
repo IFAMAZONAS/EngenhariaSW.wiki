@@ -13,4 +13,4 @@
 
 ## [8. Revisão do Projeto](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Revisao-do-Projeto)
 
-## 9. Revisão Individual
+## [9. Revisão Individual](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Revis%C3%A3o-Individual)
