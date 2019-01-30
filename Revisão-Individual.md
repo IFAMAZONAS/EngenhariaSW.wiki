@@ -18,6 +18,8 @@ Estudei sobre os tipos de Testes, mas para implementa-los de forma automatizada 
 
 Tinha um pouco de experiencia em relação a relatórios e estrutura teórica, documentais de sistemas, então utilizei disto para fazer minhas contribuições para com o trabalho em grupo.
 
+Aprendi um pouco mais na prática das metodologias Scrum e XP, onde até então, só tinha conhecimento teórico sobre o assunto, estudei alguns artigos e utilizamos na nossa organização das atividades desenvolvidas.
+
 **Paulo Lins**
 
 **Raimundo Fagner**
