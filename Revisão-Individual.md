@@ -22,4 +22,10 @@ Aprendi um pouco mais na prática das metodologias Scrum e XP, onde até então,
 
 **Paulo Lins**
 
+Ao longo do Projeto de Engenharia de Software, pude ter acesso a novas tecnologias, faz quase 10 anos que não trabalho diretamente com desenvolvimento de projetos de Software, tive essa experiência na graduação e pós em que trabalhei com linguagens de programação e desenvolvimento colaborativo, bem com uso de metodologias ágeis.
+Pois, no trabalho não atuo diretamente com programação mais com infraestrutura e governança de TI, tornando a assimilação  de novos conceitos utilizados no projeto um pouco mais lento, contudo, durante o projeto aprendi muito sobre as metodologias ágeis e tipos de testes unitários e de aceitação, assim como documentar o projeto de Software.
+Na minha opinião o projeto despertou minha curiosidade a respeito de spring boot, metodologias ágeis de desenvolvimento de software, testes e do git hub (o qual não tinha ouvido falar e muito menos acesso a essa plataforma de desenvolvimento colaborativo.)
+Para o trabalho em grupo pude respeitar a limitação dos colegas e trabalhar para avançar em cima das minhas pessoais, acho que a distância geografica entre a equipe, atrapalhou um pouco, mas que pode ser contornado através do Hangout com as nossas reuniões semanais, permitindo expor a dificuldades de cada membro e divisão das tarefas, para que o projeto se tornasse rápido e eficiente conforme a evolução de cada membro.
+
+
 **Raimundo Fagner**
