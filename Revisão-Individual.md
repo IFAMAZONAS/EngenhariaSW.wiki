@@ -13,8 +13,10 @@ Aprendi que por maior que seja o nível de capacitação que temos, um novo proj
 
 Aprendi a respeitar mais as características e dificuldades dos colegas de trabalho, pois entendi que cada um tem o seu potencial, apenas precisamos conhecer e usa-lo a favor do proposito do grupo.
  
-Em relação a tecnologia em si, eu tinha uma pequena noção de Git, mas tive que busca bem mais sobre o assunto, não consegui estudar tudo que queria, mas o suficiente para desenvolver minhas atividades, com ele.
-Estudei sobre Testes Unitário, mas para implementa-los demandaria mas tempo, pois não atuo desenvolvendo sistemas, o que torna o tempo de aprendizagem mais lento, mas já tinha um pouco de experiencia em relação a relatórios e estrutura teórica, documentais de sistemas, então utilizei disto para fazer minhas contribuições para com o trabalho em grupo.
+Em relação a tecnologia, eu tinha uma pequena noção sobre Git, mas tive que busca bem mais sobre o assunto, não consegui estudar tudo que queria, mas o suficiente para desenvolver minhas atividades, com ele.
+Estudei sobre os tipos de Testes, mas para implementa-los de forma automatizada demandaria mas tempo para mim, pois não atuo desenvolvendo sistemas, o que torna o tempo de aprendizagem mais lento, dado que o tempo para entrega é pequeno, acabei contribuindo com os testes, manuais mesmo. 
+
+Tinha um pouco de experiencia em relação a relatórios e estrutura teórica, documentais de sistemas, então utilizei disto para fazer minhas contribuições para com o trabalho em grupo.
 
 **Paulo Lins**
 
