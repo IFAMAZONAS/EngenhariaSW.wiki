@@ -5,8 +5,22 @@ O projeto está divido em 4 Sprint de tempo regulares, sendo as 3 primeiras de 1
 [Planejamento](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Planejamento-do-1%C2%BA-Sprint)
 
 [Resultado](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/PostMortem-1%C2%AA-Sprint)
+
 ### Segunda Sprint
+[Planejamento](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Planejamento-2%C2%B0-Sprint)
+
+[Resultado](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Resultado-2%C2%AA-Sprint)
+
 ### Terceira Sprint
+[Planejamento](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Planejamento-3%C2%B0-Sprint)
+
+[Resultado](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Resultado-3%C2%AA-Sprint)
 ### Quarta Sprint
-As atividades a serem desenvolvidas  em cada Sprint foram divididas conforme a prioridade do documento de requisitos e a expertise do time. Essas atividades foram acompanhadas a através do sistema Kanban,disponível na plataforma do GitHuB utilizada para versionar e compartilhar a rastreabilidade do ciclo de vida do projeto. Essas Atividades(Issues) eram listadas e divididas em To do(para fazer), In progress(Em progresso) e Done(feito) com seus respectivos responsáveis, oferecendo ao time um melhor acompanhamento e interação dos problemas. 
+[Planejamento](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Resultado-3%C2%AA-Sprint)
+
+[Resultado](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Resultado-4%C2%AA-Sprint)
+
+As atividades a serem desenvolvidas  em cada Sprint foram divididas conforme a prioridade do documento de requisitos e a expertise do time. Essas atividades foram acompanhadas e monitoradas através do sistema Kanban, disponível na plataforma do GitHuB utilizada para versionar e compartilhar a rastreabilidade do ciclo de vida do projeto. Essas Atividades(Issues) eram listadas e divididas em To do(para fazer), In progress(Em progresso) e Done(feito) com seus respectivos responsáveis, oferecendo ao time um melhor controle e interação dos problemas. 
+Após algumas reuniões entre os membros do time do projeto foram escolhidas as metodologias ágeis SCRUM e XP, sendo o SCRUM para o planejamento, organização e gerenciamento e o XP para o desenvolvimento.
+
 
