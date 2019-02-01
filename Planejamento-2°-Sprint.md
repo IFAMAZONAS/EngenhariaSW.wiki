@@ -1,4 +1,4 @@
-## Duração do Sprint: 12 à 22/12/18
+## Duração do Sprint: 13 à 22/12/18
 
 ## 1. Planejamento
 O foco deste sprint é priorizar a implementação das funcionalidades priorizadas no documento de requisitos, pelo cliente Vinícus e com o conhecimento da equipe de desenvolvimento.
