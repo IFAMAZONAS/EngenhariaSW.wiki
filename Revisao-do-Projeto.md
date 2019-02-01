@@ -20,7 +20,8 @@ O projeto está divido em 4 Sprint de tempo regulares, sendo as 3 primeiras de 1
 
 [Resultado](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Resultado-4%C2%AA-Sprint)
 
-As atividades a serem desenvolvidas  em cada Sprint foram divididas conforme a prioridade do documento de requisitos e a expertise do time. Essas atividades foram acompanhadas e monitoradas através do sistema Kanban, disponível na plataforma do GitHuB utilizada para versionar e compartilhar a rastreabilidade do ciclo de vida do projeto. Essas Atividades(Issues) eram listadas e divididas em To do(para fazer), In progress(Em progresso) e Done(feito) com seus respectivos responsáveis, oferecendo ao time um melhor controle e interação dos problemas. 
+As atividades a serem desenvolvidas  em cada Sprint foram divididas conforme a prioridade do documento de requisitos e a expertise do time. Essas atividades foram acompanhadas e monitoradas através do sistema Kanban, disponível na plataforma do GitHuB utilizada para versionar e compartilhar a rastreabilidade do ciclo de vida do projeto. Essas Atividades(Issues) eram listadas e divididas em To do(para fazer), In progress(Em progresso) e Done(feito) com seus respectivos responsáveis, oferecendo ao time um melhor controle e interação dos problemas.
+
 Após algumas reuniões entre os membros do time do projeto foram escolhidas as metodologias ágeis SCRUM e XP, sendo o SCRUM para o planejamento, organização e gerenciamento e o XP para o desenvolvimento.
 
 
