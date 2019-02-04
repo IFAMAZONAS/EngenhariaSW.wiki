@@ -1,12 +1,12 @@
-Introdução
+## **Introdução**
 
 Este documento tem a pretensão de mostrar uma visão do produto a ser elaborado para a locadora Imperial a qual tem a necessidade de controlar suas tomadas de decisões referente aos negócios, para isso o cliente deseja ter um sistema que permita registrar as locações, devoluções, reservas de filmes, cadastro de clientes, cadastro de dependentes, fornecedores, filmes, além de consultas ao seu acervo.  Com isso, o  objetivo deste documento é descrever o problema e especificar de forma sucinta os requisitos que a solução deve dispor para  atender as necessidades da vídeo locadora.
 
-O Problema Identificado
+## **O Problema Identificado**
 
 A locadora imperial  não tem o gerenciamento do seu acervo, dos clientes, não sabe quantos títulos e quais tipos (DVD, Blu-Ray,  e outros) a locadora pode alugar, muito menos os valores do caixa do dia e mês. Diante disso as tomadas de decisões ficam comprometidas, como estipular uma promoção para o cliente que mais aluga, o aniversariante e muito menos permitir que os dependentes possam usufruir. Não sabe quais aluguéis foram feitos durante o dia, nem  quais tipos de mídias foram inseridas, estão com reservas, e para o cliente ter acesso ao acervo e realizar um reserva é necessário  ir até a locadora.
 
-Objetivos Organizacionais
+## **Objetivos Organizacionais**
 Os requisitos organizacionais devem satisfazer os objetivos da locadora e definir porque o sistema é necessário. Esses requisitos são:
 Facilitar o gerenciamento do acervo da locadora, bem como suas locações;
 Permitir que o cliente possa ter acesso às consultas de sua casa pela internet, e através da mesma reservar um filmes ou mais, de diferentes mídias;
@@ -14,23 +14,53 @@ As locações devem ser feitas pessoalmente, porém, as formas de pagamentos dev
 O usuário ao reservar um filme deve receber um e-mail referente a disponibilidade do mesmo para alocação, senão o filme retorna para o acervo para alocação dos demais clientes;
 Os lançamentos de filmes serão dados prazos diferentes ao do acervo, bem com os valores para locação também, possam ser atualizados;
 
-Escopo Negativo
+## **Escopo Negativo**
 
 Este projeto não contemplará a implantação ou desenvolvimento de contas a pagar referentes aos seus fornecedores, funcionários, impostos, tributos , etc.
 
-Especificação de Requisitos com User Stories e Critérios de Aceitação
-[US01] Como atendente, eu  quero registrar locações, de forma prática e objetiva.
-	[CA01] 
-Verifica se o  item está disponível. Caso o item não esteja disponível, o sistema será redirecionado para tela de busca novamente.
-No processo de locação deve ser informado para o cliente, os itens locados, data de  devolução prevista de cada item.
-O pagamento pode ser realizado no momento da locação.
-O acervo deve ser atualizado, para  controle da disponibilidade dos itens.
-[US02] Como atendente, eu  quero registrar devoluções, de forma prática e objetiva.
-	[CA02]
-Consultar as locações em aberto do cliente, pesquisando o cliente por nome, cpf ou e-mail.
-Verificar se há atraso na entrega, se houver, o sistema deve calcular a multa por dia de atraso.
-Verificar se a locação já está paga. Se já estiver paga,  o usuário apenas finaliza a locação,caso não haja multa.  
-Processar o pagamento e finalizar a operação.
+## **Especificação de Requisitos com User Stories e Critérios de Aceitação**
+
+<table>
+  <tr>
+    <th>User Stories/Critérios de Aceitação</th>       
+  </tr>
+  <tr>
+    <td>[US01] :Como atendente, eu  quero registrar locações, de forma prática e objetiva..</td>
+  </tr>
+  <tr>
+    <td>[CA01]
+    <ul>
+     <li>Verifica se o  item está disponível. Caso o item não esteja disponível, o sistema será redirecionado para tela de busca novamente.
+   </li>
+  <li>No processo de locação deve ser informado para o cliente, os itens locados, data de  devolução prevista de cada item. 
+  </li>
+  <li>O pagamento pode ser realizado no momento da locação.</li>
+   <li>O acervo deve ser atualizado, para  controle da disponibilidade dos itens.</li>
+  </ul>
+  </td>    
+  </tr>
+<tr>
+    <td>[US02] Como atendente, eu  quero registrar devoluções, de forma prática e objetiva.</td>
+  </tr>
+  <tr>
+    <td>[CA02]
+    <ul>
+     <li>Consultar as locações em aberto do cliente, pesquisando o cliente por nome, cpf ou e-mail.</li>
+  <li>Verificar se há atraso na entrega, se houver, o sistema deve calcular a multa por dia de atraso. 
+  </li>
+  <li>Verificar se a locação já está paga. Se já estiver paga,  o usuário apenas finaliza a locação,caso não haja multa.</li>
+   <li>Processar o pagamento e finalizar a operação.</li>
+  </ul>
+  </td>    
+  </tr>
+</table>
+
+
+	
+
+
+  
+
 [US03] Como atendente, eu  quero registrar pagamentos, de forma que eu tenha um controle efetivo.
 	[CA03]
 Cada locação do cliente, permite registrar a forma de pagamento (dinheiro, cheque, cartão de crédito)
@@ -78,7 +108,7 @@ Cada titular deverá ter um número de inscrição único com a seguintes inform
 Cada titular poderá ter até 3 dependentes, o dependente terá um número de inscrição único, contendo os seguintes dados: nome, e-mail, sexo e data de nascimento.
 Os históricos das locações serão obtidos através dos relatórios, onde será necessário informar o número de inscrição do titular.
 
-Requisitos Não-Funcionais
+## **Requisitos Não-Funcionais**
 
 [US11] Como Administrador, eu quero restringir o acesso às funcionalidades , de forma a controlar o acesso.
 [US12] Como Cliente, eu quero consultar  o acervo pela internet  , de forma a pesquisar os filmes a partir dos principais navegadores.
