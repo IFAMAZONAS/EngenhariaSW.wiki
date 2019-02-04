@@ -16,12 +16,14 @@ Obs:Estas atividades foram inseridas na 3ª Sprint.
 
 * Dificuldades no uso das ferramentas
 * Dificuldades no uso de tecnologias
+* Comunicação
 
 
 
 #### Pontos positivos
 
 * Amadurecimento do uso do GitHub
+* Trabalho em equipe
 
 
 
