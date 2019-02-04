@@ -22,7 +22,7 @@ Este projeto não contemplará a implantação ou desenvolvimento de contas a pa
 
 <table>
   <tr>
-    <th>User Stories/Critérios de Aceitação</th>       
+    <th>User Stories[US]/Critérios de Aceitação[CA]</th>       
   </tr>
   <tr>
     <td>[US01] :Como atendente, eu  quero registrar locações, de forma prática e objetiva..</td>
@@ -154,21 +154,42 @@ Este projeto não contemplará a implantação ou desenvolvimento de contas a pa
 </tr>
 </table>
 
-
-
-
-
 ## **Requisitos Não-Funcionais**
+<table>
+<tr>
+    <td>[US11] Como Administrador, eu quero restringir o acesso às funcionalidades , de forma a controlar o acesso.</td>    
+</tr>
+<tr>
+    <td>[US12] Como Cliente, eu quero consultar  o acervo pela internet  , de forma a pesquisar os filmes a partir dos principais navegadores.</td>    
+</tr>
+<tr>
+    <td>[US13] Como Administrador, eu quero que os itens sejam identificados por um código de barras, de forma que os mesmos sejam lidos por dispositivos de leitores de código de barras.</td>    
+</tr>
+<tr>
+    <td>[US14] Como Administrador, eu quero  que o tempo para a realização das funções de atendimento ao cliente seja inferior a 5 segundos , a partir da correta entrada de dados, de forma a termos como métrica de desempenho.</td>    
+</tr>
+<tr>
+    <td>[US15] Como Administrador, eu quero  que o sistema esteja integrado ao sistema de operadoras de cartão de crédito , de forma a enviar e receber informações para pagamentos com cartão de crédito.</td>    
+</tr>
+<tr>
+    <td>[US16] Como Administrador, eu quero que a comunicação de disponibilidade de uma reserva deverá ser feita automaticamente por e-mail, de forma a informar ao cliente que o item(filme) está disponível.
+</td>  
+<tr>
+    <td>[US17] Como Product Owner , eu quero que a persistência das informações  sejam implementadas em um SGBDR livre(Postgree ou MySQL), de forma que no futuro seja possível utilizar outros SGBDRs ou até mesmo outra tecnologia de bancos de dados. 
+</td>  
+</tr>
+<tr>
+    <td>[US18] Como Product Owner , eu quero que o sistema seja fácil de usar, evitando a digitação desnecessária , de forma a dar agilidade ao processo. 
+</td>  
+</tr>
+<tr>
+    <td>[US19] Como Product Owner , eu quero que o sistema seja fácil de manter, de modo a acomodar novas funcionalidades ou até mesmo adaptação para outras vídeo locadoras.
+</td>  
+</tr>
+</table>
+  
 
-[US11] Como Administrador, eu quero restringir o acesso às funcionalidades , de forma a controlar o acesso.
-[US12] Como Cliente, eu quero consultar  o acervo pela internet  , de forma a pesquisar os filmes a partir dos principais navegadores.
-[US13] Como Administrador, eu quero que os itens sejam identificados por um código de barras, de forma que os mesmos sejam lidos por dispositivos de leitores de código de barras.
-[US14] Como Administrador, eu quero  que o tempo para a realização das funções de atendimento ao cliente seja inferior a 5 segundos , a partir da correta entrada de dados, de forma a termos como métrica de desempenho.
-[US15] Como Administrador, eu quero  que o sistema esteja integrado ao sistema de operadoras de cartão de crédito , de forma a enviar e receber informações para pagamentos com cartão de crédito.
-[US16] Como Administrador, eu quero que a comunicação de disponibilidade de uma reserva deverá ser feita automaticamente por e-mail, de forma a informar ao cliente que o item(filme) está disponível.
-[US17] Como Product Owner , eu quero que a persistência das informações  sejam implementadas em um SGBDR livre(Postgree ou MySQL), de forma que no futuro seja possível utilizar outros SGBDRs ou até mesmo outra tecnologia de bancos de dados.   
-[US18] Como Product Owner , eu quero que o sistema seja fácil de usar, evitando a digitação desnecessária , de forma a dar agilidade ao processo.
-[US19] Como Product Owner , eu quero que o sistema seja fácil de manter, de modo a acomodar novas funcionalidades ou até mesmo adaptação para outras vídeo locadoras.  
+ 
 
 
 
