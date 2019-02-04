@@ -53,46 +53,73 @@ Este projeto não contemplará a implantação ou desenvolvimento de contas a pa
   </ul>
   </td>    
   </tr>
-</table>
 
-
-	
-
-
-  
-
-[US03] Como atendente, eu  quero registrar pagamentos, de forma que eu tenha um controle efetivo.
-	[CA03]
-Cada locação do cliente, permite registrar a forma de pagamento (dinheiro, cheque, cartão de crédito)
-Permitir o pagamento no momento da locação ou posteriormente;
-Caso o cliente esteja com pagamento pendente de outra locação, não permitir um novo registro;
-Registrar o pagamento do cliente, com o valor total;
-[US04]  Como cliente, eu quero reservar filmes, para garantir a locação.
-	[CA04]
-Consultar pela internet o filme para alocação e reservar
-O registro da reserva deve ser enviado pelo email do cliente;
-Quando o filme estiver disponível o cliente deve receber outro email, informando da disponibilidade;
-O cliente irá até a locadora para alugar o filme;
-Alocação será realizada conforme  [US01]
-[US05]  Como cliente, eu quero poder cancelar  reservas, para liberar os itens reservados.
-	[CA05]
-Para realizar o cancelamento é necessário que o usuário esteja logado no sistema com login e senha.
-É Necessário informar o  código da reserva ou listar todas as reservas feitas pelo o usuário.
-Se não for encontrado nenhuma reserva com o código informado na pesquisa, será exibido uma mensagem “Reserva não Encontrada”
-Na exibição das reservas o usuário selecionará a reserva que deseja cancelar ao final da operação, será mostrado a mensagem”Reserva Cancelada com Sucesso”.
-
-
-[US06] Como Product Owner, eu quero que o sistema cancele reservas automaticamente, para que  os filmes não fiquem com status indisponíveis.
-	[CA06]
-O sistema irá cancelar o item de forma automática após término do prazo de 24 hs
-O cliente será informado por e-mail que a reserva foi cancelada devido o prazo ter expirado.
-[US07] Como Product Owner, eu quero controlar o acervo da locadora, de forma automatizada.
-	[CA07]
-Os itens serão identificados com códigos de barras, e ao serem lidos com os leitores de código de barras serão mostrados as seguintes  informações:
-Data de Aquisição.
-Número de Série.
-Tipo de Mídia.
-Quantidade.
+<tr>
+    <td>[US03] Como atendente, eu  quero registrar pagamentos, de forma que eu tenha um controle efetivo.</td>
+  </tr>
+  <tr>
+    <td>[CA03]
+    <ul>
+     <li>Cada locação do cliente, permite registrar a forma de pagamento (dinheiro, cheque, cartão de crédito)</li>
+     <li>Permitir o pagamento no momento da locação ou posteriormente;</li>
+     <li>Caso o cliente esteja com pagamento pendente de outra locação, não permitir um novo registro;</li>
+     <li>Registrar o pagamento do cliente, com o valor total;</li>   
+  </ul>
+  </td>    
+</tr>
+<tr>
+    <td>[US04]  Como cliente, eu quero reservar filmes, para garantir a locação.</td>
+  </tr>
+  <tr>
+    <td>[CA04]
+    <ul>
+     <li>Consultar pela internet o filme para alocação e reservar;</li>
+     <li>O registro da reserva deve ser enviado pelo email do cliente;</li>
+     <li>Quando o filme estiver disponível o cliente deve receber outro email, informando da disponibilidade;</li>
+     <li>O cliente irá até a locadora para alugar o filme;</li>   
+     <li>Alocação será realizada conforme  [US01].</li>   
+  </ul>
+  </td>    
+</tr>
+<tr>
+    <td>[US05]  Como cliente, eu quero poder cancelar  reservas, para liberar os itens reservados.</td>
+  </tr>
+  <tr>
+    <td>[CA05]
+    <ul>
+     <li>Para realizar o cancelamento é necessário que o usuário esteja logado no sistema com login e senha;</li>
+     <li>É Necessário informar o  código da reserva ou listar todas as reservas feitas pelo o usuário;</li>
+     <li>Se não for encontrado nenhuma reserva com o código informado na pesquisa, será exibido uma mensagem “Reserva não Encontrada”;</li>
+     <li>Na exibição das reservas o usuário selecionará a reserva que deseja cancelar ao final da operação, será mostrado a mensagem”Reserva Cancelada com Sucesso”;</li>        
+  </ul>
+  </td>    
+</tr>
+<tr>
+    <td>[US06] Como Product Owner, eu quero que o sistema cancele reservas automaticamente, para que  os filmes não fiquem com status indisponíveis.</td>
+  </tr>
+  <tr>
+    <td>[CA06]
+    <ul>
+     <li>O sistema irá cancelar o item de forma automática após término do prazo de 24 hs;</li>
+     <li>O cliente será informado por e-mail que a reserva foi cancelada devido o prazo ter expirado;</li>            
+  </ul>
+  </td>    
+</tr>
+<tr>
+    <td>[US07] Como Product Owner, eu quero controlar o acervo da locadora, de forma automatizada.</td>
+  </tr>
+  <tr>
+    <td>[CA07]
+    <ul>
+     <li>Os itens serão identificados com códigos de barras, e ao serem lidos com os leitores de código de barras serão mostrados as seguintes  informações;</li>
+     <li>Data de Aquisição;</li>            
+     <li>Número de Série;</li>
+     <li>Tipo de Mídia;</li>     
+     <li>Quantidade.</li>
+  </ul>
+  </td>    
+</tr>
+</table>	
 
 [US08] Como Administrador, eu quero gerenciar os fornecedores de filmes, para facilitar as futuras aquisições de filmes. 
 	[CA08]
