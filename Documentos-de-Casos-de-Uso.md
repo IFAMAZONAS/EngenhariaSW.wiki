@@ -2,3 +2,5 @@ O sistema de informação para a vídeo locadora Imperial tem como objetivo a ge
 
 ## Diagrama de Casos de Uso
 ![Diagrama](https://github.com/IFAMAZONAS/EngenhariaSW/blob/master/Projeto%20Video%20Locadora/Imagens/Diagrama%20de%20Casos%20de%20Uso.jpg)
+
+<p align=center><a href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Caracter%C3%ADsticas-da-aplicacao"> <<== Características da Aplicação | <a href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Revisao-do-Projeto">  Revisão do Projeto ==>>  </center>
