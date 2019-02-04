@@ -24,4 +24,6 @@ As atividades a serem desenvolvidas  em cada Sprint foram divididas conforme a p
 
 Após algumas reuniões entre os membros do time do projeto foram escolhidas as metodologias ágeis SCRUM e XP, sendo o SCRUM para o planejamento, organização e gerenciamento e o XP para o desenvolvimento.
 
+<p align=center><a href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Documentos-de-Casos-de-Uso"> <<== Visão de Uso | <a href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Revis%C3%A3o-Individual">  Revisão Individual ==>>  </center>
+
 
