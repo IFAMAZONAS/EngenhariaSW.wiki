@@ -6,3 +6,89 @@ O Problema Identificado
 
 A locadora imperial  não tem o gerenciamento do seu acervo, dos clientes, não sabe quantos títulos e quais tipos (DVD, Blu-Ray,  e outros) a locadora pode alugar, muito menos os valores do caixa do dia e mês. Diante disso as tomadas de decisões ficam comprometidas, como estipular uma promoção para o cliente que mais aluga, o aniversariante e muito menos permitir que os dependentes possam usufruir. Não sabe quais aluguéis foram feitos durante o dia, nem  quais tipos de mídias foram inseridas, estão com reservas, e para o cliente ter acesso ao acervo e realizar um reserva é necessário  ir até a locadora.
 
+Objetivos Organizacionais
+Os requisitos organizacionais devem satisfazer os objetivos da locadora e definir porque o sistema é necessário. Esses requisitos são:
+Facilitar o gerenciamento do acervo da locadora, bem como suas locações;
+Permitir que o cliente possa ter acesso às consultas de sua casa pela internet, e através da mesma reservar um filmes ou mais, de diferentes mídias;
+As locações devem ser feitas pessoalmente, porém, as formas de pagamentos devem ser facilitadas, além do pagamento em dinheiro, permitir por cartão de crédito, débito e cheque;
+O usuário ao reservar um filme deve receber um e-mail referente a disponibilidade do mesmo para alocação, senão o filme retorna para o acervo para alocação dos demais clientes;
+Os lançamentos de filmes serão dados prazos diferentes ao do acervo, bem com os valores para locação também, possam ser atualizados;
+
+Escopo Negativo
+
+Este projeto não contemplará a implantação ou desenvolvimento de contas a pagar referentes aos seus fornecedores, funcionários, impostos, tributos , etc.
+
+Especificação de Requisitos com User Stories e Critérios de Aceitação
+[US01] Como atendente, eu  quero registrar locações, de forma prática e objetiva.
+	[CA01] 
+Verifica se o  item está disponível. Caso o item não esteja disponível, o sistema será redirecionado para tela de busca novamente.
+No processo de locação deve ser informado para o cliente, os itens locados, data de  devolução prevista de cada item.
+O pagamento pode ser realizado no momento da locação.
+O acervo deve ser atualizado, para  controle da disponibilidade dos itens.
+[US02] Como atendente, eu  quero registrar devoluções, de forma prática e objetiva.
+	[CA02]
+Consultar as locações em aberto do cliente, pesquisando o cliente por nome, cpf ou e-mail.
+Verificar se há atraso na entrega, se houver, o sistema deve calcular a multa por dia de atraso.
+Verificar se a locação já está paga. Se já estiver paga,  o usuário apenas finaliza a locação,caso não haja multa.  
+Processar o pagamento e finalizar a operação.
+[US03] Como atendente, eu  quero registrar pagamentos, de forma que eu tenha um controle efetivo.
+	[CA03]
+Cada locação do cliente, permite registrar a forma de pagamento (dinheiro, cheque, cartão de crédito)
+Permitir o pagamento no momento da locação ou posteriormente;
+Caso o cliente esteja com pagamento pendente de outra locação, não permitir um novo registro;
+Registrar o pagamento do cliente, com o valor total;
+[US04]  Como cliente, eu quero reservar filmes, para garantir a locação.
+	[CA04]
+Consultar pela internet o filme para alocação e reservar
+O registro da reserva deve ser enviado pelo email do cliente;
+Quando o filme estiver disponível o cliente deve receber outro email, informando da disponibilidade;
+O cliente irá até a locadora para alugar o filme;
+Alocação será realizada conforme  [US01]
+[US05]  Como cliente, eu quero poder cancelar  reservas, para liberar os itens reservados.
+	[CA05]
+Para realizar o cancelamento é necessário que o usuário esteja logado no sistema com login e senha.
+É Necessário informar o  código da reserva ou listar todas as reservas feitas pelo o usuário.
+Se não for encontrado nenhuma reserva com o código informado na pesquisa, será exibido uma mensagem “Reserva não Encontrada”
+Na exibição das reservas o usuário selecionará a reserva que deseja cancelar ao final da operação, será mostrado a mensagem”Reserva Cancelada com Sucesso”.
+
+
+[US06] Como Product Owner, eu quero que o sistema cancele reservas automaticamente, para que  os filmes não fiquem com status indisponíveis.
+	[CA06]
+O sistema irá cancelar o item de forma automática após término do prazo de 24 hs
+O cliente será informado por e-mail que a reserva foi cancelada devido o prazo ter expirado.
+[US07] Como Product Owner, eu quero controlar o acervo da locadora, de forma automatizada.
+	[CA07]
+Os itens serão identificados com códigos de barras, e ao serem lidos com os leitores de código de barras serão mostrados as seguintes  informações:
+Data de Aquisição.
+Número de Série.
+Tipo de Mídia.
+Quantidade.
+
+[US08] Como Administrador, eu quero gerenciar os fornecedores de filmes, para facilitar as futuras aquisições de filmes. 
+	[CA08]
+Cada fornecedor no sistema terá as seguintes informações: razão social, CNPJ, endereço, telefone e pessoa de contato.
+[US09] Como cliente, eu quero consultar o acervo de filmes, de forma a saber quais itens estão disponíveis para locação.
+	[CA09]
+O cliente poderá consultar o acervo de filmes pela internet usando um navegador, utilizando os seguintes dados: Título(ou parte dele) original ou português, gênero, tipo de mídia disponível, ator, diretor, nacionalidade, lançamentos, combinações dessas informações.
+Se não for encontrado nenhum filme com os dados informados  na consulta, será exibido uma mensagem “Filme não Encontrado”.
+
+[US10] Como Administrador, eu quero gerenciar os clientes da locadora abrangendo titulares e dependentes,  de forma a obter o histórico de locações.
+	[CA10]
+Cada titular deverá ter um número de inscrição único com a seguintes informações: nome, e-mail, endereço, telefone residencial, local onde trabalha,  telefone comercial, telefone celular, sexo, CPF e data de nascimento.
+Cada titular poderá ter até 3 dependentes, o dependente terá um número de inscrição único, contendo os seguintes dados: nome, e-mail, sexo e data de nascimento.
+Os históricos das locações serão obtidos através dos relatórios, onde será necessário informar o número de inscrição do titular.
+
+Requisitos Não-Funcionais
+
+[US11] Como Administrador, eu quero restringir o acesso às funcionalidades , de forma a controlar o acesso.
+[US12] Como Cliente, eu quero consultar  o acervo pela internet  , de forma a pesquisar os filmes a partir dos principais navegadores.
+[US13] Como Administrador, eu quero que os itens sejam identificados por um código de barras, de forma que os mesmos sejam lidos por dispositivos de leitores de código de barras.
+[US14] Como Administrador, eu quero  que o tempo para a realização das funções de atendimento ao cliente seja inferior a 5 segundos , a partir da correta entrada de dados, de forma a termos como métrica de desempenho.
+[US15] Como Administrador, eu quero  que o sistema esteja integrado ao sistema de operadoras de cartão de crédito , de forma a enviar e receber informações para pagamentos com cartão de crédito.
+[US16] Como Administrador, eu quero que a comunicação de disponibilidade de uma reserva deverá ser feita automaticamente por e-mail, de forma a informar ao cliente que o item(filme) está disponível.
+[US17] Como Product Owner , eu quero que a persistência das informações  sejam implementadas em um SGBDR livre(Postgree ou MySQL), de forma que no futuro seja possível utilizar outros SGBDRs ou até mesmo outra tecnologia de bancos de dados.   
+[US18] Como Product Owner , eu quero que o sistema seja fácil de usar, evitando a digitação desnecessária , de forma a dar agilidade ao processo.
+[US19] Como Product Owner , eu quero que o sistema seja fácil de manter, de modo a acomodar novas funcionalidades ou até mesmo adaptação para outras vídeo locadoras.  
+
+
+
