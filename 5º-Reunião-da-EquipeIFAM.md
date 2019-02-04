@@ -39,7 +39,7 @@ Definição do início, tempo de duração e planejamento dos sprints.
 * Implantação da release do 3° Sprint no servidor Heroku - [ ifamfagner ]
 * Postmortem[paulolins-ufpe , marcelorosasalves e mrogerio18] 
 
-### 4º sprint : 03/01/19 a 13/01/19
+### 4º sprint : 21/01/19 a 09/02/19
 
 * Consultas ao Acervo - [ifamfagner e gabrielclavilasoares]
 * Validação das regras de negócio –[ifamfagner e gabrielclavilasoares]
