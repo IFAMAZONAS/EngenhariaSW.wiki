@@ -119,21 +119,44 @@ Este projeto não contemplará a implantação ou desenvolvimento de contas a pa
   </ul>
   </td>    
 </tr>
-</table>	
+<tr>
+    <td>[US08] Como Administrador, eu quero gerenciar os fornecedores de filmes, para facilitar as futuras aquisições de filmes.</td>
+  </tr>
+  <tr>
+    <td>[CA08]
+    <ul>
+     <li>Cada fornecedor no sistema terá as seguintes informações: razão social, CNPJ, endereço, telefone e pessoa de contato.</li>     
+  </ul>
+  </td>    
+</tr>
+<tr>
+    <td>[US09] Como cliente, eu quero consultar o acervo de filmes, de forma a saber quais itens estão disponíveis para locação.</td>
+  </tr>
+  <tr>
+    <td>[CA09]
+    <ul>
+     <li>O cliente poderá consultar o acervo de filmes pela internet usando um navegador, utilizando os seguintes dados: Título(ou parte dele) original ou português, gênero, tipo de mídia disponível, ator, diretor, nacionalidade, lançamentos, combinações dessas informações.</li>
+<li>Se não for encontrado nenhum filme com os dados informados  na consulta, será exibido uma mensagem “Filme não Encontrado”.</li>
+  </ul>
+  </td>    
+</tr>
+<tr>
+    <td>[US10] Como Administrador, eu quero gerenciar os clientes da locadora abrangendo titulares e dependentes,  de forma a obter o histórico de locações.</td>
+  </tr>
+  <tr>
+    <td>[CA10]
+    <ul>
+     <li>Cada titular deverá ter um número de inscrição único com a seguintes informações: nome, e-mail, endereço, telefone residencial, local onde trabalha,  telefone comercial, telefone celular, sexo, CPF e data de nascimento.</li>
+<li>Cada titular poderá ter até 3 dependentes, o dependente terá um número de inscrição único, contendo os seguintes dados: nome, e-mail, sexo e data de nascimento.</li>
+<li>Os históricos das locações serão obtidos através dos relatórios, onde será necessário informar o número de inscrição do titular.</li>
+  </ul>
+  </td>    
+</tr>
+</table>
 
-[US08] Como Administrador, eu quero gerenciar os fornecedores de filmes, para facilitar as futuras aquisições de filmes. 
-	[CA08]
-Cada fornecedor no sistema terá as seguintes informações: razão social, CNPJ, endereço, telefone e pessoa de contato.
-[US09] Como cliente, eu quero consultar o acervo de filmes, de forma a saber quais itens estão disponíveis para locação.
-	[CA09]
-O cliente poderá consultar o acervo de filmes pela internet usando um navegador, utilizando os seguintes dados: Título(ou parte dele) original ou português, gênero, tipo de mídia disponível, ator, diretor, nacionalidade, lançamentos, combinações dessas informações.
-Se não for encontrado nenhum filme com os dados informados  na consulta, será exibido uma mensagem “Filme não Encontrado”.
 
-[US10] Como Administrador, eu quero gerenciar os clientes da locadora abrangendo titulares e dependentes,  de forma a obter o histórico de locações.
-	[CA10]
-Cada titular deverá ter um número de inscrição único com a seguintes informações: nome, e-mail, endereço, telefone residencial, local onde trabalha,  telefone comercial, telefone celular, sexo, CPF e data de nascimento.
-Cada titular poderá ter até 3 dependentes, o dependente terá um número de inscrição único, contendo os seguintes dados: nome, e-mail, sexo e data de nascimento.
-Os históricos das locações serão obtidos através dos relatórios, onde será necessário informar o número de inscrição do titular.
+
+
 
 ## **Requisitos Não-Funcionais**
 
