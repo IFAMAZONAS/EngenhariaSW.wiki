@@ -188,7 +188,7 @@ Este projeto não contemplará a implantação ou desenvolvimento de contas a pa
 </tr>
 </table>
   
-
+<p align=center><a href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Caracter%C3%ADsticas-da-aplicacao"> <<== Características da Aplicação | <a href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Documentos-de-Casos-de-Uso">  Casos de Uso ==>>  </center>
  
 
 
