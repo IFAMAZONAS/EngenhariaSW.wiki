@@ -77,7 +77,19 @@ Link: https://github.com/IFAMAZONAS/EngenhariaSW
 
 Para realizar as reuniões on-line utilizamos tanto um grupo que foi criado no Whatzapp quanto o Hangouts.
 
+## Testes Unitários (Test Driven Development -TDD)
+<br>
+Com os testes unitários a equipe procura aferir as funcionalidades do projeto, como definimos usar orientação objetos consideramos métodos,classes ou módulos, a fim de garantir a corretude do código.
+Para isso em nosso projeto adotaremos as ferramentas abaixo:
+    <br><br>
+   -Junit: Framework open-source criado para automatização de testes na linguagem Java.
+   <br>
+   -Selenium:Ferramenta para reprodução de testes com estrutura para aplicativos web.
 
+## Testes de Aceitação (Behavior Driven Development-BDD): 
+Teste feito para aferir se os requisitos estão sendo atendidos de acordo com a especificação nos requisitos.
+   <br>
+   -Cumcumber: Uma ferramenta de Software que executa teste automatizados de aceitação baseado na técnica do BDD que dizer os scripts são escritos baseados em Cenários e comportamentos esperados da aplicação.
 
 <p align=center><a href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Relatorio-Final----Requisitos-de-usuarios"> <<== Requisitos de Usuários | <a href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Caracter%C3%ADsticas-da-aplicacao">  Características da Aplicação ==>> </center>
 
