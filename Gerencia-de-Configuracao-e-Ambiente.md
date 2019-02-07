@@ -84,8 +84,7 @@ Para isso em nosso projeto adotaremos as ferramentas abaixo:
     <br><br>
    -Junit: Framework open-source criado para automatização de testes na linguagem Java.
    <br>
-   -Selenium:Ferramenta para reprodução de testes com estrutura para aplicativos web.
-
+   
 ## Testes de Aceitação (Behavior Driven Development-BDD): 
 Teste feito para aferir se os requisitos estão sendo atendidos de acordo com a especificação nos requisitos.
    <br>
