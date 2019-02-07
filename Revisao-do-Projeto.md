@@ -1,6 +1,6 @@
 **Revisão do Projeto**: Descrição do processo de desenvolvimento, principais problemas e tomadas de decisão em relação ao projeto. Atribuição das atividades e técnicas de gerenciamento, monitoramento e controle.
 
-O projeto está divido em 4 Sprint de tempo regulares, sendo as 3 primeiras de 10 dias e a última de 20 dias, informamos que mês de janeiro tivemos a necessidade de interromper as atividades devido as aulas presencias e as 2 avaliações da disciplina de IA.
+O projeto está divido em 4 Sprint de tempo regulares, sendo as 3 primeiras de 10 dias e a última de 20 dias, informamos que no mês de janeiro tivemos a necessidade de interromper as atividades devido as aulas presencias e as 2 avaliações da disciplina de IA.
 ### Primeira Sprint
 [Planejamento](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Planejamento-do-1%C2%BA-Sprint)
 
