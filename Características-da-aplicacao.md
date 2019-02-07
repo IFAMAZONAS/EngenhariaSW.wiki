@@ -9,4 +9,4 @@ A aplicação tem um alto nível de disponibilidade, pois foi desenvolvida para 
 É uma aplicação orgânica, ou seja, é possível evoluir de forma gradual e constante, é altamente componetizada, cada componente pode ser atualizado de forma contínua, sem afetar os demais componentes.
 
 
-<p align=center><a href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Caracter%C3%ADsticas-da-aplicacao"> <<== Características da Aplicação | <a href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Documentos-de-Casos-de-Uso">  Casos de Uso ==>>  </center>
+<p align=center><a href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Gerencia-de-Configuracao-e-Ambiente"> <<== Gerência de Configuração de Ambiente | <a href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Vis%C3%A3o-de-An%C3%A1lise-e-Projeto">  Visão de Análise e Projeto ==>>  </center>
