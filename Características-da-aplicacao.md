@@ -1,4 +1,4 @@
-## Características da aplicação
+## Aspectos da aplicação
 
 A aplicação tem um alto nível de disponibilidade, pois foi desenvolvida para que possa ser acessada em qualquer navegador ou dispositivo, como um desktop, tablet ou smartphone, e tanto na interface de mouse quanto de touch, atendendo assim ao requisito não funcional [RNF02], solicitado pelo cliente.
 
