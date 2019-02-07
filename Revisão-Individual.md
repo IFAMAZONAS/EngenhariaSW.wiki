@@ -1,6 +1,9 @@
 **Revisão Individual**: Lições aprendidas do ponto de vista individual dos membros do time em relação a execução do projeto em si.
 
-**Gabriel Clavila**
+<h1>Gabriel Clavila</h1>
+
+***
+
 
 Durante o desenvolvimento deste projeto, tive dificuldades mesmo eu já tendo experiência no desenvolvimento de software utilizando metodologia ágil Scrum, ao ter que me adaptar a novas tecnologias e principalmente ao ritmo de trabalho de uma nova equipe, o que gerou impacto principalmente no tempo utilizado para o projeto.
 
@@ -10,9 +13,14 @@ Diante dessas dificuldades as lições aprendidas foram que ao realizar o planej
 
 Contudo este projeto trouxe bastante conhecimento em relação ao ciclo de vida de um software, principalmente relacionado ao planejamento para que ao final do ciclo possa ser gerado um software com o custo e tempo dentro do que foi planejado e com uma qualidade satisfatória para o cliente.
 
-**Leonardo Damim**
+<h1>Leonardo Damim</h1>
 
-**Marcelo Rosas**
+***
+Texto
+
+<h1>Marcelo Rosas</h1>
+
+***
 
 Esta está sendo minha 1ª experiência de trabalho em um projeto de desenvolvimento de um sistema, tratando dos diversos aspectos que envolvem  o ciclo de vida de um software, onde estou tendo a oportunidade de aprender e conhecer as fases que compreendem o ciclo.
 
@@ -23,7 +31,9 @@ Na minha opinião um das maiores dificuldades é a distância geográfica do tim
 O aprendizado sobre o ciclo de vida do software foi muito rica, mesmo não conseguindo dominar todas as tecnologias e ferramentas tive a oportunidade de ter uma visão geral e desenvolver na prática  os aspectos da Engenharia de Software, documentação, implantação, planejamento, etc, necessários no desenvolvimento. Assim também a troca de conhecimentos e experiências com os membros do time, respeitando as limitações de cada um.   
     
 
-**Marcos Rogério** </p>
+<h1>Marcos Rogério</h1>
+
+***
 Foi a primeira vez que participei de um projeto de desenvolvimento de sistema em equipe, e geograficamente distribuída, onde todos tem seus tempos, afazeres diários, dificuldades, limitações e etc.
 
 Aprendi que por maior que seja o nível de capacitação que temos, um novo projeto, (novo desafio), novas demandas de capacitações, temos que aprender e conhecer os recursos disponíveis, se organizar e utiliza-los dentro do espaço de tempo que temos, buscar o necessário para que seja aplicado e explorar ao máximo os recursos disponíveis, dentro das condições.
@@ -37,7 +47,9 @@ Tinha um pouco de experiencia em relação a relatórios e estrutura teórica, d
 
 Aprendi um pouco mais na prática das metodologias Scrum e XP, onde até então, só tinha conhecimento teórico sobre o assunto, estudei alguns artigos e utilizamos na nossa organização das atividades desenvolvidas.
 
-**Paulo Lins**
+<h1>Paulo Lins</h1>
+
+***
 
 Ao longo do Projeto de Engenharia de Software, pude ter acesso a novas tecnologias, faz quase 10 anos que não trabalho diretamente com desenvolvimento de projetos de Software, tive essa experiência na graduação e pós em que trabalhei com linguagens de programação e desenvolvimento colaborativo, bem com uso de metodologias ágeis.
 
@@ -48,7 +60,10 @@ Na minha opinião o projeto despertou minha curiosidade a respeito de spring boo
 Para o trabalho em grupo pude respeitar a limitação dos colegas e trabalhar para avançar em cima das minhas pessoais, acho que a distância geográfica entre a equipe, atrapalhou um pouco, mas que pode ser contornado através do Hangout com as nossas reuniões semanais, permitindo expor a dificuldades de cada membro e divisão das tarefas, para que o projeto se tornasse rápido e eficiente conforme a evolução de cada membro.
 
 
-**Raimundo Fagner**
+<h1>Raimundo Fagner</h1>
 
+***
+
+Texto
 
 <p align=center><a href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Revisao-do-Projeto"> <<== Revisão do Projeto | <a href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Relat%C3%B3rio-Final">  Sumário ==>>  </center>
