@@ -34,10 +34,9 @@ Com os testes unitários a equipe procura aferir as funcionalidades do projeto, 
 Para isso em nosso projeto adotaremos as ferramentas abaixo:
     <br><br>
    -Junit: Framework open-source criado para automatização de testes na linguagem Java.
-   <br>
-   -Selenium:Ferramenta para reprodução de testes com estrutura para aplicativos web.
+   <br>   
 
 ## Testes de Aceitação (Behavior Driven Development-BDD): 
 Teste feito para aferir se os requisitos estão sendo atendidos de acordo com a especificação nos requisitos.
    <br>
-   -Cumcumber: Uma ferramenta de Software que executa teste automatizados de aceitação baseado na técnica do BDD que dizer os scripts são escritos baseados em Cenários e comportamentos esperados da aplicação.
+   -Cucumber: Uma ferramenta de Software que executa teste automatizados de aceitação baseado na técnica do BDD que dizer os scripts são escritos baseados em Cenários e comportamentos esperados da aplicação.
