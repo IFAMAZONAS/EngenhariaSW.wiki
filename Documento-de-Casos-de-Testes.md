@@ -1,4 +1,4 @@
-## [1. Casos de Teste](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Casos-de-Teste--Cadastro-de-Clientes#CRUDCLIENTES)
+## [1. Casos de Teste Comuns](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Casos-de-Teste--Comuns)
 ## [2. Clientes](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Casos-de-Teste---Cadastro-de-Clientes#CRUDCLIENTES)
 ## [3. Dependente](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Dependente)
 ## [4. Fornecedores](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Fornecedores)
