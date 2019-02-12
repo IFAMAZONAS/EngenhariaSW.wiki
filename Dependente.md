@@ -1,7 +1,8 @@
 <ol>
-<a  href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Casos-de-Teste--Cadastro-de-Clientes#CRUDCLIENTES"> <li>  Casos de Testes </li> </a>
-<a  href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Dependente#CRUDDEPENDENTE"> <li>  Cadastro de Dependentes </li> </a>
+<a  href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Casos-de-Teste--Comuns"> <li>  Casos de Testes Comuns</li> </a><a  href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Dependente#CRUDDEPENDENTE"> <li>  Cadastro de Dependentes </li> </a>
+<a  href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Documento-de-Casos-de-Testes"> <li>  Documento de Casos de Testes </li> </a>
 </ol>
+
 
 <h2><a name ="CRUDDEPENDENTE"> 2 . Testes Referentes aos Cadastros dos Dependentes</a></h2>
 
