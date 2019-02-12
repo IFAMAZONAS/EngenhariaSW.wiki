@@ -1,9 +1,6 @@
 <ol>
-<a  href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Casos-de-Teste--Cadastro-de-Clientes#CRUDCLIENTES"> <li>  Casos de Testes </li> </a>
+<a  href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Casos-de-Teste--Comuns"> <li>  Casos de Testes Comuns</li> </a>
 <a  href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Casos-de-Teste---Cadastro-de-Clientes#CRUDCLIENTES"> <li>  Cadastro de Clientes </li> </a>
-<a  href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Casos-de-Teste---Alterar-Clientes#CRUDCLIENTES"> <li>  Alterar Clientes </li> </a>
-<a  href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Casos-de-Teste--Excluir-Clientes#CRUDCLIENTES"> <li>  Excluir Clientes </li> </a>
-<a  href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Casos-de-Teste---Pesquisar-Clientes#CRUDCLIENTES"> <li>  Pesquisar Clientes </li> </a>
 </ol>
 
 <h2><a name ="CRUDCLIENTES"> 2 . Teste Referentes a Cadastro dos Dados dos Clientes</a></h2>
