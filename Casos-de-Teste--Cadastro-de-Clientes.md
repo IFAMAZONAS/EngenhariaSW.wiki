@@ -1,10 +1,3 @@
-<ol>
-<a  href="#CRUDCLIENTES"> <li>  Casos de Testes </li> </a>
-<a  href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Casos-de-Teste---Cadastro-de-Clientes#CRUDCLIENTES"> <li>  Cadastro de Clientes </li> </a>
-<a  href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Casos-de-Teste---Alterar-Clientes#CRUDCLIENTES"> <li>  Alterar Clientes </li> </a>
-<a  href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Casos-de-Teste--Excluir-Clientes#CRUDCLIENTES"> <li>  Excluir Clientes </li> </a>
-<a  href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Casos-de-Teste---Pesquisar-Clientes#CRUDCLIENTES"> <li>  Pesquisar Clientes </li> </a>
-</ol>
 
 <h2><a name ="CRUDCLIENTES"> 1 . Casos de Testes </a></h2>
 <h3>TC 01- Campo(s) em Branco(s)<br/> </h3>
