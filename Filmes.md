@@ -1,6 +1,6 @@
 <ol>
-<a  href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Casos-de-Teste--Cadastro-de-Clientes#CRUDCLIENTES"> <li>  Casos de Testes </li> </a>
-<a  href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Filmes#CRUDFILMES"> <li>  Cadastro de Filmes </li> </a>
+<a  href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Casos-de-Teste--Comuns"> <li>  Casos de Testes Comuns</li> </a>  <a href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Filmes#CRUDFILMES"> <li>  Cadastro de Filmes </li> </a>
+<a  href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Documento-de-Casos-de-Testes"> <li>  Documento de Casos de Testes </li> </a>
 </ol>
 
 <h2><a name ="CRUDFILMES"> 2 . Teste Referentes a Cadastro de Filmes</a></h2>
