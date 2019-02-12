@@ -1,6 +1,6 @@
 ## [1. Casos de Teste](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Casos-de-Teste--Cadastro-de-Clientes#CRUDCLIENTES)
 ## [2. Clientes](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Casos-de-Teste---Cadastro-de-Clientes#CRUDCLIENTES)
-## [3. Dependente](Cadastrar Dependente)
+## [3. Dependente](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Dependente)
 ## [4. Fornecedores](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Fornecedores)
 ## [5. Usuários](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Usuarios)
 ## [6. Filmes](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Filmes)
