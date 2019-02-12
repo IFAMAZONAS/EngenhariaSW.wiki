@@ -3,7 +3,7 @@
 <h1>Gabriel Clavila</h1>
 
 ***
-<p align="justify">
+<p style="text-align: justify">
 Durante o desenvolvimento deste projeto, tive dificuldades mesmo eu já tendo experiência no desenvolvimento de software utilizando metodologia ágil Scrum, ao ter que me adaptar a novas tecnologias e principalmente ao ritmo de trabalho de uma nova equipe, o que gerou impacto principalmente no tempo utilizado para o projeto.
 
 Para mim a principal dificuldade ao iniciar esse novo projeto com uma nova equipe é consolidar as limitações e as expertises de cada membro, para assim poder definir uma metodologia de trabalho que minimizasse as limitações e ampliasse as expertises. Além disso, houve dificuldades em relação à integração de novas tecnologias que eu ainda não havia utilizado, a dependência de tarefas realizadas por outro membro da equipe, a distância geográfica dos membros da equipe e a limitação de tempo, haja vista não poderíamos nos dedicar exclusivamente para o desenvolvimento deste projeto.
@@ -11,6 +11,7 @@ Para mim a principal dificuldade ao iniciar esse novo projeto com uma nova equip
 Diante dessas dificuldades as lições aprendidas foram que ao realizar o planejamento do projeto devemos considerar: o surgimento de tarefas não planejadas e a curva de aprendizado de cada membro da equipe. Outra importante lição aprendida é que no inicio do projeto com uma nova equipe devemos tentar aproximar o conhecimento dos integrantes em relação às tecnologias que serão utilizadas, onde o membro que possui mais conhecimento o transmite para os demais membros, sempre respeitando as limitações de cada um.
 
 Contudo este projeto trouxe bastante conhecimento em relação ao ciclo de vida de um software, principalmente relacionado ao planejamento para que ao final do ciclo possa ser gerado um software com o custo e tempo dentro do que foi planejado e com uma qualidade satisfatória para o cliente.
+
 </p>
 
 <h1>Leonardo Damim</h1>
