@@ -1,6 +1,8 @@
 <ol>
 <a  href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Casos-de-Teste--Comuns"> <li>  Casos de Testes Comuns</li> </a>
 <a  href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Casos-de-Teste---Cadastro-de-Clientes#CRUDCLIENTES"> <li>  Cadastro de Clientes </li> </a>
+<a  href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Documento-de-Casos-de-Testes"> <li>  Documento de Casos de Testes </li> </a>
+
 </ol>
 
 <h2><a name ="CRUDCLIENTES"> 2 . Teste Referentes a Cadastro dos Dados dos Clientes</a></h2>
