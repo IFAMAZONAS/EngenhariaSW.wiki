@@ -1,3 +1,11 @@
+<ol>
+<a  href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Casos-de-Teste---Cadastro-de-Clientes#CRUDCLIENTES"> <li>  Clientes</li> </a>
+<a  href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Dependente"> <li>  Dependentes </li> </a>
+<a  href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Fornecedores"> <li>  Fornecedor </li> </a>
+<a  href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Usuarios"> <li>  Usuário </li> </a>
+<a  href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Filmes"> <li>  Filmes </li> </a>
+
+</ol>
 
 <h2><a name ="CRUDCLIENTES"> 1 . Casos de Testes </a></h2>
 <h3>TC 01- Campo(s) em Branco(s)<br/> </h3>
