@@ -88,7 +88,7 @@ Para isso em nosso projeto adotaremos as ferramentas abaixo:
 ## Testes de Aceitação (Behavior Driven Development-BDD): 
 Teste feito para aferir se os requisitos estão sendo atendidos de acordo com a especificação nos requisitos.
    <br>
-   -Cumcumber: Uma ferramenta de Software que executa teste automatizados de aceitação baseado na técnica do BDD que quer dizer os scripts são escritos baseados em Cenários e comportamentos esperados da aplicação.
+   -Cucumber: Uma ferramenta de Software que executa teste automatizados de aceitação baseado na técnica do BDD que quer dizer os scripts são escritos baseados em Cenários e comportamentos esperados da aplicação.
 
 <p align=center><a href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Relatorio-Final----Requisitos-de-usuarios"> <<== Requisitos de Usuários | <a href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Caracter%C3%ADsticas-da-aplicacao">  Características da Aplicação ==>> </center>
 
