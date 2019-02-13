@@ -26,9 +26,12 @@ Equipe de Trabalho
       <td>Marcos Rogério</td><td>mroa@cin.ufpe.br</td><td>mrogerio18</td>
    </tr>
 </table>
-
-
-Link de acesso ao Sistema: [Video Locadora Imperial](https://sistema-locadora.herokuapp.com)
+Documentação do Projeto, acesse: <a href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki"> Documentação Locadora Imperial </a>
+<br>
+Acesso ao Sistema : <a href="http://sistema-locadora.herokuapp.com/">Sistema Locadora Imperial </a>
+<br>
+<br>
+<a href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Ajuda">Ajuda</a>
 
 Referências de Projetos:<br>
 [Receita -Mais](https://github.com/fga-eps-mds/2017.2-Receita-Mais/wiki)<br>
