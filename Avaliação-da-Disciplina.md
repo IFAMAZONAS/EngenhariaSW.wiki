@@ -8,7 +8,7 @@
 
 ***
 <h1>Paulo Lins</h1>
-
+ A disciplina de Engenharia de Software superou as espectativas em relação as disciplinas anteriores,
 ***
 <h1>Raimundo Fagner</h1>
 
