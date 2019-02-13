@@ -16,7 +16,12 @@ Contudo este projeto trouxe bastante conhecimento em relação ao ciclo de vida 
 <h1>Leonardo Damim</h1>
 
 ***
-Texto
+A dispersão geográfica, a dispersão temporal, as diferenças de nível de conhecimento e experiência em projetos de software, dos membros da equipe, foram os obstáculos a serem transpostos. A ausência de algum membro com experiência em gerenciamento levou a equipe a ter que maximizar as suas competências e realizar vários papeis dentro do projeto, principalmente compartilhando o conhecimento com outros membros, isto demandou uma curva de aprendizado maior e um tempo de planejamento mais elevado.
+ Mesmo com o esforço de todos, de procurarem novos conhecimentos e sanarem as deficiências para concluirmos o projeto de forma satisfatória, o prazo pequeno, concorrência com outros aspectos da vida pessoal e profissional e as poucas oportunidades de encontros presenciais dificultaram as tomadas de decisão, as definições de tecnologias e execuções das tarefas atribuídas, dificultando que o atingimento das metas propostas.
+Apesar destas dificuldades, o projeto me mostrou que devemos sempre buscar novas tecnologias para contornar as mesmas e que todos temos algum conhecimento que pode ser aproveitado se bem direcionado.
+Tive muitas dificuldades com os testes automatizamos, não consegui atingir um nível de conhecimento suficiente para implantá-los, a ajuda dos colegas com experiência em programação foi de suma importância para o entendimento mínimo dos mesmos. Tive dificuldade também com a ferramenta de versionamento, ocasionando perda de versões e códigos, gerando desmotivação.
+Contudo foi uma excelente experiência de desenvolvimento de software onde pude ter uma visão geral de todas as fases e entender melhor a importância das mesmas, e como um projeto bem documentado, com as ferramentas e metodologias corretas, pode maximizar as competências e diminuir as fraquezas, para atingir o objetivo de entregar um produto de qualidade, obedecendo aos prazos e custos, buscando a melhoria continua.
+
 
 <h1>Marcelo Rosas</h1>
 
