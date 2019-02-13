@@ -15,7 +15,7 @@
 1.  [Diagrama de Implantação](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Diagrama-de-Implanta%C3%A7%C3%A3o)
 1.  [Documento dos atributos de Qualidade](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Atributos-de-Qualidade)
 1.  [Relatório Final](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Relat%C3%B3rio-Final)
-1.  [Avaliação da Disciplina]()
+1.  [Avaliação da Disciplina](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Avalia%C3%A7%C3%A3o-da-Disciplina)
 
 
 
