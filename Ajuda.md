@@ -1,6 +1,6 @@
 ## Precisa de Ajuda?
 
-## Assista aos vídeos
+### Assista aos vídeos
 <ul>
 <br>
 <li>
