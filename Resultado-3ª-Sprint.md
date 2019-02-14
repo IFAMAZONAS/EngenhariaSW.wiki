@@ -29,7 +29,7 @@ Obs:Estas atividades foram inseridas na 4ª Sprint.
 #### Pontos positivos
 
 * Correção do Bug no cadastro de clientes.
-* 
+
 
 
 
