@@ -7,7 +7,7 @@ Nesta Sprint não foram concluídas todas as atividades planejadas. Encontramos 
 **Atividades que estavam planejadas e não foram concluídas**:
 * CRUD Filmes[(Issues#16)](https://github.com/IFAMAZONAS/EngenhariaSW/issues/16); 
 * CRUD Fornecedor[(Issues#17)](https://github.com/IFAMAZONAS/EngenhariaSW/issues/17); 
-* Testes Unitários[(Issues#18)](https://github.com/IFAMAZONAS/EngenhariaSW/issues/18).  
+* Maximo de 3 Dependentes por Cliente [RN07][(Issues#18)](https://github.com/IFAMAZONAS/EngenhariaSW/issues/18).  
 Obs:Estas atividades foram inseridas na 3ª Sprint.
 
 ### Retrospectiva
