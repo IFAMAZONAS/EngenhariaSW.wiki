@@ -34,5 +34,6 @@ Acesso ao Sistema : <a href="http://sistema-locadora.herokuapp.com/">Sistema Loc
 <a href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Ajuda">Ajuda</a>
 <br>
 Referências de Projetos:<br>
-[Receita -Mais](https://github.com/fga-eps-mds/2017.2-Receita-Mais/wiki)<br>
-[Sistema para Alocação de Salas na UnB Gama](https://github.com/fga-eps-mds/2016.2-SAS_FGA/wiki)
+<a href="https://github.com/fga-eps-mds/2017.2-Receita-Mais/wiki"> Receita -Mais </a>
+<br>
+<a href="https://github.com/fga-eps-mds/2016.2-SAS_FGA/wiki"> Sistema para Alocação de Salas na UnB Gama</a>
