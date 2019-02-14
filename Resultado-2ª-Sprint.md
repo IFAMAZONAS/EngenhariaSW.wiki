@@ -17,8 +17,8 @@ Obs:Estas atividades foram inseridas na 3ª Sprint.
 * Dificuldades no uso das ferramentas
 * Dificuldades no uso de tecnologias
 * Comunicação
-* Erro ao Desativar os Clientes e seus: <a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/14"> #14 </a>
-* Dificuldade na Implantação do Release do Heroku : <a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/20"> #20 </a>
+* Erro ao Desativar os Clientes e seus: <a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/14"> Issues#14 </a>
+* Dificuldade na Implantação do Release do Heroku : <a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/20"> Issues#20 </a>
 
 
 
