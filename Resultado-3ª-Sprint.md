@@ -3,7 +3,7 @@ Nesta sprint não foram concluídas todas as atividades planejadas, devido a fal
 **Atividades que estavam planejadas e não foram concluídas**:
 
 * CRUD Filmes -  ([Issues#16](https://github.com/IFAMAZONAS/EngenhariaSW/issues/16))
-* Testes Unitários da 3ª Sprint - ([Issues#22](https://github.com/IFAMAZONAS/EngenhariaSW/issues/22))
+* TDD- (#44)-Desativar o Cliente e seus Dependentes [RN05] - ([Issues#22](https://github.com/IFAMAZONAS/EngenhariaSW/issues/22))
 * CRUD Forma de Pagamento - ([Issues#23](https://github.com/IFAMAZONAS/EngenhariaSW/issues/23))
 * CRUD Reserva de Filme - ([Issues#24](https://github.com/IFAMAZONAS/EngenhariaSW/issues/24))
 * CRUD Locação - Devolução - ([Issues#25](https://github.com/IFAMAZONAS/EngenhariaSW/issues/25))
