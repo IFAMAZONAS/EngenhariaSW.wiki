@@ -103,6 +103,15 @@ O foco deste Sprint é priorizar a implementação das Issues que não foram con
            </ul> </td>
    </tr>
 <tr>
+<td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/39" target="_blank">#39. BDD- (#47)-Cadastro de Clientes(Campos em Brancos) [TC01].</a></td>
+     <td>Como desenvolvedor, eu quero testar o não preenchimento dos campos, no cadastro do cliente.</td>
+     <td>13
+     <td>
+    <ul>  
+           <li> Leonardo Damin<br> </li>
+           <li> Marcos Rogério<br> </li>
+           </ul> </td>
+   </tr>
      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/41" target="_blank">#41. BDD- (#48)-Cálculo do acréscimo de 50% na mídia Lançamento [RN11].</a></td>
      <td>Como desenvolvedor, eu quero testar as Regras de negócio RN11(Cálculo do Acréscimo de 50% na mídia Lançamento).</td>
      <td>13
