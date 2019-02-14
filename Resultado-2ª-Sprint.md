@@ -17,6 +17,8 @@ Obs:Estas atividades foram inseridas na 3ª Sprint.
 * Dificuldades no uso das ferramentas
 * Dificuldades no uso de tecnologias
 * Comunicação
+* CRUD CLIENTE/ DEPENDENTE:
+
 
 
 
