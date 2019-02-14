@@ -129,7 +129,7 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
       <td><b>TS(Technical Story)</b></td><td><b>História</b></td><td><b>Pontuação</b></td><td><b>Responsável</b></td>
    </tr>
    <tr>
-      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/18" target="_blank">#18-CT Testes Funcionais</a></td>
+      <td>CT01 Testes Funcionais</td>
      <td>Como desenvolvedor, eu quero testar a funcionalidades de inserir clientes garantindo a funcionalidade do método.</td>
      <td>13
      <td>
@@ -141,7 +141,7 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
      </td>
     </tr>
    <tr>
-      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/18" target="_blank">#18-CT Testes Funcionais</a></td>
+      <td>CT02 Testes Funcionais</td>
      <td>Como desenvolvedor, eu quero testar a funcionalidades de consultar clientes garantindo a funcionalidade do método.</td>
      <td>13
      <td>
@@ -152,7 +152,7 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
       </ul> </td>
    </tr> 
    <tr>
-      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/18" target="_blank">#18-CT Testes Funcionais</a></td>
+      <td>CT03 Testes Funcionais</td>
      <td>Como desenvolvedor, eu quero testar a funcionalidades de remover clientes garantindo a funcionalidade do método.</td>
      <td>13
      <td>
@@ -163,7 +163,7 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
       </ul> </td>
    </tr> 
   <tr>
-      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/18" target="_blank">#18-CT Testes Funcionais</a></td>
+      <td>CT04 Testes Funcionais</td>
      <td>Como desenvolvedor, eu quero testar a funcionalidades de adicionar Dependentes garantindo a funcionalidade do método.</td>
      <td>13
      <td>
@@ -174,7 +174,7 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
       </ul> </td>
    </tr>
 <tr>
-      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/18" target="_blank">#18-CT Testes Funcionais</a></td>
+      <td>CT05 Testes Funcionais</td>
      <td>Como desenvolvedor, eu quero testar a funcionalidades de consultar Dependentes garantindo a funcionalidade do método.</td>
      <td>13
      <td>
@@ -185,7 +185,7 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
       </ul> </td>
    </tr>
 <tr>
-      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/18" target="_blank">#18-CT Testes Funcionais</a></td>
+      <td>CT06 Testes Funcionais</td>
      <td>Como desenvolvedor, eu quero testar a funcionalidades de remover Dependentes garantindo a funcionalidade do método.</td>
      <td>13
      <td>
@@ -196,7 +196,7 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
       </ul> </td>
    </tr>
 <tr>
-      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/17" target="_blank">#-CT Testes Funcionais</a></td>
+      <td>CT07 Testes Funcionais</td>
      <td>Como desenvolvedor, eu quero testar a funcionalidades de adicionar Filmes garantindo a funcionalidade do método.</td>
      <td>13
      <td>
@@ -207,7 +207,7 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
       </ul> </td>
    </tr>
 <tr>
-      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/17" target="_blank">#-CT Testes Funcionais</a></td>
+      <td>CT08 Testes Funcionais</a></td>
      <td>Como desenvolvedor, eu quero testar a funcionalidades de consultar Filmes garantindo a funcionalidade do método.</td>
      <td>13
      <td>
@@ -218,7 +218,7 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
       </ul> </td>
    </tr>
 <tr>
-      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/17" target="_blank">#-CT Testes Funcionais</a></td>
+      <td>CT09 Testes Funcionais</td>
      <td>Como desenvolvedor, eu quero testar a funcionalidades de excluir Filmes garantindo a funcionalidade do método.</td>
      <td>13
      <td>
@@ -229,7 +229,7 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
       </ul> </td>
    </tr>
 <tr>
-      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/17" target="_blank">#-CT Testes Funcionais</a></td>
+      <td>CT10 Testes Funcionais</td>
      <td>Como desenvolvedor, eu quero testar a funcionalidades de adicionar Fornecedor garantindo a funcionalidade do método.</td>
      <td>13
      <td>
@@ -240,7 +240,7 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
       </ul> </td>
    </tr>
 <tr>
-      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/17" target="_blank">#-CT Testes Funcionais</a></td>
+      <td>CT11 Testes Funcionais</td>
      <td>Como desenvolvedor, eu quero testar a funcionalidades de consultar Fornecedor garantindo a funcionalidade do método.</td>
      <td>13
      <td>
@@ -251,7 +251,7 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
       </ul> </td>
    </tr>
 <tr>
-      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/17" target="_blank">#-CT Testes Funcionais</a></td>
+      <td>CT12 Testes Funcionais</td>
      <td>Como desenvolvedor, eu quero testar a funcionalidades de remover Fornecedor garantindo a funcionalidade do método.</td>
      <td>13
      <td>
@@ -262,7 +262,7 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
       </ul> </td>
    </tr>
 <tr>
-      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/18" target="_blank">#18-CT Testes Aceitação</a></td>
+      <td>CT13 Testes Aceitação</td>
      <td>Como desenvolvedor, eu quero testar as funcionalidades implementadas nestes sprint com as histórias de usuários, a fim de garantir ao meu Cliente as funcionalidades dos métodos da 1ª release.</td>
      <td>13
      <td>
@@ -271,7 +271,7 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
       </ul> </td>
 </tr>
 <tr>
-      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/20" target="_blank">#20.1ª Release do Sistema Locadora Imperial</a></td>
+      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/20" target="_blank">#20.Implantação da release do 2º sprint no servidor Heroku</a></td>
      <td>Como desenvolvedor, eu quero implantar o serviço da Locadora Imperial na plataforma de serviços Heroku da 1ª release.</td>
      <td>5
      <td>
