@@ -103,8 +103,8 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
            </ul> </td>
    </tr>
 <tr>
-     <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/41" target="_blank">#41. BDD- (#48)-Calculo do Acrescimo de 50% na midia Lançamento [RN11].</a></td>
-     <td>Como desenvolvedor, eu quero testar as funcionalidades implementadas nestes sprint com as histórias de usuários, a fim de garantir ao meu Cliente as funcionalidades dos métodos da 3ª release.</td>
+     <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/41" target="_blank">#41. BDD- (#48)-Cálculo do acréscimo de 50% na mídia Lançamento [RN11].</a></td>
+     <td>Como desenvolvedor, eu quero testar as Regras de negócio RN11(Cálculo do Acréscimo de 50% na mídia Lançamento).</td>
      <td>13
      <td>
     <ul>  
