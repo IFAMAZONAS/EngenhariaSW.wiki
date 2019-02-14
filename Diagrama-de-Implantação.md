@@ -7,6 +7,7 @@ O diagrama de implantação descreve a implementação física de informações 
 
 ![](https://github.com/IFAMAZONAS/EngenhariaSW/blob/master/Projeto%20Video%20Locadora/Imagens/Diagrama%20de%20Implanta%C3%A7%C3%A3o.JPG)
 <br>
+Demonstração do Sistema Locadora Imperial
 <ul>
 <br>
 <li>
