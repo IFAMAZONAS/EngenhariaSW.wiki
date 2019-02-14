@@ -30,6 +30,7 @@ Obs:Estas atividades foram inseridas na 4ª Sprint.
 
 * Correção do Bug no cadastro de clientes.
 * Correção do erro na hora do deploy no Heroku.  
+* Avanço nos estudos para realização dos testes com o Cucumber e Junit.
 
 
 
