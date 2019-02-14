@@ -2,7 +2,7 @@
 
 
 ## 1. Planejamento
-O foco deste sprint é priorizar a implementação das funcionalidades priorizadas no documento de requisitos, pelo cliente Vinícius e com o conhecimento da equipe de desenvolvimento.
+O foco deste sprint é priorizar a implementação das funcionalidades que não foram finalizadas na Sprint anterior, CRUD Filmes e Fornecedores, e as demais que foram listadas no documentos de requisitos.
 
 ### 1.1. Papéis
 <table>
@@ -159,4 +159,4 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
 </tr>
 </table>
 
-#### Obs: Em virtude das festas de final de ano e feriados(25/12/18 e 01/01/19)está Sprint terá início no dia 26/12/18 e término dia 05/01/19.
+#### Obs: Em virtude das festas de final de ano e feriados(25/12/18 e 01/01/19) está Sprint terá início no dia 26/12/18 e término dia 05/01/19.
