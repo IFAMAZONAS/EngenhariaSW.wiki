@@ -45,8 +45,8 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
     </ul> </td>
    </tr> 
   <tr>
-      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/28">#28. Validação das regras de negócio</a></td>
-     <td>Como desenvolvedor, eu quero validar as regras de negócio da locadora Imperial.</td>
+      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/28">#28.TDD- (#45)-Reativar os Clientes e seus Dependentes [RN11] </a></td>
+     <td>Como Administrador, eu quero reativar os clientes e os dependentes que estão desativados.</td>
      <td>8
      <td>
     <ul>  
@@ -55,7 +55,7 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
     </ul> </td>
    </tr>
  <tr>
-      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/29" target="_blank">#29. Testes Unitários da 4ª Sprint.</a></td>
+      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/29" target="_blank">#29. BDD- (#46)-Controle de Acesso as Funcionalidades [RNF01].</a></td>
      <td>Como desenvolvedor, eu quero testar a funcionalidades do sistema.</td>
      <td>13
      <td>
