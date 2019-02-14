@@ -47,3 +47,4 @@ Neste documento descreve o PostMortem do Sistema Locadora Imperial, com os itens
 </table>
 
 ## Não Executados
+Todos os itens planejados no 1º Sprint foram executados.
