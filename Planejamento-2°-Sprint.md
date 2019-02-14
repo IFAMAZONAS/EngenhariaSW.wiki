@@ -72,6 +72,15 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
     </ul> </td>
    </tr>
 <tr>
+      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/18" target="_blank">#18. TDD- (#37)-Maximo de 3 Dependentes por Cliente [RN07]</a></td>
+     <td>Como Administrador, eu quero testar a regra de negócio [RN07] que limita no máximo 3 dependentes por usuário.</td>
+     <td>5
+     <td>
+    <ul>  
+           <li> Gabriel Clavila <br> </li>
+    </ul> </td>
+   </tr>
+<tr>
      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/19" target="_blank">#19. Revisão dos Casos de Uso</a></td>
      <td>Como usuário, eu quero revisar os casos de uso para melhorar o atendimento das funcionalidades exigidas pelo Cliente.</td>
      <td>5
