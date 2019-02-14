@@ -73,8 +73,11 @@ O Heroku é uma plataforma de cloud que disponibiliza "Platform as a Service", e
 Link: [http://sistema-locadora.herokuapp.com](http://sistema-locadora.herokuapp.com)
 
 Para gerenciarmos projeto utilizamos o Git que controla as versões distribuídas e demais registros de atividades e organização pertinente ao projeto.
+<br>
 Link: https://github.com/IFAMAZONAS/EngenhariaSW
-
+<br>
+Acesso ao código fonte: https://github.com/IFAMAZONAS/Locadora
+<br>
 Para realizar as reuniões on-line utilizamos tanto um grupo que foi criado no Whatzapp quanto o Hangouts.
 
 ## Testes Unitários (Test Driven Development -TDD)
