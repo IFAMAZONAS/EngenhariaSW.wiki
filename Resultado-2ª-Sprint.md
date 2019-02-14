@@ -1,6 +1,6 @@
 Nesta Sprint não foram concluídas todas as atividades planejadas. Encontramos dificuldades no uso das ferramentas e tecnologias necessárias para a realização das mesmas.
 
-**Atividades que não estavam planejas e foram realizadas**:
+**Atividades que não estavam planejadas e foram realizadas**:
 * Correção Bug - ([Issues#34](https://github.com/IFAMAZONAS/EngenhariaSW/issues/34));
 * Mudança do Banco de dados MySQL para PostgreSQL - Esta mudança foi necessária devido as restrições da plataforma Heroku em relação ao MySQL. 
  
