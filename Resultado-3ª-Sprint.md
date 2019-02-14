@@ -20,7 +20,7 @@ Obs:Estas atividades foram inseridas na 4ª Sprint.
 * Conflito de horário o que impossibilita que algumas atividades do SCRUM sejam realizadas de forma correta, como a atividade do daily.
 * Dificuldade no conhecimento das tecnologias e ferramentas para a realização dos testes funcionais e de aceitação.
 * Dificuldades na comunicação por estarmos geograficamente distantes.
-* Erro na Implantação da 3º Release no Heroku - Autenticação de Usuários: <a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/21">Issues#21</a>
+* Erro na Implantação da 3º Release no Heroku, o qual tomou muito tempo prejudicando o desenvolvimento das atividades da Sprint.  - Autenticação de Usuários: <a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/21">Issues#21</a>
 
 
 
@@ -29,6 +29,7 @@ Obs:Estas atividades foram inseridas na 4ª Sprint.
 #### Pontos positivos
 
 * Correção do Bug no cadastro de clientes.
+* Correção do erro na hora do deploy no Heroku.  
 
 
 
