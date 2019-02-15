@@ -45,9 +45,12 @@
 
 #### Pontos negativos
 
-
-
-
+* Dificuldades para nos reunir devido localização geográfica
+* Atividades do trabalho
+* Projetos de outras disciplinas
 
 #### Pontos positivos
+
+* Atingimos boa parte das funcionalidades do projeto.
+* Desenvolvemos a prática de pesquisar novas tecnologias que nunca tivemos contato, além de aprender sua utilização.
 
