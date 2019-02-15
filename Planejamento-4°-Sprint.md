@@ -34,9 +34,55 @@ O foco deste Sprint é priorizar a implementação das Issues que não foram con
    <tr>
       <td><b>Us(User Sotry)</b></td><td><b>História</b></td><td><b>Pontuação</b></td><td><b>Responsável</b></td>
    </tr>
-   <tr>
-      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/27" target="_blank">#27.CRUD Consultas ao Acervo</a></td>
-     <td>Como usuário, eu quero consultar pela a Web o acervo aos filmes da locadora Imperial.</td>
+<tr>
+      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/16" target="_blank">#16.CRUD Filmes</a></td>
+     <td>Como usuário, eu quero cadastrar, excluir e alterar os filmes da locadora Imperial.</td>
+     <td>8
+     <td>
+    <ul>  
+           <li> Raimundo Fagner <br> </li>           
+    </ul> </td>
+   </tr>
+<tr>
+      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/18" target="_blank">#18.Maximo de 3 Dependentes por Cliente [RN07]</a></td>
+     <td>Como Administrador, eu quero testar a regra de negócio [RN07] que limita no máximo 3 dependentes por usuário.</td>
+     <td>5</td>
+     <td>
+    <ul>  
+           <li> Raimundo Fagner <br> </li>           
+    </ul> </td>
+   </tr>
+<tr>
+      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/22" target="_blank">#22.TDD- (#44)-Desativar o Cliente e seus Dependentes [RN05]</a></td>
+     <td>Como Administrador, eu quero testar a regra de negócio [RN05] que desativa os clientes e dependentes.</td>
+     <td>5</td>
+     <td>
+    <ul>  
+           <li> Paulo Lins <br> </li>           
+    </ul> </td>
+   </tr>
+<tr>
+      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/23" target="_blank">#23.CRUD Forma de Pagamento</a></td>
+     <td>Como administrador, eu quero cadastrar, excluir e alterar as formas de pagamento.</td>
+     <td>5</td>
+     <td>
+    <ul>  
+           <li> Paulo Lins <br> </li>           
+    </ul> </td>
+   </tr>
+<tr>
+      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/23" target="_blank">#23.CRUD Forma de Pagamento</a></td>
+     <td>Como administrador, eu quero cadastrar, excluir e alterar as formas de pagamento.</td>
+     <td>5</td>
+     <td>
+    <ul>  
+           <li> Raimundo Fagner <br> </li>
+           <li> Gabriel Clavila <br> </li>           
+    </ul> </td>
+   </tr>
+<tr>
+      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/24" target="_blank">#24.CRUD Reserva de Filme</a></td>
+     <td>Como usuário, eu quero reservar filmes através da Web.</td>
      <td>5
      <td>
     <ul>  
@@ -44,16 +90,26 @@ O foco deste Sprint é priorizar a implementação das Issues que não foram con
            <li> Gabriel Clavila <br> </li>
     </ul> </td>
    </tr> 
-  <tr>
-      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/28">#28.TDD- (#45)-Reativar os Clientes e seus Dependentes [RN11] </a></td>
-     <td>Como Administrador, eu quero reativar os clientes e os dependentes que estão desativados.</td>
-     <td>8
+<tr>
+      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/25" target="_blank">#25.CRUD Locação - Devolução</a></td>
+     <td>Como usuário, eu quero cadastrar, excluir e alterar as locações e devoluções dos filmes da locadora Imperial.</td>
+     <td>5
      <td>
     <ul>  
-          <li> Raimundo Fagner <br> </li>
-          <li> Gabriel Clavila <br> </li>
+           <li> Raimundo Fagner <br> </li>
+           <li> Gabriel Clavila <br> </li>
     </ul> </td>
    </tr>
+<tr>
+      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/25" target="_blank">#25.CRUD Locação - Devolução</a></td>
+     <td>Como usuário, eu quero cadastrar, excluir e alterar as locações e devoluções dos filmes da locadora Imperial.</td>
+     <td>5
+     <td>
+    <ul>  
+           <li> Raimundo Fagner <br> </li>
+           <li> Gabriel Clavila <br> </li>
+    </ul> </td>
+   </tr>   
  <tr>
       <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/29" target="_blank">#29. BDD- (#46)-Controle de Acesso as Funcionalidades [RNF01].</a></td>
      <td>Como desenvolvedor, eu quero testar a funcionalidades do sistema.</td>
