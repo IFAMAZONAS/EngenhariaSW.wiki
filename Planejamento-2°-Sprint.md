@@ -101,6 +101,16 @@ O foco deste sprint é priorizar a implementação das funcionalidades priorizad
       </ul> </td>
 </tr>
 <tr>
+     <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/20" target="_blank">#20. Implantação da release do 2º sprint no servidor Heroku </a></td>
+     <td>Como desenvolvedor, eu  quero disponibilizar as funcionalidades em um servidor Web para acesso dos usuários.</td>
+     <td>5
+     <td>
+    <ul>  
+           <li> Marcelo Rosas <br> </li>
+           <li> Paulo Lins <br> </li> 
+      </ul> </td>
+</tr>
+<tr>
       <td><a href=https://github.com/IFAMAZONAS/EngenhariaSW/issues/34" target="_blank">#34. Corrigir Bug no campo de telefone e CPF no cadastro do cliente</a></td>
      <td>Como usuário, eu quero cadastrar telefone e CPF conforme padrão da máscara.</td>
      <td>5
