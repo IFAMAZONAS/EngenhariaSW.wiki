@@ -53,4 +53,5 @@
 
 * Atingimos boa parte das funcionalidades do projeto.
 * Desenvolvemos a prática de pesquisar novas tecnologias que nunca tivemos contato, além de aprender sua utilização.
+* Divisão de Tarefas para o trabalho em equipe.
 
