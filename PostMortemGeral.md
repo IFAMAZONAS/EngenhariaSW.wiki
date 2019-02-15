@@ -9,7 +9,7 @@ Neste documento descreve o PostMortem do Sistema Locadora Imperial, com os itens
    </tr>
    <tr>
       <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/8" target="_blank">#8</a></td>
-     <td>Diagrama de Casos de Uso.</td>     
+      <td>Diagrama de Casos de Uso.</td>     
      <td>
       <ul> <li> Marcelo Rosas <br> </li> 
            <li> Paulo Lins </li> 
@@ -48,3 +48,54 @@ Neste documento descreve o PostMortem do Sistema Locadora Imperial, com os itens
 
 ## Não Executados
 Todos os itens planejados no 1º Sprint foram executados.
+
+## 2º Sprint
+### 
+<table>
+   <tr>
+      <td><b>Us(User Sotry)</b></td><td><b>História</b></td><td><b>Responsável</b></td><td><b>Status</b></td>
+   </tr>
+   <tr>
+     <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/14" target="_blank">#14. CRUD Clientes</a></td>
+     <td>Como um usuário, eu quero cadastrar, excluir e alterar os clientes.</td>     
+     <td>
+      <ul><li> Raimundo Fagner <br> </li></ul> 
+     </td>
+     <td>Executado</td>
+</tr>
+<tr>
+     <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/15" target="_blank">#15. CRUD Dependentes</a></td>
+     <td>Como usuário, eu quero cadastrar, excluir e alterar os dependentes.</td>     
+     <td>
+      <ul>  
+           <li> Gabriel Clavila <br> </li>
+      </ul> 
+    </td>
+    <td>Executado</td>
+</tr>
+<tr>
+      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/16" target="_blank">#16. CRUD Filmes</a></td>
+       <td>Como usuário, eu quero cadastrar, excluir e alterar os filmes da locadora Imperial.</td>
+       <td>
+        <ul>  
+           <li> Raimundo Fagner <br> </li>
+       </ul> 
+      </td>
+<td>Executado</td>
+</tr> 
+<tr>
+     <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/17" target="_blank">#17. CRUD Fornecedor</a></td>
+     <td>Como usuário, eu quero cadastrar, excluir e alterar os filmes da locadora Imperial.</td>
+     <td>
+    <ul>  
+           <li> Gabriel Clavila <br> </li>
+    </ul> 
+   </td>
+   <td>Executado</td>
+</tr>
+
+
+</table>
+<br>
+## Não Executados
+Todos os itens planejados no 2º Sprint foram executados.
