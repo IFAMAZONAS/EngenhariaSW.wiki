@@ -42,5 +42,5 @@
 
 ### PostMortem do Projeto
 
-* [Resultado](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/PostMortemGeral)
+* [Resultado](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Revisao-do-Projeto)
 
