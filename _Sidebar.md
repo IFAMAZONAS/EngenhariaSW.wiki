@@ -39,8 +39,3 @@
 
 * [Planejamento](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Planejamento-4%C2%B0-Sprint)
 * [Resultado](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Resultado-4%C2%AA-Sprint)
-
-### PostMortem do Projeto
-
-* [Resultado](https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Revisao-do-Projeto)
-
