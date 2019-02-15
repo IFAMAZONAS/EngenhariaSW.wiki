@@ -53,6 +53,15 @@ O foco deste sprint é priorizar a implementação das funcionalidades que não 
            <li> Gabriel Clavila <br> </li>
     </ul> </td>
    </tr>
+<tr>
+      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/18" target="_blank">#18. Maximo de 3 Dependentes por Cliente [RN07]</a></td>
+     <td>Como Administrador, eu quero testar a regra de negócio [RN07] que limita no máximo 3 dependentes por usuário.</td>
+     <td>5
+     <td>
+    <ul>  
+           <li> Gabriel Clavila <br> </li>
+    </ul> </td>
+   </tr>
  <tr>
       <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/21" target="_blank">#21. Implantação da release do 3º sprint no servidor Heroku</a></td>
      <td>Como desenvolvedor, eu quero implantar o serviço da Locadora Imperial na plataforma de serviços Heroku da 2ª release.</td>
