@@ -70,16 +70,7 @@ O foco deste Sprint é priorizar a implementação das Issues que não foram con
            <li> Paulo Lins <br> </li>           
     </ul> </td>
    </tr>
-<tr>
-      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/23" target="_blank">#23.CRUD Forma de Pagamento</a></td>
-     <td>Como administrador, eu quero cadastrar, excluir e alterar as formas de pagamento.</td>
-     <td>5</td>
-     <td>
-    <ul>  
-           <li> Raimundo Fagner <br> </li>
-           <li> Gabriel Clavila <br> </li>           
-    </ul> </td>
-   </tr>
+
 <tr>
       <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/24" target="_blank">#24.CRUD Reserva de Filme</a></td>
      <td>Como usuário, eu quero reservar filmes através da Web.</td>
@@ -101,15 +92,24 @@ O foco deste Sprint é priorizar a implementação das Issues que não foram con
     </ul> </td>
    </tr>
 <tr>
-      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/25" target="_blank">#25.CRUD Locação - Devolução</a></td>
-     <td>Como usuário, eu quero cadastrar, excluir e alterar as locações e devoluções dos filmes da locadora Imperial.</td>
+      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/27" target="_blank">#27.[RF08]-Consultas ao acervo</a></td>
+     <td>Como usuário, eu quero consultar os filmes da locadora Imperial on-line.</td>
      <td>5
      <td>
     <ul>  
            <li> Raimundo Fagner <br> </li>
            <li> Gabriel Clavila <br> </li>
     </ul> </td>
-   </tr>   
+   </tr>
+<tr>
+      <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/28" target="_blank">#28.TDD- (#45)-Reativar os Clientes e seus Dependentes [RN11]</a></td>
+     <td>Como usuário, eu quero reativar os clientes e seus dependentes.</td>
+     <td>5
+     <td>
+    <ul>  
+           <li> Paulo Lins <br> </li>
+    </ul> </td>
+   </tr>
  <tr>
       <td><a href="https://github.com/IFAMAZONAS/EngenhariaSW/issues/29" target="_blank">#29. BDD- (#46)-Controle de Acesso as Funcionalidades [RNF01].</a></td>
      <td>Como desenvolvedor, eu quero testar a funcionalidades do sistema.</td>
