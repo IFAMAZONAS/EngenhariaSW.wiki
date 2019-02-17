@@ -4,6 +4,7 @@
 * TDD- (#37)-Maximo de 3 Dependentes por Cliente [RN07]-([Issues#18](https://github.com/IFAMAZONAS/EngenhariaSW/issues/18))
 * TDD- (#44)-Desativar o Cliente e seus Dependentes [RN05]-([Issues#22](https://github.com/IFAMAZONAS/EngenhariaSW/issues/22))
 * CRUD Forma de Pagamento - ([Issues#23](https://github.com/IFAMAZONAS/EngenhariaSW/issues/23))
+* CRUD Locação - Devolução - ([Issues#25](https://github.com/IFAMAZONAS/EngenhariaSW/issues/25))- Parcialmente - Locação concluída e Devolução não Concluída 
 * TDD- (#45)-Reativar os Clientes e seus Dependentes [RN11] - ([Issues#28](https://github.com/IFAMAZONAS/EngenhariaSW/issues/28))
 * BDD- (#46)-Controle de Acesso as Funcionalidades [RNF01] -([Issues#29](https://github.com/IFAMAZONAS/EngenhariaSW/issues/29))
 * Implantação da release do 4° sprint no servidor Heroku - ([Issues#30](https://github.com/IFAMAZONAS/EngenhariaSW/issues/30))
@@ -38,7 +39,9 @@
 **Atividades que estavam planejadas e não foram concluídas**:
 
 * CRUD Reserva de Filme - ([Issues#24](https://github.com/IFAMAZONAS/EngenhariaSW/issues/24))
-* CRUD Locação - Devolução - ([Issues#25](https://github.com/IFAMAZONAS/EngenhariaSW/issues/25))-Parcialmente
+* CRUD Locação - Devolução - ([Issues#25](https://github.com/IFAMAZONAS/EngenhariaSW/issues/25))-Devolução não foi concluída
+* [RF08]-Consultas ao acervo - ([Issue#27](https://github.com/IFAMAZONAS/EngenhariaSW/issues/27)) - Parcialmente
+* [RN01] Calcular Multa dos itens Devolvidos - ([Issue#47](https://github.com/IFAMAZONAS/EngenhariaSW/issues/47)) 
 
 
 ### Retrospectiva
