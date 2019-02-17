@@ -22,7 +22,7 @@ O projeto está divido em 4 Sprint de tempo regulares, sendo as 3 primeiras de 1
 
 As atividades a serem desenvolvidas  em cada Sprint foram divididas conforme a prioridade do documento de requisitos e a expertise do time. Essas atividades foram acompanhadas e monitoradas através do sistema Kanban, disponível na plataforma do GitHuB utilizada para versionar e compartilhar a rastreabilidade do ciclo de vida do projeto. Essas Atividades(Issues) eram listadas e divididas em To do(para fazer), In progress(Em progresso) e Done(feito) com seus respectivos responsáveis, oferecendo ao time um melhor controle e interação dos problemas.
 
-Após algumas reuniões entre os membros do time do projeto foram escolhidas as metodologias ágeis SCRUM e XP, sendo o SCRUM para o planejamento, organização e gerenciamento e o XP para o desenvolvimento.
+Após algumas reuniões entre os membros do time do projeto foram escolhidas as metodologias ágeis SCRUM e XP, sendo o SCRUM para o planejamento, organização e gerenciamento e o XP para o desenvolvimento. No fim de cada iteração realizarmos uma reunião de avaliação(Sprint Retrospective)  e depois uma reunião de planejamento(Sprint Planning Meeting) onde era definido o foco e a prioridades da Issues com seus respectivos responsáveis. Tivemos bastante dificuldades em realizarmos o Daily Scrum devido nossas atividades profissionais diárias e a distância geográfica, decidimos fazer reuniões semanais e as Sprint Retrospective e Sprint Planning Meeting no final de cada interação.
 
 <p align=center><a href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Documentos-de-Casos-de-Uso"> <<== Visão de Uso | <a href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Revis%C3%A3o-Individual">  Revisão Individual ==>>  </center>
 
