@@ -48,6 +48,7 @@
 * Dificuldades para nos reunir devido localização geográfica
 * Atividades do trabalho
 * Projetos de outras disciplinas
+* Falta de domínio da linguagem Java Script, Ajax e JQuery para implementar alguns componentes que tornaria a aplicação mais dinâmica aumentando o nível de usabilidade do sistema o tornando mais fácil de o usuário usar. Conforme descrevemos na [Issues#25](https://github.com/IFAMAZONAS/EngenhariaSW/issues/25)
 
 #### Pontos positivos
 
