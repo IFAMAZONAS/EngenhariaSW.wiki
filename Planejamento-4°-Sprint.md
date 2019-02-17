@@ -1,4 +1,4 @@
-## Duração do Sprint: 21/01/19 à 09/02/19
+## Duração do Sprint: 21/01/19 à 17/02/19
 
 ## 1. Planejamento
 O foco deste Sprint é priorizar a implementação das Issues que não foram concluídas na Sprint anterior e as que estão planejadas. E todos os artefatos necessários para a conclusão do projeto.
