@@ -12,6 +12,12 @@ Diante dessas dificuldades as lições aprendidas foram que ao realizar o planej
 
 Contudo este projeto trouxe bastante conhecimento em relação ao ciclo de vida de um software, principalmente relacionado ao planejamento para que ao final do ciclo possa ser gerado um software com o custo e tempo dentro do que foi planejado e com uma qualidade satisfatória para o cliente.
 
+Os pontos fortes da Disciplina de Engenharia de Software foram primeiramente o seu conteúdo que esta bastante atualizado, onde foram abordados muitos conceitos de novas metodologias, abordagens, técnicas e tecnologias principalmente relacionado aos métodos ágeis. Além disso, o conhecimento prático do Professor que tem bastante experiência na área de desenvolvimento de software foi fundamental para citar exemplos reais para corroborar alguns conceitos teóricos, melhorando a dinâmica da aula. Outro ponto foi às várias informações repassadas sobre o mercado de trabalho atual na Engenharia de Software, citando durante a aula o que esta sendo mais utilizado no momento, relacionado a metodologias e tecnologias nas empresas.
+
+E por fim o próprio projeto final da Disciplina é um ponto forte, porque serviu como uma espécie de simulação ao se realizar um projeto em uma fabrica de software aplicando os principais conceitos vistos em sala de aula de forma prática, e podendo executar todo um processo de ciclo de vida de um software.
+Sobre os pontos fracos o principal deles seria a carga horária da disciplina, que é muito pequena, haja vista que a Engenharia de Software engloba vários outros assuntos que também são muito extensos, como Analise de Sistemas, Ciclo de Vida de Software, Testes de Software, Qualidade de Software, Métodos Ágeis e etc., na verdade é um assunto tão extenso e complexo que já se tornou Curso Superior, por isso afirmo que a carga horária da Disciplina deveria ser maior. Outro ponto seria a falta de um aprofundamento maior relacionado a área de Testes de Software, já que o curso não possui uma disciplina especifica, esta área deveria ser mais explorada na disciplina de Engenharia de Software.
+
+
 
 <h1>Leonardo Damin</h1>
 
@@ -36,7 +42,10 @@ As dificuldades encontradas nas tecnologias e ferramentas foram sendo superadas 
 
 Na minha opinião um das maiores dificuldades é a distância geográfica do time, e um horário que atendesse a todos,  mesmo dispondo de tecnologia que nos permitem uma reunião via internet, essa impossibilidade de não estarmos no mesmo local fisicamente atrapalha bastante o desenvolvimento do time, principalmente na metodologia que ágeis que escolhemos, que foi a SCRUM, especificamente nas Daily Scrum.
 
-O aprendizado sobre o ciclo de vida do software foi muito rica, mesmo não conseguindo dominar todas as tecnologias e ferramentas, tive a oportunidade de ter uma visão geral e desenvolver na prática  os aspectos da Engenharia de Software, documentação, implantação, planejamento, etc, necessários no desenvolvimento. Assim também a troca de conhecimentos e experiências com os membros do time, respeitando as limitações de cada um.   
+O aprendizado sobre o ciclo de vida do software foi muito rica, mesmo não conseguindo dominar todas as tecnologias e ferramentas, tive a oportunidade de ter uma visão geral e desenvolver na prática  os aspectos da Engenharia de Software, documentação, implantação, planejamento, etc, necessários no desenvolvimento. Assim também a troca de conhecimentos e experiências com os membros do time, respeitando as limitações de cada um.  
+
+Na disciplina podemos perceber a importância de um bom planejamento, gerenciamento e acompanhamento do ciclo de um software para obter um resultado satisfatório e nada melhor aprender praticando, vivenciando, o quanto é exigente do time a parte de desenvolvimento e documentação é isso podemos experimentar no projeto apresentado na disciplina, o que   proporcionou positivamente uma vivência de tudo o que foi visto em sala de aula.
+    
     
 
 <h1>Marcos Rogério</h1>
