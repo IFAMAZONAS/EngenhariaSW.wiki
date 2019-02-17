@@ -53,7 +53,7 @@
 #### Pontos positivos
 
 * Atingimos boa parte das funcionalidades do projeto.
-* Realização dos testes BDD(Issues [#29](https://github.com/IFAMAZONAS/EngenhariaSW/issues/29), [#39](https://github.com/IFAMAZONAS/EngenhariaSW/issues/39) e [#41](https://github.com/IFAMAZONAS/EngenhariaSW/issues/41)) e TDD (Issues [#18](https://github.com/IFAMAZONAS/EngenhariaSW/issues/18), [#22](https://github.com/IFAMAZONAS/EngenhariaSW/issues/22) e [#28](https://github.com/IFAMAZONAS/EngenhariaSW/issues/28) 
+* Realização dos testes BDD(Issues [#29](https://github.com/IFAMAZONAS/EngenhariaSW/issues/29), [#39](https://github.com/IFAMAZONAS/EngenhariaSW/issues/39) e [#41](https://github.com/IFAMAZONAS/EngenhariaSW/issues/41)) e TDD (Issues [#18](https://github.com/IFAMAZONAS/EngenhariaSW/issues/18), [#22](https://github.com/IFAMAZONAS/EngenhariaSW/issues/22) e [#28](https://github.com/IFAMAZONAS/EngenhariaSW/issues/28)) 
 * Desenvolvemos a prática de pesquisar novas tecnologias que nunca tivemos contato, além de aprender sua utilização.
 * Divisão de Tarefas para o trabalho em equipe.
 
