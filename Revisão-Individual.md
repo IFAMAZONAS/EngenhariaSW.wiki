@@ -30,13 +30,13 @@ Contudo foi uma excelente experiência de desenvolvimento de software onde pude 
 
 ***
 
-Esta está sendo minha 1ª experiência de trabalho em um projeto de desenvolvimento de um sistema, tratando dos diversos aspectos que envolvem  o ciclo de vida de um software, onde estou tendo a oportunidade de aprender e conhecer as fases que compreendem o ciclo.
+Esta está sendo minha 1ª experiência de trabalho em um projeto de desenvolvimento de um sistema, e também como Scrum Master, tratando dos diversos aspectos que envolvem  o ciclo de vida de um software, onde estou tendo a oportunidade de aprender e conhecer as fases que compreendem o ciclo.
 
 As dificuldades encontradas nas tecnologias e ferramentas foram sendo superadas gradativamente com o estudo e a ajuda dos integrantes do time de tinham uma maior expertise, através deste projeto conheci o a plataforma GitHub que nos permite versionar e compartilhar o projeto, plataforma PaaS Heroku que nos permite implantar a solução na nuvem, já tinha uma pequena experiência com o Java, eclipse, SGBD. Aprofundei o conhecimento nas metodologias ágeis SCRUM e XP que nortearam nosso projeto.
 
 Na minha opinião um das maiores dificuldades é a distância geográfica do time, e um horário que atendesse a todos,  mesmo dispondo de tecnologia que nos permitem uma reunião via internet, essa impossibilidade de não estarmos no mesmo local fisicamente atrapalha bastante o desenvolvimento do time, principalmente na metodologia que ágeis que escolhemos, que foi a SCRUM, especificamente nas Daily Scrum.
 
-O aprendizado sobre o ciclo de vida do software foi muito rica, mesmo não conseguindo dominar todas as tecnologias e ferramentas tive a oportunidade de ter uma visão geral e desenvolver na prática  os aspectos da Engenharia de Software, documentação, implantação, planejamento, etc, necessários no desenvolvimento. Assim também a troca de conhecimentos e experiências com os membros do time, respeitando as limitações de cada um.   
+O aprendizado sobre o ciclo de vida do software foi muito rica, mesmo não conseguindo dominar todas as tecnologias e ferramentas, tive a oportunidade de ter uma visão geral e desenvolver na prática  os aspectos da Engenharia de Software, documentação, implantação, planejamento, etc, necessários no desenvolvimento. Assim também a troca de conhecimentos e experiências com os membros do time, respeitando as limitações de cada um.   
     
 
 <h1>Marcos Rogério</h1>
