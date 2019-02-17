@@ -54,6 +54,7 @@
 * Atividades do trabalho
 * Projetos de outras disciplinas
 * Falta de domínio da linguagem Java Script, Ajax e JQuery para implementar alguns componentes que tornaria a aplicação mais dinâmica aumentando o nível de usabilidade do sistema o tornando mais fácil de o usuário usar. Conforme descrevemos na [Issues#25](https://github.com/IFAMAZONAS/EngenhariaSW/issues/25)
+* Os diversos bugs que surgiram e que geraram diversas Issues não planejadas  reduziram bastante o tempo e dificultando a realização das telas de maior complexidade como a Reserva e a Devolução de Filmes.
 
 #### Pontos positivos
 
