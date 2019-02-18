@@ -64,7 +64,9 @@ Tinha um pouco de experiencia em relação a relatórios e estrutura teórica, a
 
 Aprendi um pouco mais na prática das metodologias Scrum e XP, onde até então, só tinha conhecimento teórico sobre o assunto, estudei alguns artigos e videos aulas e utilizamos na nossa organização das atividades desenvolvidas.
 
-Nas aulas de Qualidade de Software e Analise de Requisitos, identificamos muitas falhas, erros ou melhorias que poderíamos ter corrigido ou melhorado em nossas atividades de desenvolvimento do sistema, algumas coisas, foram possível alterar outras não. A forma que foi distribuído as sequencias das disciplinas de Engenharia de Software, Analise de Requisitos e Qualidade de Software, dado a falta de experiência da equipe em implementar um projeto de desenvolvimento de software em equipe, nos proporcionou um aprendizado diferente, muito trabalho e retrabalho, mas no houve bastante aprendizado no processo como todo.  
+Nas aulas de Qualidade de Software e Analise de Requisitos, aprendemos muitas técnicas diferentes, possíveis melhorias que poderíamos ter melhorado em nossas atividades de desenvolvimento do sistema, algumas coisas, foram possível alterar outras não. A forma que foi distribuído as sequencias das disciplinas de Engenharia de Software, Analise de Requisitos e Qualidade de Software, dado a falta de experiência da equipe em implementar um projeto de desenvolvimento de software em equipe, nos proporcionou um aprendizado diferente, muito trabalho e retrabalho, mas no houve bastante aprendizado no processo como todo, principalmente na gestão de recursos tecnológicos e humanos.  
+
+Meu objetivo ao participar do processo seletivo do Mestrado profissional, foi exatamente a enfase dele em Gestão de Ti, e neste projeto podemos por em prática, exatamente esta gestão, dado as dificuldades e tempo para desenvolver este projeto, superamos muitas dificuldades e aprendemos muito.
 
 <h1>Paulo Lins</h1>
 
