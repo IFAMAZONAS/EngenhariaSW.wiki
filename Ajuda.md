@@ -28,6 +28,12 @@
 </li>
 <br>
 <li>
+<a href="https://www.youtube.com/watch?v=iT8zkI_Wp68">
+   Realizar Locação por Cliente
+</a>
+</li>
+<br>
+<li>
 <a href="https://youtu.be/OEHIcQouBpc">
   Cadastrar Usuários
 </a>
