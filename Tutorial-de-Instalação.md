@@ -6,17 +6,10 @@ Configurando JAVA_HOME
 2.	Após instalado , deve ser configurado a variável de Ambiente do Windows JAVA_HOME, para isso vá nas propriedades do sistema conforme a imagem e clique em Configurações Avançadas do Sistema.
 ![](https://github.com/IFAMAZONAS/EngenhariaSW/blob/master/Projeto%20Video%20Locadora/Imagens/imagem%201.png)
 3.	Acesse as variáveis de ambiente.
-https://github.com/IFAMAZONAS/EngenhariaSW/blob/master/Projeto%20Video%20Locadora/Imagens/imagem%202.png
-
-4.	Preencha o formulário apresentado conforme o apresentado e clique em OK, observe que o caminho informado no valor da variável é o caminho da instalação da JDK.
- 
-
-
-5.	Adicione %JAVA_HOME%\bin ao path e reinicie o Sistema operacional
-
- 
-
-
+![](https://github.com/IFAMAZONAS/EngenhariaSW/blob/master/Projeto%20Video%20Locadora/Imagens/imagem%202.png)
+4.	Preencha o formulário apresentado conforme o apresentado e clique em OK, observe que o caminho informado no valor da variável é o caminho da instalação da JDK.![](https://github.com/IFAMAZONAS/EngenhariaSW/blob/master/Projeto%20Video%20Locadora/Imagens/imagem%203.png)
+ 5.	Adicione %JAVA_HOME%\bin ao path e reinicie o Sistema operacional
+![](https://github.com/IFAMAZONAS/EngenhariaSW/blob/master/Projeto%20Video%20Locadora/Imagens/imagem%204.png)
 Configurando MAVEM 
 
 1.	Baixar o Maven Apache no link >>> http://mirror.nbtelecom.com.br/apache/maven/maven-3/3.6.0/binaries/apache-maven-3.6.0-bin.zip
@@ -24,25 +17,19 @@ Configurando MAVEM
 
 3.	Após ter descompactado a pasta, deve ser configurado a variável de Ambiente do Windows MAVEN_HOME, para isso vá nas propriedades do sistema conforme a imagem e clique em Configurações Avançadas do Sistema.
 
- 
+![](https://github.com/IFAMAZONAS/EngenhariaSW/blob/master/Projeto%20Video%20Locadora/Imagens/imagem%201.png)
 
 a.	Acesse as variáveis de ambiente.
 
- 
-
+![](https://github.com/IFAMAZONAS/EngenhariaSW/blob/master/Projeto%20Video%20Locadora/Imagens/imagem%202.png)
 
 b.	Preencha o formulário apresentado e clique em OK, observe que o caminho informado no valor da variável é o caminho que foi descompactado a pasta do Apache Maven: C:\Users\IFAM\Documents\opt\apache-maven-3.6.0 e nome da variável é MAVEN_HOME.
-
- 
-
+![](https://github.com/IFAMAZONAS/EngenhariaSW/blob/master/Projeto%20Video%20Locadora/Imagens/imagem%205.png)
 c.	Adicione %MAVEN_HOME%\bin ao path e reinicie o Sistema operacional.
- 
-
-
+![](https://github.com/IFAMAZONAS/EngenhariaSW/blob/master/Projeto%20Video%20Locadora/Imagens/imagem%206.png)
 d.	Para verificar se funcionou abra o cmd do Windows e digite mvn –version.
+![](https://github.com/IFAMAZONAS/EngenhariaSW/blob/master/Projeto%20Video%20Locadora/Imagens/imagem%207.png)
  
-
-
 Instalando o Banco de dados. 
 
 Baixe o servidor de dados de dados aqui https://www.openscg.com/bigsql/oscg_download?file=packages/PostgreSQL-9.6.12-1-win64-bigsql.exe&user=${auth.authName}
@@ -51,7 +38,7 @@ Para instalar o banco de dados foi adotado o seguinte tutorial >> http://www.bos
 
 O usuário e senha inicial foi colocada como usuário <<postgres> e <<root>> repectivamente
 Após instalar o banco crie o banco de dados, no caso desse tutorial o nome do banco de dados está denominado de locadora.
- 
+![](https://github.com/IFAMAZONAS/EngenhariaSW/blob/master/Projeto%20Video%20Locadora/Imagens/imagem%208.png) 
 
 
 Instalando o sistema 
