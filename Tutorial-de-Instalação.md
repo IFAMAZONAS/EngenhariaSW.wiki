@@ -1,9 +1,12 @@
-** Tutorial de Instalação
+## Tutorial de Instalação
 
 Configurando JAVA_HOME
 
 1.	Para este projeto foi necessário o JDK, neste projeto foi utilizado o JDK 8, baixe-o no link >>> https://www.oracle.com/technetwork/pt/java/javase/downloads/jdk8-downloads-2133151.html e instale normalmente
 2.	Após instalado , deve ser configurado a variável de Ambiente do Windows JAVA_HOME, para isso vá nas propriedades do sistema conforme a imagem e clique em Configurações Avançadas do Sistema.
+![](https://github.com/IFAMAZONAS/EngenhariaSW/blob/master/Projeto%20Video%20Locadora/Imagens/imagem%201.png)
+
+
  
 
 
