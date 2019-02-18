@@ -39,6 +39,12 @@ O diagrama de implantação descreve a implementação física de informações 
   Cadastrar Usuários
 </a>
 </li>
+<br>
+<li>
+<a href="https://www.youtube.com/watch?v=iT8zkI_Wp68">
+   Realizar Locação por Cliente
+</a>
+</li>
 </ul>
 <br>
 <p align=center><a href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Vis%C3%A3o-de-An%C3%A1lise-e-Projeto"> <<== Visão de Análise e Projeto | <a href="https://github.com/IFAMAZONAS/EngenhariaSW/wiki/Documentos-de-Casos-de-Uso">  Visão de Uso ==>>  </center>
