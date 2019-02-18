@@ -56,9 +56,12 @@ Após realizar o download execute os seguintes passos
 
 Se tudo der certo será impresso na tela a seguinte mensagem  BUILD SUCCESS, observe que no diretório C:\Users\IFAM\Documents\Locadora-maste\target  foi criado um arquivo << Locadora-0-0-1-SNAPSHOT.jar >>
 ![](https://github.com/IFAMAZONAS/EngenhariaSW/blob/master/Projeto%20Video%20Locadora/Imagens/imagem11.png) 
+
 Pelo cmd entre na pasta target e execute o comando java  –jar Locadora-0-0-1-SNAPSHOT.jar  e aguarde.
 ![](https://github.com/IFAMAZONAS/EngenhariaSW/blob/master/Projeto%20Video%20Locadora/Imagens/imagem12.png)
- O serviço será inicializado, se tudo der certo será apresentado a seguinte mensagem << Sistema Inicializado >>
+
+O serviço será inicializado, se tudo der certo será apresentado a seguinte mensagem << Sistema Inicializado >>
 ![](https://github.com/IFAMAZONAS/EngenhariaSW/blob/master/Projeto%20Video%20Locadora/Imagens/imagem13.png)
-Na primeira vez que o sistema ser inicializado deve-se executar os comandos de inicialização no banco, o script encontra-se neste [Link]([link](https://github.com/IFAMAZONAS/Locadora/blob/master/src/main/resources/static/Script%20Inicilalizacao.sql)),  este script deve ser executado manualmente do banco de dados. 
+
+Na primeira vez que o sistema ser inicializado deve-se executar os comandos de inicialização no banco, o script encontra-se neste [link](https://github.com/IFAMAZONAS/Locadora/blob/master/src/main/resources/static/Script%20Inicilalizacao.sql),  este script deve ser executado manualmente do banco de dados. 
 
